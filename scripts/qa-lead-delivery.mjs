@@ -82,6 +82,9 @@ async function frontendCase(file, response) {
     assert.equal(new URL(whatsapp.href).hostname, 'wa.me');
     assert.ok(new URL(whatsapp.href).searchParams.get('text').includes('not confirmed'));
     assert.ok(new URL(whatsapp.href).searchParams.get('text').includes('Project city: Noida'));
+    assert.ok(new URL(whatsapp.href).searchParams.get('text').includes('Name: QA Buyer'));
+    assert.ok(new URL(whatsapp.href).searchParams.get('text').includes('Phone: 9123456706'));
+    assert.ok(new URL(whatsapp.href).searchParams.get('text').includes('Enquiry page: https://gpspl.co.in/contact'));
     assert.equal(call.href, 'tel:+918920830377');
     submit({ preventDefault() {} });
     for (let i = 0; i < 6; i++) await new Promise(resolve => setImmediate(resolve));

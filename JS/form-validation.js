@@ -258,7 +258,12 @@
           recovery.textContent = "Your details are still in this form. You can send your requirement through WhatsApp or call the project desk: ";
           const whatsapp = document.createElement("a");
           const requirement = String(formData.get("requirement") || "AV equipment or integration").slice(0, 120);
-          const message = [projectContext, String(formData.get("message") || "").slice(0, 1500)].filter(Boolean).join("\n\n");
+          const contactContext = [
+            ["Name", leadData.name], ["Phone", leadData.phone], ["Email", leadData.email]
+          ].filter(([, value]) => value).map(([key, value]) => key + ": " + String(value).slice(0, 120)).join("\n");
+          const message = [contactContext, projectContext, String(formData.get("message") || "").slice(0, 1500),
+            "Enquiry page: " + window.location.origin + window.location.pathname
+          ].filter(Boolean).join("\n\n");
           whatsapp.href = "https://wa.me/918920830377?text=" + encodeURIComponent(
             "Hello GPSPL, my website enquiry was not confirmed. Requirement: " + requirement +
             (message ? "\n" + message : "")
