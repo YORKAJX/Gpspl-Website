@@ -22,14 +22,6 @@
       ]
     },
     {
-      "pathname": "/blog/hospital-healthcare-av-integration-ot-streaming-telemedicine-guide",
-      "incoming": 2,
-      "sources": [
-        "/",
-        "/industries"
-      ]
-    },
-    {
       "pathname": "/av-system-integrator-mumbai",
       "incoming": 1,
       "sources": [
@@ -56,14 +48,6 @@
       "sources": [
         "/industries",
         "/professional-audio-solutions"
-      ]
-    },
-    {
-      "pathname": "/newsroom-broadcast-av-solutions",
-      "incoming": 2,
-      "sources": [
-        "/video-technologies",
-        "/turnkey-av-projects-india"
       ]
     },
     {
