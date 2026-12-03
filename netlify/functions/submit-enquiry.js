@@ -209,11 +209,8 @@ export const handler = async (event = {}) => {
             const tokenData = JSON.parse(decoded);
             const elapsed = Date.now() - Number(tokenData.t || 0);
 
-            // If filled in under 2.5 seconds, it is an automated machine submission
-            if (elapsed < 2500) {
-                console.warn(`[Spam Trapped] Super-fast submission (${elapsed}ms) from IP ${clientIp}`);
-                return json(200, { success: true, message: 'Thank you for your enquiry.', skipped: true }, baseHeaders);
-            }
+            // Autofill can complete a genuine enquiry immediately. Speed alone
+            // is not evidence of spam; retain honeypots, validation and rate limits.
 
             // If token older than 24 hours
             if (elapsed > 24 * 60 * 60 * 1000) {

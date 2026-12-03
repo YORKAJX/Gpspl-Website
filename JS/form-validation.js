@@ -277,6 +277,15 @@
           call.textContent = "Call +91 89208 30377";
           call.style.marginLeft = "16px";
           recovery.appendChild(call);
+          const email = document.createElement("a");
+          email.href = "mailto:global@gpspl.co.in?subject=" + encodeURIComponent("AV enquiry: " + requirement) +
+            "&body=" + encodeURIComponent("Hello GPSPL, my website enquiry was not confirmed.\n\n" + message);
+          email.textContent = "Open email draft";
+          email.style.marginLeft = "16px";
+          recovery.appendChild(email);
+          const sendNote = document.createElement("span");
+          sendNote.textContent = " WhatsApp and email open a draft; please press Send there to share your enquiry.";
+          recovery.appendChild(sendNote);
           box.appendChild(recovery);
           if (submitBtn) {
             submitBtn.disabled = false;

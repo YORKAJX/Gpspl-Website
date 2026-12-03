@@ -38,6 +38,14 @@ try {
   let ackCalls = 0;
   globalThis.fetch = async () => { if (++ackCalls === 2) throw Error('Mock acknowledgement failure'); return { ok: true, status: 200, json: async () => ({ id: 'mock-team-receipt' }) }; };
   assert.equal((await handler(mailEvent)).statusCode, 200);
+  const autofillEvent = event('9123456707', 'qa-autofill');
+  globalThis.fetch = async () => ({ ok: true, status: 200, json: async () => ({ id: 'mock-team-receipt' }) });
+  autofillEvent.body = JSON.stringify({ ...JSON.parse(autofillEvent.body),
+    form_time_token: Buffer.from(JSON.stringify({ t: Date.now() })).toString('base64') });
+  const autofill = await handler(autofillEvent);
+  assert.equal(autofill.statusCode, 200);
+  assert.equal(JSON.parse(autofill.body).deliveryId, 'mock-team-receipt');
+  assert.notEqual(JSON.parse(autofill.body).skipped, true);
 } finally {
   globalThis.fetch = savedFetch;
   for (const [key, value] of [['RESEND_API_KEY', savedEnv.key], ['TURNSTILE_SECRET_KEY', savedEnv.turnstile]]) {
@@ -78,7 +86,7 @@ async function frontendCase(file, response) {
     assert.equal(button.disabled, false);
     assert.equal(status.className, 'form-submit-status is-error');
     assert.equal(recoveryNodes.length, 1);
-    const [whatsapp, call] = recoveryNodes[0].children;
+    const [whatsapp, call, email, sendNote] = recoveryNodes[0].children;
     assert.equal(new URL(whatsapp.href).hostname, 'wa.me');
     assert.ok(new URL(whatsapp.href).searchParams.get('text').includes('not confirmed'));
     assert.ok(new URL(whatsapp.href).searchParams.get('text').includes('Project city: Noida'));
@@ -86,6 +94,12 @@ async function frontendCase(file, response) {
     assert.ok(new URL(whatsapp.href).searchParams.get('text').includes('Phone: 9123456706'));
     assert.ok(new URL(whatsapp.href).searchParams.get('text').includes('Enquiry page: https://gpspl.co.in/contact'));
     assert.equal(call.href, 'tel:+918920830377');
+    const emailDraft = new URL(email.href);
+    assert.equal(emailDraft.protocol, 'mailto:');
+    assert.equal(emailDraft.pathname, 'global@gpspl.co.in');
+    assert.ok(emailDraft.searchParams.get('body').includes('Phone: 9123456706'));
+    assert.ok(emailDraft.searchParams.get('body').includes('Project city: Noida'));
+    assert.ok(sendNote.textContent.includes('press Send'));
     submit({ preventDefault() {} });
     for (let i = 0; i < 6; i++) await new Promise(resolve => setImmediate(resolve));
     assert.equal(requests, 2, 'A failed delivery must allow a deliberate retry');
