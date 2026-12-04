@@ -1,0 +1,43 @@
+name: GPSPL Technical SEO & Build Quality Gate
+
+on:
+  push:
+    branches: [ master ]
+  pull_request:
+    branches: [ master ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Node dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Validate JS & Production Build
+        run: |
+          npm run build
+          npm run check:js
+
+      - name: Run Screaming Frog Technical SEO Audit
+        run: python tools/screaming_frog_audit.py
+
+      - name: Validate JSON-LD Schemas
+        run: python tools/validate_all_schemas.py
+
+      - name: Validate Lead & Conversion Flows
+        run: python tools/validate_conversion_flows.py

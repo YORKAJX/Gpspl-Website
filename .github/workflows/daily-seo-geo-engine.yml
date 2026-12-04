@@ -1,0 +1,105 @@
+name: GPSPL Daily SEO, GEO & Lead Engine (2 PM IST)
+
+on:
+  schedule:
+    # 08:30 UTC == 14:00 IST (2:00 PM Asia/Kolkata)
+    - cron: '30 8 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run audit and validation without committing changes'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: gpspl-daily-seo-engine
+  cancel-in-progress: false
+
+jobs:
+  daily-seo-geo-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Node dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Run Autonomous Daily SEO & GEO Engine
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python tools/daily_seo_engine.py --dry-run
+          else
+            python tools/daily_seo_engine.py
+          fi
+
+      - name: Upload Daily Report Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gpspl-daily-seo-report
+          path: |
+            reports/daily/LATEST.md
+            reports/audit_snapshot.json
+            tools/screaming_frog_report.json
+          if-no-files-found: ignore
+
+      - name: Commit & Deploy or Open PR
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISH_MODE: ${{ vars.PUBLISH_MODE || 'commit' }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes produced today."
+            exit 0
+          fi
+
+          git config user.name "GPSPL SEO Engine Bot"
+          git config user.email "global@gpspl.co.in"
+
+          TODAY_IST=$(TZ='Asia/Kolkata' date +'%Y-%m-%d')
+
+          if [ "$PUBLISH_MODE" = "pr" ]; then
+            BRANCH="seo-engine/daily-$TODAY_IST"
+            git checkout -B "$BRANCH"
+            git add -A
+            git commit -m "chore(seo-geo): autonomous daily SEO & GEO update ($TODAY_IST)"
+            git push -u origin "$BRANCH" --force
+            gh pr create \
+              --title "Autonomous Daily SEO & GEO Update ($TODAY_IST)" \
+              --body-file reports/daily/LATEST.md \
+              --base master \
+              --head "$BRANCH" || true
+          else
+            git add -A
+            git commit -m "chore(seo-geo): autonomous daily SEO & GEO update ($TODAY_IST)"
+            git pull --rebase origin master
+            git push origin master
+          fi

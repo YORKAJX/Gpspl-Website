@@ -1,0 +1,214 @@
+[
+  {
+    "id": "geo-control-automation-room-scheduling",
+    "priority": 1,
+    "type": "geo_faq_upgrade",
+    "target_file": "control-automation.html",
+    "intent": "commercial",
+    "keywords": ["boardroom automation", "AV control systems", "how do room scheduling systems work"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD answering how room scheduling systems and Crestron/AMX boardroom automation work, plus internal links to Conference Room Solutions and Contact.",
+    "section_kicker": "Buyer Engineering Q&A",
+    "section_title": "Boardroom Automation & Room Scheduling Questions Answered",
+    "cta_link": "/contact",
+    "cta_text": "Request a Boardroom Automation Survey",
+    "faqs": [
+      {
+        "q": "How do meeting room scheduling systems work in corporate offices?",
+        "a": "Room scheduling panels mount outside glass or solid conference room walls and sync bi-directionally with Microsoft 365 (Outlook/Exchange) or Google Workspace calendars. Employees see real-time green/red LED availability indicators, book ad-hoc meetings on the touchscreen, or auto-release unused rooms when occupancy sensors detect no one arrived."
+      },
+      {
+        "q": "What can a boardroom AV control system automate?",
+        "a": "A centralized AV control processor (such as Crestron or AMX) unifies display power, motorized screens, matrix video switching, microphone muting, DSP volume levels, room lighting scenes, and motorized blinds into single-touch presets like 'Start Teams Meeting' or 'Presentation Mode'."
+      },
+      {
+        "q": "Can existing conference rooms be upgraded with touch-panel automation?",
+        "a": "Yes. GPSPL retrofits existing conference rooms across Delhi NCR by integrating a control processor, wall or tabletop touch panel, and RS-232/IP control links without replacing functional commercial displays or speakers."
+      }
+    ]
+  },
+  {
+    "id": "geo-digital-signage-vs-led-wall",
+    "priority": 2,
+    "type": "geo_faq_upgrade",
+    "target_file": "digital-signage-solutions.html",
+    "intent": "commercial",
+    "keywords": ["digital signage solutions", "Samsung professional displays", "difference between digital signage and LED video walls"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD comparing commercial digital signage displays vs Active LED video walls, plus CMS & Samsung/LG commercial display guidance.",
+    "section_kicker": "Display Selection Guide",
+    "section_title": "Digital Signage & Commercial Display Buyer Questions",
+    "cta_link": "/active-led-wall-solutions",
+    "cta_text": "Compare with Active LED Video Walls",
+    "faqs": [
+      {
+        "q": "What is the difference between digital signage displays and Active LED video walls?",
+        "a": "Commercial digital signage uses individual 43-inch to 98-inch LCD/LFD panels (such as Samsung QBC/QMC or LG commercial signage) ideal for lobbies, corridors, menu boards, and retail standees at close viewing distances. Active LED video walls use modular, bezel-free LED cabinets (P0.9 to P2.5) engineered for large seamless canvases in auditoriums, experience centers, and 24/7 command rooms."
+      },
+      {
+        "q": "Why use Samsung or LG commercial signage instead of consumer TVs?",
+        "a": "Commercial signage displays are engineered for 16/7 or 24/7 continuous operation, higher brightness (350 to 700+ nits) with anti-glare panels, built-in SoC media players, centralized remote management (Samsung MagicINFO / LG SuperSign), and commercial on-site warranties."
+      },
+      {
+        "q": "How is content updated across multiple office or retail signage screens?",
+        "a": "Content is pushed from a centralized Cloud or On-Premise Content Management System (CMS) over LAN or Wi-Fi, allowing IT or marketing teams to schedule playlists, emergency alerts, and reception welcome messages across multiple locations from one dashboard."
+      }
+    ]
+  },
+  {
+    "id": "geo-active-led-wall-solutions",
+    "priority": 3,
+    "type": "geo_faq_upgrade",
+    "target_file": "active-led-wall-solutions.html",
+    "intent": "commercial",
+    "keywords": ["active LED video wall India", "LED video wall with controller", "fine pitch LED display Delhi NCR"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD covering pixel pitch selection, NovaStar 4K controller redundancy, and site readiness requirements.",
+    "section_kicker": "Active LED Engineering FAQ",
+    "section_title": "Active LED Video Wall & Controller Questions Answered",
+    "cta_link": "/contact",
+    "cta_text": "Request Active LED BOQ & Site Survey",
+    "faqs": [
+      {
+        "q": "How do you choose the right pixel pitch (P0.9 to P2.5) for an Active LED wall?",
+        "a": "A practical engineering rule is 1 millimeter of pixel pitch per 1 meter of minimum viewing distance. Boardrooms and broadcast studios typically use P0.9 to P1.5 for crisp text up close, while auditoriums, hotel ballrooms, and town halls use P1.5 to P2.5 depending on stage-to-front-row distance."
+      },
+      {
+        "q": "Why is the LED video wall controller important?",
+        "a": "The video controller (such as NovaStar 4K/COEx processors) handles signal scaling, multi-window picture-in-picture layouts, color calibration, Genlock sync for broadcast cameras, and dual-loop cable redundancy so the wall stays live without scan lines or blackouts."
+      },
+      {
+        "q": "What site preparations are needed before installing an Active LED video wall?",
+        "a": "Sites require a load-bearing or reinforced wall/frame structure, dedicated 3-phase or conditioned single-phase power with proper earthing, adequate ventilation or AC cooling for heat dissipation, and front-service clearance for magnetic module maintenance."
+      }
+    ]
+  },
+  {
+    "id": "geo-audio-visual-integration",
+    "priority": 4,
+    "type": "geo_faq_upgrade",
+    "target_file": "audio-visual-integration.html",
+    "intent": "commercial",
+    "keywords": ["AV integration company Delhi NCR", "corporate boardroom AV project", "turnkey AV system integrator"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD answering how to evaluate a corporate AV system integrator and what turnkey project delivery includes.",
+    "section_kicker": "Turnkey Integration FAQ",
+    "section_title": "Corporate AV Integration Questions Answered",
+    "cta_link": "/conference-room-solutions",
+    "cta_text": "Explore Conference Room Solutions",
+    "faqs": [
+      {
+        "q": "Which AV integration company can handle a corporate boardroom project in Delhi NCR?",
+        "a": "Global Peripheral Solution Pvt. Ltd. (GPSPL), established in 1997 and headquartered in Nehru Place, New Delhi, executes end-to-end corporate boardroom and enterprise AV projects across Delhi, Gurugram, Noida, and Pan-India—covering acoustic design, CAD schematics, OEM hardware supply, programming, and post-installation AMC."
+      },
+      {
+        "q": "What does turnkey AV system integration include?",
+        "a": "Turnkey AV integration covers site survey and acoustic/viewing-angle assessment, BOQ and CAD schematic design, direct OEM hardware procurement, structured cabling and rack dressing, DSP audio tuning, control programming, user training, and ongoing SLA maintenance."
+      },
+      {
+        "q": "How do you prevent vendor finger-pointing between display, audio, and VC hardware?",
+        "a": "Working with a single turnkey integrator ensures one engineering team designs the complete signal chain—matching cameras, ceiling microphones, DSP echo cancellation, displays, and control panels—and backs the entire room under one unified SLA."
+      }
+    ]
+  },
+  {
+    "id": "geo-amc-maintenance-services",
+    "priority": 5,
+    "type": "geo_faq_upgrade",
+    "target_file": "amc-maintenance-services.html",
+    "intent": "commercial",
+    "keywords": ["AV AMC services Delhi NCR", "audio visual annual maintenance contract", "4-hour AV SLA"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD explaining multi-brand AV AMC coverage, preventive maintenance, and 4-hour NCR SLA.",
+    "section_kicker": "AMC & SLA Insights",
+    "section_title": "Enterprise AV AMC & Maintenance Questions Answered",
+    "cta_link": "/contact",
+    "cta_text": "Schedule a Complimentary AV Health Audit",
+    "faqs": [
+      {
+        "q": "What is covered under an enterprise AV Annual Maintenance Contract (AMC)?",
+        "a": "An AV AMC covers scheduled quarterly preventive maintenance (firmware updates, DSP calibration, cable/connector testing, thermal and filter cleaning), priority breakdown support, fault diagnostics, and optional standby hot-swap spare hardware."
+      },
+      {
+        "q": "Can GPSPL maintain multi-brand AV systems installed by another vendor?",
+        "a": "Yes. GPSPL conducts an initial room-by-room health audit across existing Samsung, LG, Crestron, Shure, Harman/JBL, Poly, Barco, and ATEN deployments and brings multi-brand rooms under a single-window AMC with defined response SLAs."
+      },
+      {
+        "q": "How fast is emergency onsite support in Delhi NCR?",
+        "a": "From our central engineering hub in Nehru Place, New Delhi, GPSPL provides a 4-hour onsite emergency SLA across Delhi, Gurugram, Noida, and Faridabad for contracted enterprise and institutional clients."
+      }
+    ]
+  },
+  {
+    "id": "geo-religious-place-av-solutions",
+    "priority": 6,
+    "type": "geo_faq_upgrade",
+    "target_file": "religious-place-av-solutions.html",
+    "intent": "commercial",
+    "keywords": ["religious institution AV systems", "temple sound system acoustic tuning", "worship hall LED screen"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD addressing reverberation control, column array speakers, and outdoor/indoor LED displays for temples and worship halls.",
+    "section_kicker": "Worship & Assembly AV FAQ",
+    "section_title": "Religious Institution AV & Acoustic Questions Answered",
+    "cta_link": "/professional-audio-solutions",
+    "cta_text": "Explore Professional Audio Engineering",
+    "faqs": [
+      {
+        "q": "Why do marble or high-ceiling temples and prayer halls suffer from echo and unclear speech?",
+        "a": "Hard reflective surfaces such as marble floors, domes, and stone walls create long reverberation times (RT60). Conventional wide-dispersion speakers bounce sound off walls and ceilings, muddying speech and devotional vocals."
+      },
+      {
+        "q": "What speaker system works best for temples, gurudwaras, churches, and prayer halls?",
+        "a": "Steerable column line-array speakers paired with digital signal processors (DSP) focus sound energy directly onto the congregation seating area while keeping acoustic energy off reflective domes and back walls, dramatically improving speech clarity without harsh volume."
+      },
+      {
+        "q": "Can outdoor courtyard areas also view live darshan or pravachan?",
+        "a": "Yes. High-brightness weather-resistant IP65 outdoor Active LED displays and weatherproof horn/column speakers allow devotees in overflow courtyards and langar halls to view and hear ceremonies clearly even in daylight."
+      }
+    ]
+  },
+  {
+    "id": "geo-healthcare-projects",
+    "priority": 7,
+    "type": "geo_faq_upgrade",
+    "target_file": "healthcare-projects.html",
+    "intent": "commercial",
+    "keywords": ["healthcare AV integration", "hospital OT video streaming", "telemedicine AV India"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD covering low-latency OT video routing, CME auditoriums, and OPD digital signage.",
+    "section_kicker": "Healthcare AV FAQ",
+    "section_title": "Hospital & Healthcare AV Integration Questions Answered",
+    "cta_link": "/contact",
+    "cta_text": "Consult Our Healthcare AV Team",
+    "faqs": [
+      {
+        "q": "How does Operation Theatre (OT) live surgical video streaming work?",
+        "a": "Low-latency AV-over-IP encoders route uncompressed or visually lossless 4K feeds from surgical cameras and endoscopes inside the OT to CME medical auditoriums, skill labs, or encrypted remote specialist sessions with two-way audio communication."
+      },
+      {
+        "q": "What AV systems do hospitals need for OPD waiting areas and patient navigation?",
+        "a": "Hospitals deploy commercial 43-inch to 65-inch digital signage displays integrated with queue/token management systems, lobby wayfinding kiosks, and gentle multi-zone ceiling background audio to reduce perceived wait times."
+      }
+    ]
+  },
+  {
+    "id": "geo-faq-page-schema",
+    "priority": 8,
+    "type": "geo_faq_upgrade",
+    "target_file": "faq.html",
+    "intent": "informational",
+    "keywords": ["GPSPL FAQ", "AV system integrator questions", "conference room AV cost factors"],
+    "summary": "Add FAQPage JSON-LD structured data to faq.html covering the core buyer questions for AI search and Google rich results.",
+    "section_kicker": "Verified Buyer Answers",
+    "section_title": "Key Enterprise AV Questions at a Glance",
+    "cta_link": "/contact",
+    "cta_text": "Ask an AV Engineer",
+    "faqs": [
+      {
+        "q": "What equipment is required for a modern corporate conference room?",
+        "a": "A modern conference room requires a commercial 4K display or fine-pitch Active LED wall, a 4K PTZ or auto-framing camera, ceiling or table beamforming microphones with acoustic echo cancellation (DSP), room speakers, wireless BYOD or native Teams/Zoom Rooms compute, and a single-touch control panel."
+      },
+      {
+        "q": "What determines the cost of a professional video conferencing or AV setup?",
+        "a": "Project cost depends on room size and seating capacity, display type (commercial LFD vs interactive panel vs Active LED), microphone coverage (tabletop vs ceiling beamforming arrays), acoustic treatment needs, and control automation complexity. GPSPL provides itemized OEM BOQs after a room assessment."
+      },
+      {
+        "q": "What should an institution consider before installing a smart classroom?",
+        "a": "Key factors include display size relative to classroom depth (65\", 75\", or 86\" 4K anti-glare interactive flat panels), Google EDLA or OS compatibility, teacher wireless microphone clarity, lecture-capture camera placement, surge/UPS protection, and fast local service SLA."
+      }
+    ]
+  }
+]

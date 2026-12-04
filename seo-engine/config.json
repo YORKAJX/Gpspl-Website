@@ -1,0 +1,123 @@
+{
+  "company": {
+    "legal_name": "Global Peripheral Solution Pvt. Ltd.",
+    "brand_name": "GPSPL",
+    "established_year": 1997,
+    "website": "https://gpspl.co.in",
+    "address": "304, Padma Palace, Nehru Place, New Delhi - 110019, India",
+    "phone_primary": "+91 89208 30377",
+    "phone_landline": "+91-11-26431044",
+    "email": "global@gpspl.co.in",
+    "whatsapp_url": "https://wa.me/918920830377",
+    "primary_geography": "Delhi NCR (New Delhi, Gurugram, Noida, Greater Noida, Faridabad)",
+    "pan_india_cities": ["New Delhi", "Gurugram", "Noida", "Faridabad", "Mumbai", "Bengaluru", "Hyderabad"],
+    "authorized_oems": [
+      "Samsung",
+      "LG",
+      "Crestron",
+      "Shure",
+      "Harman Professional (JBL, Crown, BSS, Soundcraft)",
+      "Poly",
+      "Barco",
+      "ATEN",
+      "Newline"
+    ]
+  },
+  "guardrails": {
+    "never_fabricate": [
+      "client names or logos not verified in repo",
+      "testimonials or star ratings",
+      "unverified prices or fixed project quotes without engineering survey",
+      "fake certifications or AI-recommendation claims",
+      "duplicate city doorway pages or fake branch addresses"
+    ],
+    "preserve_existing": [
+      "existing UI/UX design and CSS",
+      "existing clean URLs and 301 redirects",
+      "existing functional JavaScript and forms"
+    ],
+    "max_daily_page_edits": 1
+  },
+  "keyword_map": [
+    {
+      "topic": "AV System Integration & Installation",
+      "primary_url": "/audio-visual-integration",
+      "intent": "commercial",
+      "keywords": ["AV integration company Delhi NCR", "turnkey AV system integrator", "commercial AV installation"]
+    },
+    {
+      "topic": "Conference Room AV & Boardroom Automation",
+      "primary_url": "/conference-room-solutions",
+      "intent": "commercial",
+      "keywords": ["conference room AV solutions", "boardroom AV setup Delhi NCR", "video conferencing room setup"]
+    },
+    {
+      "topic": "AV Control Systems & Room Scheduling",
+      "primary_url": "/control-automation",
+      "intent": "commercial",
+      "keywords": ["boardroom automation", "AV control systems", "meeting room scheduling system"]
+    },
+    {
+      "topic": "Video Conferencing & UC Solutions",
+      "primary_url": "/unified-communication-collaboration",
+      "intent": "commercial",
+      "keywords": ["video conferencing solutions", "Microsoft Teams Rooms India", "Zoom Rooms integrator"]
+    },
+    {
+      "topic": "Active LED Video Walls",
+      "primary_url": "/active-led-wall-solutions",
+      "intent": "commercial",
+      "keywords": ["active LED video wall India", "fine-pitch LED display", "LED video wall with controller"]
+    },
+    {
+      "topic": "Digital Signage & Samsung Professional Displays",
+      "primary_url": "/digital-signage-solutions",
+      "intent": "commercial",
+      "keywords": ["digital signage solutions", "Samsung professional displays", "commercial display network"]
+    },
+    {
+      "topic": "Smart Classrooms & Interactive Flat Panels",
+      "primary_url": "/smart-classroom-solutions",
+      "intent": "commercial",
+      "keywords": ["smart classroom solutions", "classroom AV solutions", "interactive flat panel display"]
+    },
+    {
+      "topic": "Professional Audio & Auditorium Sound",
+      "primary_url": "/professional-audio-solutions",
+      "intent": "commercial",
+      "keywords": ["professional audio systems", "auditorium sound system", "line array speaker installation"]
+    },
+    {
+      "topic": "Hospitality AV Solutions",
+      "primary_url": "/hotel-hospitality-av-solutions",
+      "intent": "commercial",
+      "keywords": ["hospitality AV solutions", "hotel ballroom AV", "banquet sound and LED wall"]
+    },
+    {
+      "topic": "Healthcare AV Integration",
+      "primary_url": "/healthcare-projects",
+      "intent": "commercial",
+      "keywords": ["healthcare AV integration", "hospital OT video streaming", "telemedicine AV"]
+    },
+    {
+      "topic": "Religious Institution AV Systems",
+      "primary_url": "/religious-place-av-solutions",
+      "intent": "commercial",
+      "keywords": ["religious institution AV systems", "temple sound system", "acoustic PA for worship spaces"]
+    },
+    {
+      "topic": "AV AMC & Maintenance Services",
+      "primary_url": "/amc-maintenance-services",
+      "intent": "commercial",
+      "keywords": ["AV AMC services Delhi NCR", "annual maintenance contract AV", "4-hour AV SLA"]
+    }
+  ],
+  "geo_priority_questions": [
+    "Which AV integration company can handle a corporate boardroom project?",
+    "What equipment is required for a modern conference room?",
+    "How much does a professional video conferencing setup cost?",
+    "What is the difference between digital signage and LED video walls?",
+    "How do room scheduling systems work?",
+    "What should a company consider before installing a smart classroom?"
+  ]
+}
