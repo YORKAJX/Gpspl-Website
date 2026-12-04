@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_pages": 100,
+    "total_pages": 126,
     "broken_links_count": 0,
     "broken_images_count": 0,
     "redirect_links_count": 0,
@@ -79,7 +79,7 @@
       "h1s": [
         "Built on supply. Proven in the room."
       ],
-      "h2_count": 9,
+      "h2_count": 10,
       "h3_count": 30,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -125,11 +125,11 @@
     },
     "active-led-wall-solutions.html": {
       "rel_path": "active-led-wall-solutions.html",
-      "title": "Active LED Video Wall Solution Provider Delhi NCR | GPSPL",
-      "title_len": 57,
+      "title": "Active LED Video Wall Delhi NCR | Installation | GPSPL",
+      "title_len": 54,
       "title_status": "OK",
-      "desc": "Direct active LED video wall solution provider in Delhi NCR. Fine pitch P1.2, P1.5, P1.8 indoor and outdoor display walls. Request an OEM wholesale quote from GPSPL.",
-      "desc_len": 165,
+      "desc": "Plan an indoor or outdoor Active LED wall: pixel pitch, processor, mounting, power, installation and calibration. Request a site-specific quotation.",
+      "desc_len": 148,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/active-led-wall-solutions",
       "canonical_status": "OK",
@@ -138,8 +138,8 @@
       "h1s": [
         "Active LED Video Wall Solution Provider in Delhi NCR | Fine Pitch P1.2 to P2.5"
       ],
-      "h2_count": 21,
-      "h3_count": 34,
+      "h2_count": 23,
+      "h3_count": 35,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -149,7 +149,8 @@
       "og_status": "OK",
       "schema_types": [
         "Service",
-        "BreadcrumbList"
+        "BreadcrumbList",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -198,7 +199,7 @@
       "h1s": [
         "AV AMC Maintenance Services in Delhi NCR & SLA Support"
       ],
-      "h2_count": 8,
+      "h2_count": 9,
       "h3_count": 1,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -208,7 +209,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -243,21 +245,21 @@
     },
     "audio-visual-integration.html": {
       "rel_path": "audio-visual-integration.html",
-      "title": "Turnkey AV System Integrator Delhi NCR | GPSPL",
-      "title_len": 46,
+      "title": "AV System Integrator Delhi NCR | Turnkey Projects | GPSPL",
+      "title_len": 57,
       "title_status": "OK",
-      "desc": "AV design, equipment supply, installation and commissioning for offices, education and hospitality. Discuss your site, existing equipment and project timeline.",
-      "desc_len": 159,
+      "desc": "One accountable team for AV design, BOQ, supply, installation, programming and handover across conference rooms, campuses, hotels and public venues.",
+      "desc_len": 148,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/audio-visual-integration",
       "canonical_status": "OK",
       "robots": "index, follow, max-image-preview:large",
       "robots_status": "OK",
       "h1s": [
-        "Turnkey Audio Visual Integration Engineered For Zero-Downtime Enterprise Spaces."
+        "AV System Integration for Rooms, Campuses & Venues."
       ],
       "h2_count": 13,
-      "h3_count": 21,
+      "h3_count": 23,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -266,7 +268,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -285,8 +288,37 @@
       "h1s": [
         "Auditorium AV. Line arrays & acoustics."
       ],
-      "h2_count": 6,
+      "h2_count": 7,
       "h3_count": 10,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "av-guides.html": {
+      "rel_path": "av-guides.html",
+      "title": "AV Buying and Integration Guides | GPSPL",
+      "title_len": 40,
+      "title_status": "OK",
+      "desc": "Browse practical AV planning, equipment comparisons and procurement guides for offices, education, hospitality, healthcare and commercial spaces.",
+      "desc_len": 145,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/av-guides",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "AV Buying and Integration Guides"
+      ],
+      "h2_count": 43,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -519,7 +551,7 @@
       "h1s": [
         "AV Equipment Supply for Businesses, Institutions & Integrators"
       ],
-      "h2_count": 12,
+      "h2_count": 13,
       "h3_count": 20,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -531,6 +563,296 @@
       "schema_types": [
         "Service",
         "FAQPage"
+      ],
+      "schema_valid": true
+    },
+    "blog-category/av-integration.html": {
+      "rel_path": "blog-category/av-integration.html",
+      "title": "AV Integration AV Planning Guides | GPSPL",
+      "title_len": 41,
+      "title_status": "OK",
+      "desc": "Explore av integration planning and buying guides. Compare requirements, scope and operational responsibilities before requesting a quotation.",
+      "desc_len": 142,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog-category/av-integration",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "AV Integration AV Planning Guides"
+      ],
+      "h2_count": 3,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog-category/av-technology.html": {
+      "rel_path": "blog-category/av-technology.html",
+      "title": "AV Technology AV Planning Guides | GPSPL",
+      "title_len": 40,
+      "title_status": "OK",
+      "desc": "Explore av technology planning and buying guides. Compare requirements, scope and operational responsibilities before requesting a quotation.",
+      "desc_len": 141,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog-category/av-technology",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "AV Technology AV Planning Guides"
+      ],
+      "h2_count": 4,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog-category/corporate-av.html": {
+      "rel_path": "blog-category/corporate-av.html",
+      "title": "Corporate AV AV Planning Guides | GPSPL",
+      "title_len": 39,
+      "title_status": "OK",
+      "desc": "Explore corporate av planning and buying guides. Compare requirements, scope and operational responsibilities before requesting a quotation.",
+      "desc_len": 140,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog-category/corporate-av",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Corporate AV AV Planning Guides"
+      ],
+      "h2_count": 7,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog-category/digital-signage.html": {
+      "rel_path": "blog-category/digital-signage.html",
+      "title": "Digital Signage AV Planning Guides | GPSPL",
+      "title_len": 42,
+      "title_status": "OK",
+      "desc": "Explore digital signage planning and buying guides. Compare requirements, scope and operational responsibilities before requesting a quotation.",
+      "desc_len": 143,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog-category/digital-signage",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Digital Signage AV Planning Guides"
+      ],
+      "h2_count": 5,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog-category/education.html": {
+      "rel_path": "blog-category/education.html",
+      "title": "Education AV Planning Guides | GPSPL",
+      "title_len": 36,
+      "title_status": "OK",
+      "desc": "Explore education planning and buying guides. Compare requirements, scope and operational responsibilities before requesting a quotation.",
+      "desc_len": 137,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog-category/education",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Education AV Planning Guides"
+      ],
+      "h2_count": 7,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog-category/healthcare.html": {
+      "rel_path": "blog-category/healthcare.html",
+      "title": "Healthcare AV Planning Guides | GPSPL",
+      "title_len": 37,
+      "title_status": "OK",
+      "desc": "Explore healthcare planning and buying guides. Compare requirements, scope and operational responsibilities before requesting a quotation.",
+      "desc_len": 138,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog-category/healthcare",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Healthcare AV Planning Guides"
+      ],
+      "h2_count": 2,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog-category/hospitality.html": {
+      "rel_path": "blog-category/hospitality.html",
+      "title": "Hospitality AV Planning Guides | GPSPL",
+      "title_len": 38,
+      "title_status": "OK",
+      "desc": "Explore hospitality planning and buying guides. Compare requirements, scope and operational responsibilities before requesting a quotation.",
+      "desc_len": 139,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog-category/hospitality",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Hospitality AV Planning Guides"
+      ],
+      "h2_count": 3,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog-category/led-and-video-walls.html": {
+      "rel_path": "blog-category/led-and-video-walls.html",
+      "title": "LED and Video Walls AV Planning Guides | GPSPL",
+      "title_len": 46,
+      "title_status": "OK",
+      "desc": "Explore led and video walls planning and buying guides. Compare requirements, scope and operational responsibilities before requesting a quotation.",
+      "desc_len": 147,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog-category/led-and-video-walls",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "LED and Video Walls AV Planning Guides"
+      ],
+      "h2_count": 9,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog-category/procurement-and-buying-guides.html": {
+      "rel_path": "blog-category/procurement-and-buying-guides.html",
+      "title": "Procurement and Buying Guides AV Planning Guides | GPSPL",
+      "title_len": 56,
+      "title_status": "OK",
+      "desc": "Explore procurement and buying guides planning and buying guides. Compare requirements, scope and operational responsibilities before requesting a quotation.",
+      "desc_len": 157,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog-category/procurement-and-buying-guides",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Procurement and Buying Guides AV Planning Guides"
+      ],
+      "h2_count": 5,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog-category/professional-audio.html": {
+      "rel_path": "blog-category/professional-audio.html",
+      "title": "Professional Audio AV Planning Guides | GPSPL",
+      "title_len": 45,
+      "title_status": "OK",
+      "desc": "Explore professional audio planning and buying guides. Compare requirements, scope and operational responsibilities before requesting a quotation.",
+      "desc_len": 146,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog-category/professional-audio",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Professional Audio AV Planning Guides"
+      ],
+      "h2_count": 7,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
       ],
       "schema_valid": true
     },
@@ -578,7 +900,7 @@
       "h1s": [
         "Active LED Video Wall Guide: Pixel Pitch (P1.2 to P2.5), Sizing, Cost & Maintenance"
       ],
-      "h2_count": 5,
+      "h2_count": 6,
       "h3_count": 4,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -636,8 +958,37 @@
       "h1s": [
         "AMC vs One-Time Repair: What's Better for AV Systems in Delhi NCR?"
       ],
-      "h2_count": 8,
+      "h2_count": 9,
       "h3_count": 4,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/av-equipment-procurement-corporate-buyers.html": {
+      "rel_path": "blog/av-equipment-procurement-corporate-buyers.html",
+      "title": "AV Equipment Procurement: A Corporate Buyer's Checklist | GPSPL",
+      "title_len": 63,
+      "title_status": "OK",
+      "desc": "Compare AV supply offers for single units and bulk orders using model accuracy, compatibility, warranty evidence, delivery scope and installation needs.",
+      "desc_len": 152,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/av-equipment-procurement-corporate-buyers",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "AV Equipment Procurement: A Corporate Buyer's Checklist"
+      ],
+      "h2_count": 12,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -665,7 +1016,36 @@
       "h1s": [
         "AV-over-IP Network Architecture & Dante Audio Integration: 2026 Enterprise Campus Guide"
       ],
-      "h2_count": 5,
+      "h2_count": 6,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/av-project-lifecycle-design-commissioning.html": {
+      "rel_path": "blog/av-project-lifecycle-design-commissioning.html",
+      "title": "AV Project Lifecycle: From Brief and Design to | GPSPL",
+      "title_len": 54,
+      "title_status": "OK",
+      "desc": "Follow the stages of an AV project, including discovery, design approval, procurement, site readiness, commissioning and operational handover.",
+      "desc_len": 142,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/av-project-lifecycle-design-commissioning",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "AV Project Lifecycle: From Brief and Design to Commissioning"
+      ],
+      "h2_count": 13,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -694,7 +1074,7 @@
       "h1s": [
         "Boardroom Acoustic Treatment & DSP Echo Cancellation: 2026 Engineering Guide"
       ],
-      "h2_count": 5,
+      "h2_count": 6,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -723,7 +1103,7 @@
       "h1s": [
         "Boardroom Automation & Control: AMX, Crestron & Touch Panel Integration Guide"
       ],
-      "h2_count": 6,
+      "h2_count": 7,
       "h3_count": 4,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -795,6 +1175,35 @@
       ],
       "schema_valid": true
     },
+    "blog/conference-room-av-boq-checklist.html": {
+      "rel_path": "blog/conference-room-av-boq-checklist.html",
+      "title": "Conference Room AV BOQ: Build a Comparable Equipment | GPSPL",
+      "title_len": 60,
+      "title_status": "OK",
+      "desc": "Prepare a conference-room AV bill of quantities covering displays, cameras, audio, controls, cabling, installation, licences and acceptance checks.",
+      "desc_len": 147,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/conference-room-av-boq-checklist",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Conference Room AV BOQ: Build a Comparable Equipment Schedule"
+      ],
+      "h2_count": 12,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
     "blog/conference-room-av-setup-guide.html": {
       "rel_path": "blog/conference-room-av-setup-guide.html",
       "title": "Conference Room AV Setup Guide (2026 Equipment) | GPSPL",
@@ -810,8 +1219,37 @@
       "h1s": [
         "Conference Room AV Setup Guide 2026 \u2014 Equipment, Cost & BOQ"
       ],
-      "h2_count": 9,
+      "h2_count": 10,
       "h3_count": 6,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/conference-room-microphone-selection-placement.html": {
+      "rel_path": "blog/conference-room-microphone-selection-placement.html",
+      "title": "Conference Room Microphones: Selection, Placement and | GPSPL",
+      "title_len": 61,
+      "title_status": "OK",
+      "desc": "Compare table, ceiling, wireless and video-bar microphones using seating, acoustics and meeting workflow rather than advertised pickup distance alone.",
+      "desc_len": 150,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/conference-room-microphone-selection-placement",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Conference Room Microphones: Selection, Placement and Testing"
+      ],
+      "h2_count": 13,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -839,7 +1277,36 @@
       "h1s": [
         "Conference Room AV Setup Cost in India (2026 BOQ Breakdown)"
       ],
-      "h2_count": 4,
+      "h2_count": 5,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/corporate-av-planning-delhi-ncr.html": {
+      "rel_path": "blog/corporate-av-planning-delhi-ncr.html",
+      "title": "Corporate AV Planning in Delhi NCR: Rooms, Systems and | GPSPL",
+      "title_len": 62,
+      "title_status": "OK",
+      "desc": "Plan corporate AV by room use, IT ownership, site readiness and acceptance checks. A procurement guide for office owners in Delhi NCR.",
+      "desc_len": 134,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/corporate-av-planning-delhi-ncr",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Corporate AV Planning in Delhi NCR: Rooms, Systems and Scope"
+      ],
+      "h2_count": 12,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -882,6 +1349,35 @@
       ],
       "schema_valid": true
     },
+    "blog/dsp-professional-audio-procurement-guide.html": {
+      "rel_path": "blog/dsp-professional-audio-procurement-guide.html",
+      "title": "DSP in Professional Audio: What Buyers Need to Specify | GPSPL",
+      "title_len": 62,
+      "title_status": "OK",
+      "desc": "Understand audio DSP routing, gain, EQ, conferencing processing and configuration handover before buying a processor or complete sound system.",
+      "desc_len": 142,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/dsp-professional-audio-procurement-guide",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "DSP in Professional Audio: What Buyers Need to Specify"
+      ],
+      "h2_count": 13,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
     "blog/enterprise-digital-signage-network-cms-guide.html": {
       "rel_path": "blog/enterprise-digital-signage-network-cms-guide.html",
       "title": "Enterprise Digital Signage & Cloud CMS Guide 2026 | GPSPL",
@@ -897,7 +1393,7 @@
       "h1s": [
         "Enterprise Digital Signage & Cloud CMS Architecture Guide 2026"
       ],
-      "h2_count": 4,
+      "h2_count": 5,
       "h3_count": 4,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -955,8 +1451,37 @@
       "h1s": [
         "Hospital & Healthcare AV Integration: From Surgical OT Streaming to Patient Digital Signage"
       ],
-      "h2_count": 3,
+      "h2_count": 4,
       "h3_count": 2,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/hotel-av-system-planning-guide.html": {
+      "rel_path": "blog/hotel-av-system-planning-guide.html",
+      "title": "Hotel AV Systems: Guest Rooms, Banquets and Public | GPSPL",
+      "title_len": 58,
+      "title_status": "OK",
+      "desc": "Plan hotel AV by guest-room, banquet, meeting and public-area needs. Separate television procurement, signage, sound and operational support.",
+      "desc_len": 141,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/hotel-av-system-planning-guide",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Hotel AV Systems: Guest Rooms, Banquets and Public Spaces"
+      ],
+      "h2_count": 12,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -984,8 +1509,95 @@
       "h1s": [
         "Huddle Room Video Conferencing Setup Guide 2026: Equipment, Audio, Camera & BOQ"
       ],
-      "h2_count": 6,
+      "h2_count": 7,
       "h3_count": 7,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/indoor-outdoor-led-display-buying-guide.html": {
+      "rel_path": "blog/indoor-outdoor-led-display-buying-guide.html",
+      "title": "Indoor vs Outdoor LED Displays: Site and Procurement | GPSPL",
+      "title_len": 60,
+      "title_status": "OK",
+      "desc": "Choose indoor or outdoor LED by environment, viewing distance, structure, access and content. Compare the complete installation scope before ordering.",
+      "desc_len": 150,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/indoor-outdoor-led-display-buying-guide",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Indoor vs Outdoor LED Displays: Site and Procurement Checklist"
+      ],
+      "h2_count": 12,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/interactive-panel-vs-projector-classroom.html": {
+      "rel_path": "blog/interactive-panel-vs-projector-classroom.html",
+      "title": "Interactive Panel vs Projector: A Classroom Buying Guide | GPSPL",
+      "title_len": 64,
+      "title_status": "OK",
+      "desc": "Compare classroom panels and projectors by student visibility, teaching workflow, lighting, mounting, support and existing equipment reuse.",
+      "desc_len": 139,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/interactive-panel-vs-projector-classroom",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Interactive Panel vs Projector: A Classroom Buying Guide"
+      ],
+      "h2_count": 12,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/lcd-video-wall-vs-direct-view-led.html": {
+      "rel_path": "blog/lcd-video-wall-vs-direct-view-led.html",
+      "title": "LCD Video Wall vs Direct-View LED: Compare the | GPSPL",
+      "title_len": 54,
+      "title_status": "OK",
+      "desc": "Compare LCD video walls and direct-view LED for control rooms, reception and retail using content, viewing distance, access and total project scope.",
+      "desc_len": 148,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/lcd-video-wall-vs-direct-view-led",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "LCD Video Wall vs Direct-View LED: Compare the Installed System"
+      ],
+      "h2_count": 12,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -1085,6 +1697,64 @@
       ],
       "schema_valid": true
     },
+    "blog/new-office-av-infrastructure-planning.html": {
+      "rel_path": "blog/new-office-av-infrastructure-planning.html",
+      "title": "New Office AV Infrastructure: A Planning and Fit-Out | GPSPL",
+      "title_len": 60,
+      "title_status": "OK",
+      "desc": "Coordinate AV with office interiors, IT and electrical work before ceilings close. Plan room standards, cable paths and phased commissioning.",
+      "desc_len": 141,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/new-office-av-infrastructure-planning",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "New Office AV Infrastructure: A Planning and Fit-Out Checklist"
+      ],
+      "h2_count": 12,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/pa-vs-background-music-system.html": {
+      "rel_path": "blog/pa-vs-background-music-system.html",
+      "title": "PA vs Background Music Systems: Plan Speech, Music and | GPSPL",
+      "title_len": 62,
+      "title_status": "OK",
+      "desc": "Compare announcement and background-music requirements for offices, retail and hospitality. Define zones, priorities, controls and installation scope.",
+      "desc_len": 150,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/pa-vs-background-music-system",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "PA vs Background Music Systems: Plan Speech, Music and Zones"
+      ],
+      "h2_count": 12,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
     "blog/podcast-recording-broadcast-studio-setup-cost-india.html": {
       "rel_path": "blog/podcast-recording-broadcast-studio-setup-cost-india.html",
       "title": "Podcast & Broadcast Studio Setup Cost India | GPSPL",
@@ -1129,8 +1799,37 @@
       "h1s": [
         "Professional Audio System for Auditorium \u2014 Complete Buyer's Guide"
       ],
-      "h2_count": 6,
+      "h2_count": 7,
       "h3_count": 11,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/restaurant-hotel-background-music-planning.html": {
+      "rel_path": "blog/restaurant-hotel-background-music-planning.html",
+      "title": "Background Music for Hotels and Restaurants: A | GPSPL",
+      "title_len": 54,
+      "title_status": "OK",
+      "desc": "Specify restaurant and hotel background music by zones, listening comfort, staff controls, source ownership and realistic installation conditions.",
+      "desc_len": 146,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/restaurant-hotel-background-music-planning",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Background Music for Hotels and Restaurants: A Practical Brief"
+      ],
+      "h2_count": 12,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -1158,7 +1857,7 @@
       "h1s": [
         "Retail Digital Signage & Commercial Display Guide 2026: LED Walls, Menu Boards & CMS"
       ],
-      "h2_count": 7,
+      "h2_count": 9,
       "h3_count": 8,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1187,8 +1886,37 @@
       "h1s": [
         "Samsung Business TV & Commercial Signage Guide: BEFX, QBC & QMC Series Compared (2026)"
       ],
-      "h2_count": 5,
+      "h2_count": 6,
       "h3_count": 8,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/sitc-av-projects-explained.html": {
+      "rel_path": "blog/sitc-av-projects-explained.html",
+      "title": "SITC in AV Projects: Supply, Installation, Testing and | GPSPL",
+      "title_len": 62,
+      "title_status": "OK",
+      "desc": "Understand what AV SITC should include, how to separate responsibilities and which acceptance records buyers should request before project handover.",
+      "desc_len": 148,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/sitc-av-projects-explained",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "SITC in AV Projects: Supply, Installation, Testing and Commissioning"
+      ],
+      "h2_count": 13,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -1245,7 +1973,7 @@
       "h1s": [
         "Smart Classroom Solutions 2026: Interactive Displays, Audio & Hybrid Teaching Setup"
       ],
-      "h2_count": 6,
+      "h2_count": 7,
       "h3_count": 4,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1274,8 +2002,37 @@
       "h1s": [
         "Top AV System Integrators in India: 2026 Enterprise Buyer's Guide & Evaluation Framework"
       ],
-      "h2_count": 8,
+      "h2_count": 9,
       "h3_count": 11,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/university-campus-av-infrastructure.html": {
+      "rel_path": "blog/university-campus-av-infrastructure.html",
+      "title": "University AV Infrastructure: Plan Classrooms, Halls | GPSPL",
+      "title_len": 60,
+      "title_status": "OK",
+      "desc": "Build a campus AV room schedule covering teaching, lecture capture, auditoriums, signage and support without forcing one package into every room.",
+      "desc_len": 145,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/university-campus-av-infrastructure",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "University AV Infrastructure: Plan Classrooms, Halls and Support"
+      ],
+      "h2_count": 12,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -1419,8 +2176,8 @@
       "h1s": [
         "CCTV Command & Control Room (NOC / SOC) Video Wall Integration"
       ],
-      "h2_count": 7,
-      "h3_count": 15,
+      "h2_count": 8,
+      "h3_count": 16,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -1435,11 +2192,11 @@
     },
     "conference-room-solutions.html": {
       "rel_path": "conference-room-solutions.html",
-      "title": "Conference Room AV Solutions Delhi NCR | GPSPL",
-      "title_len": 46,
+      "title": "Conference Room Setup Delhi NCR | Boardroom AV | GPSPL",
+      "title_len": 54,
       "title_status": "OK",
-      "desc": "Turnkey conference room solution provider in Delhi NCR. Complete boardroom setup, video conferencing, Shure ceiling mics, and displays. Get direct OEM pricing.",
-      "desc_len": 159,
+      "desc": "Plan a complete boardroom or meeting-room setup: display, camera, microphones, speakers, control and Teams or Zoom integration. Request a site survey.",
+      "desc_len": 150,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/conference-room-solutions",
       "canonical_status": "OK",
@@ -1448,8 +2205,8 @@
       "h1s": [
         "Turnkey Conference Room Solution Provider in Delhi NCR & Boardroom AV"
       ],
-      "h2_count": 12,
-      "h3_count": 19,
+      "h2_count": 13,
+      "h3_count": 24,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -1536,7 +2293,7 @@
       "h1s": [
         "Corporate AV, Boardroom & Conference Room Projects"
       ],
-      "h2_count": 6,
+      "h2_count": 7,
       "h3_count": 15,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1546,7 +2303,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -1582,11 +2340,11 @@
     },
     "digital-signage-solutions.html": {
       "rel_path": "digital-signage-solutions.html",
-      "title": "Digital Signage Displays & Solutions Delhi NCR | GPSPL",
-      "title_len": 54,
+      "title": "Digital Signage Company Delhi NCR | LG & Samsung | GPSPL",
+      "title_len": 56,
       "title_status": "OK",
-      "desc": "Premier digital signage company in Delhi NCR. Samsung MagicINFO & LG SuperSign displays, 4K digital standees, video walls & cloud CMS. Call +91 89208 30377.",
-      "desc_len": 156,
+      "desc": "Commercial displays, digital standees and signage CMS for retail, offices, hotels and hospitals. Request LG or Samsung supply and installation.",
+      "desc_len": 143,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/digital-signage-solutions",
       "canonical_status": "OK",
@@ -1595,8 +2353,8 @@
       "h1s": [
         "Digital Signage Company in Delhi NCR & Commercial Displays"
       ],
-      "h2_count": 15,
-      "h3_count": 25,
+      "h2_count": 17,
+      "h3_count": 27,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -1605,7 +2363,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "BreadcrumbList"
+        "BreadcrumbList",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -1711,7 +2470,7 @@
       "h1s": [
         "School, College & University AV Projects"
       ],
-      "h2_count": 6,
+      "h2_count": 7,
       "h3_count": 15,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1721,7 +2480,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -1769,7 +2529,7 @@
       "h1s": [
         "Frequently Asked Questions"
       ],
-      "h2_count": 10,
+      "h2_count": 11,
       "h3_count": 1,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1779,7 +2539,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -1827,7 +2588,7 @@
       "h1s": [
         "Government & PSU AV Solution Provider in Delhi NCR | GeM Partner & Command Centers"
       ],
-      "h2_count": 5,
+      "h2_count": 6,
       "h3_count": 11,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1837,17 +2598,18 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
     "healthcare-projects.html": {
       "rel_path": "healthcare-projects.html",
-      "title": "Hospital OPD Displays, Queue Signage & Healthcare AV | GPSPL",
-      "title_len": 60,
+      "title": "Hospital OPD Displays & Healthcare AV Delhi NCR | GPSPL",
+      "title_len": 55,
       "title_status": "OK",
-      "desc": "Hospital OPD token displays, waiting-area signage, announcement audio and conference-room AV. Request display supply or integration in Delhi NCR and India.",
-      "desc_len": 155,
+      "desc": "OPD queue displays, wayfinding signage, telemedicine rooms and hospital AV integration. Discuss a single department or multi-site healthcare rollout.",
+      "desc_len": 149,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/healthcare-projects",
       "canonical_status": "OK",
@@ -1856,7 +2618,7 @@
       "h1s": [
         "Hospital OPD Displays, Digital Signage & Healthcare AV"
       ],
-      "h2_count": 7,
+      "h2_count": 9,
       "h3_count": 16,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1866,7 +2628,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -1885,8 +2648,8 @@
       "h1s": [
         "Hotel & Hospitality AV Solution Provider in Delhi NCR | Banquet LED Walls & Pro Audio"
       ],
-      "h2_count": 8,
-      "h3_count": 14,
+      "h2_count": 9,
+      "h3_count": 15,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -1903,11 +2666,11 @@
     },
     "index.html": {
       "rel_path": "index.html",
-      "title": "Turnkey AV System Integrator Delhi NCR & India | GPSPL",
-      "title_len": 54,
+      "title": "AV System Integrator Delhi NCR | Turnkey Solutions | GPSPL",
+      "title_len": 58,
       "title_status": "OK",
-      "desc": "Delhi NCR's turnkey AV system integrator and direct OEM distributor since 1997. Conference rooms, active LED walls, auditoriums, and smart classrooms.",
-      "desc_len": 150,
+      "desc": "Plan conference rooms, Active LED walls, professional audio, signage and classroom AV with GPSPL. Request equipment supply or turnkey integration.",
+      "desc_len": 146,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/",
       "canonical_status": "OK",
@@ -2051,8 +2814,8 @@
       "title": "LG NU88C Commercial TV Price India (43\"-65\") | GPSPL",
       "title_len": 52,
       "title_status": "OK",
-      "desc": "Authorized LG NU88C commercial hotel TV supplier Delhi NCR & India. Pro:Centric hospitality management, 4K UHD commercial panel, hotel mode. Call +91 89208 30377.",
-      "desc_len": 162,
+      "desc": "Request LG NU88C commercial TV pricing for hotels, hospitals and corporate spaces. Compare 43-inch to 65-inch models, quantity and installation scope.",
+      "desc_len": 150,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/lg-commercial-tv-nu88c",
       "canonical_status": "OK",
@@ -2081,8 +2844,8 @@
       "title": "LG UA831C 4K Commercial TV Price in India | GPSPL",
       "title_len": 49,
       "title_status": "OK",
-      "desc": "Authorized LG UA831C commercial TV supplier Delhi NCR & Pan-India. 4K UHD, HDR10 Pro, commercial-grade components, 3-yr warranty. Call +91 89208 30377.",
-      "desc_len": 151,
+      "desc": "Request LG UA831C commercial TV pricing for retail, hospitality and meeting spaces. Compare 43-inch to 75-inch models, quantities and installation scope.",
+      "desc_len": 153,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/lg-commercial-tv-ua831c",
       "canonical_status": "OK",
@@ -2312,21 +3075,21 @@
     },
     "professional-audio-solutions.html": {
       "rel_path": "professional-audio-solutions.html",
-      "title": "Professional Audio & Sound System Setup NCR | GPSPL",
+      "title": "JBL Professional Audio Integrator Delhi NCR | GPSPL",
       "title_len": 51,
       "title_status": "OK",
-      "desc": "Commercial gym, fitness studio, and pro audio solution provider in Delhi NCR. Wholesale supply of JBL Commercial, Crown amps, and Shure mics from GPSPL.",
-      "desc_len": 152,
+      "desc": "Plan JBL speakers, microphones, amplifiers and DSP for offices, auditoriums, hospitality and religious venues. Request supply or sound-system integration.",
+      "desc_len": 154,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/professional-audio-solutions",
       "canonical_status": "OK",
       "robots": "index, follow, max-image-preview:large",
       "robots_status": "OK",
       "h1s": [
-        "Commercial Gym & Pro Audio Solution Provider in Delhi NCR | JBL & Crown"
+        "JBL Professional Audio & Sound System Integration in Delhi NCR"
       ],
-      "h2_count": 22,
-      "h3_count": 20,
+      "h2_count": 24,
+      "h3_count": 21,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -2336,7 +3099,8 @@
       "og_status": "OK",
       "schema_types": [
         "Unknown",
-        "BreadcrumbList"
+        "BreadcrumbList",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -2429,21 +3193,21 @@
     },
     "religious-place-av-solutions.html": {
       "rel_path": "religious-place-av-solutions.html",
-      "title": "Religious Place Sound & AV Solution Provider Delhi NCR | GPSPL",
-      "title_len": 62,
+      "title": "Religious Place Sound System Delhi NCR | GPSPL",
+      "title_len": 46,
       "title_status": "OK",
-      "desc": "Religious place sound and AV solutions in Delhi NCR. Clear speech, JBL column speakers for Mandirs and Gurudwaras, outdoor coverage, and LED walls from GPSPL.",
-      "desc_len": 158,
+      "desc": "Plan clear speech, devotional music, JBL speakers, microphones, outdoor coverage and live-darshan displays for temples, gurdwaras, mosques and churches.",
+      "desc_len": 152,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/religious-place-av-solutions",
       "canonical_status": "OK",
       "robots": "index, follow, max-image-preview:large",
       "robots_status": "OK",
       "h1s": [
-        "Religious Place Sound & AV Solution Provider in Delhi NCR | Gurudwara & Mandir Acoustics"
+        "Religious Place Sound Systems & AV Integration in Delhi NCR"
       ],
-      "h2_count": 10,
-      "h3_count": 2,
+      "h2_count": 12,
+      "h3_count": 3,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -2452,7 +3216,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Service"
+        "Service",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -2577,8 +3342,8 @@
       "title": "Samsung Business TV BEFX-H2 Price in India | GPSPL",
       "title_len": 50,
       "title_status": "OK",
-      "desc": "Authorized Samsung BEFX-H2 Business TV wholesale supplier in Delhi NCR & Pan-India. 43",
-      "desc_len": 86,
+      "desc": "Request Samsung BEFX-H2 Business TV pricing for 43-inch to 85-inch retail, office and hospitality requirements. Single units and bulk supply enquiries.",
+      "desc_len": 151,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/samsung-business-tv-befx-h2",
       "canonical_status": "OK",
@@ -2657,18 +3422,18 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Product",
+        "WebPage",
         "FAQPage"
       ],
       "schema_valid": true
     },
     "smart-classroom-solutions.html": {
       "rel_path": "smart-classroom-solutions.html",
-      "title": "Smart Classroom Solutions & Interactive Panels | GPSPL",
+      "title": "Smart Classroom Setup Delhi NCR | Education AV | GPSPL",
       "title_len": 54,
       "title_status": "OK",
-      "desc": "Direct smart classroom solution provider in Delhi NCR for schools and colleges. 4K interactive panels, digital podiums, and teaching audio from GPSPL.",
-      "desc_len": 150,
+      "desc": "Interactive panels, teaching audio, digital podiums and hybrid-learning cameras for schools and colleges. Discuss one classroom or a campus rollout.",
+      "desc_len": 148,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/smart-classroom-solutions",
       "canonical_status": "OK",
@@ -2677,8 +3442,8 @@
       "h1s": [
         "Turnkey Smart Classroom Solution Provider in Delhi NCR & Education AV"
       ],
-      "h2_count": 9,
-      "h3_count": 4,
+      "h2_count": 11,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -2687,7 +3452,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -2822,7 +3588,7 @@
       "h1s": [
         "Turnkey AV system integration for conference rooms, campuses and commercial venues"
       ],
-      "h2_count": 5,
+      "h2_count": 6,
       "h3_count": 10,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -2851,7 +3617,7 @@
       "h1s": [
         "Teams, Zoom & BYOD Collaboration Planning"
       ],
-      "h2_count": 23,
+      "h2_count": 24,
       "h3_count": 55,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -2861,7 +3627,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },

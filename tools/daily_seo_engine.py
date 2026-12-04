@@ -91,8 +91,9 @@ def build_geo_section_html(task):
     <div class="gpspl-geo-cta-bar">
       <p class="gpspl-geo-cta-copy"><strong>Planning an AV deployment in Delhi NCR or Pan-India?</strong> Speak directly with GPSPL's engineering desk (Est. 1997, Nehru Place).</p>
       <div class="gpspl-geo-cta-actions">
-        <a href="{cta_link}" class="gpspl-geo-btn-primary">{cta_text}</a>
-        <a href="https://wa.me/918920830377" target="_blank" rel="noopener noreferrer" class="gpspl-geo-btn-secondary">WhatsApp +91 89208 30377</a>
+        <a href="tel:+918920830377" class="gpspl-geo-btn-primary">Call +91 89208 30377</a>
+        <a href="{cta_link}" class="gpspl-geo-btn-primary" style="background:#1e3a8a;">{cta_text}</a>
+        <a href="https://wa.me/918920830377" target="_blank" rel="noopener noreferrer" class="gpspl-geo-btn-secondary">WhatsApp Quote</a>
       </div>
     </div>
   </div>
@@ -207,6 +208,7 @@ def check_analytics_credentials():
 def main():
     parser = argparse.ArgumentParser(description="GPSPL Autonomous Daily SEO & GEO Engine")
     parser.add_argument("--dry-run", action="store_true", help="Simulate without modifying files")
+    parser.add_argument("--run-all", action="store_true", help="Apply all pending backlog tasks in one batch")
     args = parser.parse_args()
 
     now_ist = datetime.now(IST)
@@ -224,20 +226,24 @@ def main():
     backlog = load_json(backlog_path, [])
 
     completed_ids = set(history.get("completed_ids", []))
-    selected_task = None
-    for item in sorted(backlog, key=lambda x: x.get("priority", 999)):
-        if item["id"] not in completed_ids:
-            selected_task = item
-            break
+    pending_tasks = [item for item in sorted(backlog, key=lambda x: x.get("priority", 999)) if item["id"] not in completed_ids]
+    tasks_to_run = pending_tasks if args.run_all else pending_tasks[:1]
+    selected_task = tasks_to_run[0] if tasks_to_run else None
 
-    backup_html = None
+    backups = {}
     change_status = "No pending backlog tasks"
     reverted = False
 
-    if selected_task:
-        print(f"\nSelected Task [{selected_task['id']}]: {selected_task['target_file']}")
-        backup_html, change_status = apply_geo_faq_upgrade(selected_task, today_str, dry_run=args.dry_run)
-        print(f"Action Result: {change_status}")
+    if tasks_to_run:
+        applied_files = []
+        for task in tasks_to_run:
+            print(f"\nSelected Task [{task['id']}]: {task['target_file']}")
+            orig_html, msg = apply_geo_faq_upgrade(task, today_str, dry_run=args.dry_run)
+            if orig_html is not None:
+                backups[task["target_file"]] = orig_html
+            applied_files.append(task["target_file"])
+            print(f"Action Result: {msg}")
+        change_status = f"Applied GEO Q&A + FAQPage JSON-LD + Call/WhatsApp CTA to {len(applied_files)} page(s): {', '.join(applied_files)}"
     else:
         print("\nAll backlog tasks completed. Running maintenance & audit pass only.")
 
@@ -248,30 +254,31 @@ def main():
         status_tag = "PASS" if vr["passed"] else "FAIL"
         print(f"  [{status_tag}] {vr['name']}")
 
-    if not val_ok and selected_task and backup_html is not None and not args.dry_run:
-        target_path = os.path.join(ROOT_DIR, selected_task["target_file"])
-        with open(target_path, "w", encoding="utf-8") as f:
-            f.write(backup_html)
+    if not val_ok and backups and not args.dry_run:
+        for rel_file, orig_html in backups.items():
+            with open(os.path.join(ROOT_DIR, rel_file), "w", encoding="utf-8") as f:
+                f.write(orig_html)
         reverted = True
         change_status = "REVERTED due to validation failure"
-        print(f"\n[!] Validation failed. Reverted {selected_task['target_file']} to preserve site integrity.")
+        print(f"\n[!] Validation failed. Reverted {len(backups)} file(s) to preserve site integrity.")
 
     # 4. Re-audit after change
-    after_snapshot = seo_geo_lead_auditor.run_audit() if (selected_task and not args.dry_run and not reverted) else before_snapshot
+    after_snapshot = seo_geo_lead_auditor.run_audit() if (tasks_to_run and not args.dry_run and not reverted) else before_snapshot
     analytics_info = check_analytics_credentials()
 
     # 5. Update history.json
-    if selected_task and val_ok and not args.dry_run and not reverted:
-        history["completed_ids"].append(selected_task["id"])
-        history["runs"].append({
-            "date": today_str,
-            "timestamp_ist": now_ist.isoformat(),
-            "task_id": selected_task["id"],
-            "target_file": selected_task["target_file"],
-            "status": "SUCCESS",
-            "avg_geo_score": after_snapshot["avg_geo_score"],
-            "avg_conversion_score": after_snapshot["avg_conversion_score"],
-        })
+    if tasks_to_run and val_ok and not args.dry_run and not reverted:
+        for task in tasks_to_run:
+            history["completed_ids"].append(task["id"])
+            history["runs"].append({
+                "date": today_str,
+                "timestamp_ist": now_ist.isoformat(),
+                "task_id": task["id"],
+                "target_file": task["target_file"],
+                "status": "SUCCESS",
+                "avg_geo_score": after_snapshot["avg_geo_score"],
+                "avg_conversion_score": after_snapshot["avg_conversion_score"],
+            })
         save_json(history_path, history)
 
     # 6. Write Daily Report

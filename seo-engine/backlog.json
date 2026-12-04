@@ -210,5 +210,143 @@
         "a": "Key factors include display size relative to classroom depth (65\", 75\", or 86\" 4K anti-glare interactive flat panels), Google EDLA or OS compatibility, teacher wireless microphone clarity, lecture-capture camera placement, surge/UPS protection, and fast local service SLA."
       }
     ]
+  },
+  {
+    "id": "geo-smart-classroom-solutions",
+    "priority": 9,
+    "type": "geo_faq_upgrade",
+    "target_file": "smart-classroom-solutions.html",
+    "intent": "commercial",
+    "keywords": ["smart classroom solutions India", "interactive flat panel display", "classroom AV solutions Delhi NCR"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD covering IFPD sizing (65/75/86 inch), Google EDLA panels, digital podiums, and 4-hour campus SLA.",
+    "section_kicker": "Education AV Buyer FAQ",
+    "section_title": "Smart Classroom & Interactive Display Questions Answered",
+    "cta_link": "/contact",
+    "cta_text": "Request Direct OEM Classroom Quote",
+    "faqs": [
+      {
+        "q": "What size Interactive Flat Panel (IFPD) is right for a 40-to-60 seat classroom?",
+        "a": "A 75-inch 4K Interactive Flat Panel works well for standard 30-to-45 seat classrooms, while 86-inch panels are recommended for larger 50-to-80 seat lecture rooms so back-row students can read fine text clearly."
+      },
+      {
+        "q": "What is included in a complete turnkey smart classroom setup?",
+        "a": "A complete classroom setup includes a 4K anti-glare Interactive Flat Panel (LG CreateBoard or Samsung WAC), a digital teaching podium or lectern, a wireless teacher microphone with classroom speakers, an optional AI auto-tracking lecture capture camera, and structured cabling."
+      }
+    ]
+  },
+  {
+    "id": "geo-professional-audio-solutions",
+    "priority": 10,
+    "type": "geo_faq_upgrade",
+    "target_file": "professional-audio-solutions.html",
+    "intent": "commercial",
+    "keywords": ["professional audio systems India", "auditorium sound system", "line array speaker installation Delhi NCR"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD covering line array engineering, RT60 acoustic treatment, and Dante DSP tuning.",
+    "section_kicker": "Pro Audio Engineering FAQ",
+    "section_title": "Professional Sound & Auditorium Audio Questions Answered",
+    "cta_link": "/auditorium-av-solutions",
+    "cta_text": "Explore Auditorium AV Solutions",
+    "faqs": [
+      {
+        "q": "Why do auditoriums and town halls need line-array speakers and acoustic tuning?",
+        "a": "Large rooms suffer from uneven sound coverage and reverberation (echo). Line-array speakers (such as Harman JBL) paired with BSS/Q-SYS DSP processing and RT60 acoustic wall panels deliver uniform speech intelligibility from the front row to the balcony without feedback."
+      },
+      {
+        "q": "What wireless microphone systems are best for corporate town halls and auditoriums?",
+        "a": "Digital UHF wireless microphone systems from Shure or Sennheiser provide encrypted, interference-free multi-channel reception with low latency for keynote speakers, panel discussions, and Q&A sessions."
+      }
+    ]
+  },
+  {
+    "id": "geo-unified-communication-collaboration",
+    "priority": 11,
+    "type": "geo_faq_upgrade",
+    "target_file": "unified-communication-collaboration.html",
+    "intent": "commercial",
+    "keywords": ["video conferencing solutions", "Microsoft Teams Rooms India", "Zoom Rooms integrator Delhi NCR"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD covering Microsoft Teams Rooms vs Zoom Rooms vs BYOD and ceiling microphone acoustics.",
+    "section_kicker": "Unified Communications FAQ",
+    "section_title": "Video Conferencing & Hybrid Collaboration Questions Answered",
+    "cta_link": "/conference-room-solutions",
+    "cta_text": "Design Your Video Conferencing Room",
+    "faqs": [
+      {
+        "q": "Should a company deploy Microsoft Teams Rooms, Zoom Rooms, or USB-C BYOD?",
+        "a": "Executive boardrooms and high-usage rooms benefit from native Microsoft Teams Rooms (MTR) or Zoom Rooms appliances for one-touch meeting joins without a laptop, while huddle rooms often use wireless BYOD solutions like Barco ClickShare for multi-platform flexibility."
+      },
+      {
+        "q": "How do ceiling beamforming microphones improve hybrid meetings?",
+        "a": "Ceiling arrays such as Shure MXA920 track active speakers automatically from overhead, keep the conference table completely clutter-free, and integrate with DSP echo cancellation so remote participants hear natural, echo-free speech."
+      }
+    ]
+  },
+  {
+    "id": "geo-corporate-projects",
+    "priority": 12,
+    "type": "geo_faq_upgrade",
+    "target_file": "corporate-projects.html",
+    "intent": "commercial",
+    "keywords": ["corporate AV projects Delhi NCR", "office boardroom AV fitout", "enterprise AV integrator"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD for corporate office AV fitouts, multi-room standardization, and SLA support.",
+    "section_kicker": "Enterprise Fitout FAQ",
+    "section_title": "Corporate Office AV Project Questions Answered",
+    "cta_link": "/contact",
+    "cta_text": "Request Corporate AV Proposal",
+    "faqs": [
+      {
+        "q": "How does GPSPL standardize AV across multi-floor corporate offices?",
+        "a": "GPSPL builds repeatable room templates (huddle room, 10-seat meeting room, 20-seat executive boardroom, and town hall) using unified display, microphone, and control standards so employees get the same one-touch experience in every room."
+      },
+      {
+        "q": "When should AV integration be planned during an office interior fitout?",
+        "a": "AV coordination should begin during MEP and ceiling design so power, CAT6A/fiber conduits, acoustic wall backing, and display structural supports are built cleanly before false ceilings and furniture are closed."
+      }
+    ]
+  },
+  {
+    "id": "geo-education-projects",
+    "priority": 13,
+    "type": "geo_faq_upgrade",
+    "target_file": "education-projects.html",
+    "intent": "commercial",
+    "keywords": ["university AV projects", "campus smart classroom rollout", "college auditorium AV"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD for university and K-12 campus-wide AV deployments.",
+    "section_kicker": "Campus Infrastructure FAQ",
+    "section_title": "University & School AV Project Questions Answered",
+    "cta_link": "/smart-classroom-solutions",
+    "cta_text": "Explore Smart Classroom Solutions",
+    "faqs": [
+      {
+        "q": "Can GPSPL execute bulk smart classroom rollouts during semester breaks?",
+        "a": "Yes. With direct OEM stock allocations and dedicated Delhi NCR installation teams, GPSPL schedules phased classroom, lecture-theatre, and auditorium installations within tight academic calendar windows."
+      },
+      {
+        "q": "Do institutional orders include direct OEM warranty and training?",
+        "a": "Every deployment includes manufacturer-traceable OEM warranty documentation, faculty handover training, and optional multi-year campus AMC with 4-hour NCR response SLAs."
+      }
+    ]
+  },
+  {
+    "id": "geo-government-projects",
+    "priority": 14,
+    "type": "geo_faq_upgrade",
+    "target_file": "government-projects.html",
+    "intent": "commercial",
+    "keywords": ["government AV integration", "PSU command center video wall", "GeM AV system integrator"],
+    "summary": "Add GEO Q&A section and FAQPage JSON-LD for PSU command centers, ministry conference halls, and compliant OEM procurement.",
+    "section_kicker": "Public Sector & PSU FAQ",
+    "section_title": "Government & PSU AV Procurement Questions Answered",
+    "cta_link": "/command-control-center-av-solutions",
+    "cta_text": "Explore Command & Control Room AV",
+    "faqs": [
+      {
+        "q": "What AV infrastructure does GPSPL deliver for government ministries and PSUs?",
+        "a": "GPSPL designs and commissions 24/7 Operations Command & Control Room Active LED video walls, secure boardroom conferencing, auditorium sound reinforcement, and public-sector briefing halls with itemized technical BOQs."
+      },
+      {
+        "q": "Does GPSPL provide OEM authorization and compliant documentation for institutional tenders?",
+        "a": "Yes. Established in 1997, GPSPL supplies genuine Tier-1 OEM hardware with verifiable serial numbers, manufacturer authorization support, GST compliance, and structured warranty/AMC coverage."
+      }
+    ]
   }
 ]
