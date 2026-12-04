@@ -1,0 +1,137 @@
+GPSPL implementation report — 4 December 2026
+
+1. Audit and architecture
+Static HTML/JavaScript site, Netlify Functions and explicit clean-URL redirects. Existing 27 articles and 98 sitemap URLs preserved. Before audit covers 97 root/blog HTML files. Existing page titles/descriptions present; no missing local image/script assets observed. Resource listing was hand-maintained with a stale count. Before batch: 7 low-link pages; after: 1. No performance or ranking improvement is inferred from link counts.
+
+2. Changes implemented
+New repeatable static publishing pipeline; 15 original articles and procurement updates to 15 existing articles. 42 total articles in the complete library. All 30 requested topic intents mapped to unique existing/new URLs instead of creating duplicate guides. This is not 30 newly created URLs: 15 new + 15 retained-and-updated. New articles are concise complete guides, generally shorter than the suggested 900–1600 words. No word-count padding. Existing bodies retained, not comprehensively rewritten.
+
+3. Content architecture
+/av-guides complete HTML catalog; ten category routes; search with empty-state and reset support; related articles; service links; RSS /av-guides.xml. No pagination at this catalog size. New article content is in data/editorial/new-guides.json. Updated legacy sections in existing-guide-updates.json. PUBLISHING.txt documents workflow. No added dependencies.
+
+4. Keyword mapping
+data/editorial/keyword-map.json maps the 30 requested information intents to commercial destinations. commercial-keyword-map.json covers 35 pages/eight commercial groups, single/bulk/SITC and geographic constraints. Search volumes and current rankings unavailable; not fabricated. Existing transactional titles retained rather than churned. Technical references use relevant Shure and AVIXA sources linked in new articles.
+
+5. Technical and structured data
+124 sitemap URLs now include new articles, library and categories. Explicit redirects precede the existing catch-all. Existing robots policy retained. Article/BreadcrumbList schema for new articles; CollectionPage for categories. Visible publication and actual update dates included. New pages render complete useful text without JavaScript. JSON-LD checks are local validation, not Google rich-result approval.
+
+6. Conversion and analytics
+Preserved phone +91 8920830377 and global@gpspl.co.in, existing forms and consent-aware GA4 ID. Added blog_to_service_click carrying paths without query strings. Loaded existing analytics once on updated articles where absent. Calls, WhatsApp drafts and email clicks remain interactions, not received leads. No real messages sent; production inbox receipt and GA4 event ingestion unverified.
+
+7. Truthfulness and design
+Reused existing header/logo, footer and blog styles. Removed unsupported fixed 4.9/86+ review claim from shared footer; this is not a claim that every legacy inline copy has been removed. No fake project images, addresses, prices or certifications added. No new illustration inserted where installation provenance was unknown. New categories use responsive wrapping and the article layout stacks on mobile.
+
+8. Validation
+All 124 local routes HTTP200. Crawl/index, schema, architecture, editorial/filter/navigation-event, lead-attribution, mocked delivery, WhatsApp-context and hero-WhatsApp tests passed. npm run build passed. Rebuilding produced byte-identical generated outputs. Browser: catalog search for SITC returned one guide; article mobile view inspected with one H1 and no observed horizontal overflow. Catalog category spacing improved after desktop inspection. Local assets have no missing image/script references.
+
+9. Performance
+Static rendered content and small dependency-free filter avoid client-side content loading. No heavy image assets added. Existing homepage HTML is approximately 431KB and remains a performance review candidate. No measured CrUX/Core Web Vitals baseline or improvement claim. External fonts and icons preserved to avoid unrelated redesign.
+
+10. Access/evidence still required
+Fresh Search Console query/page/device/country comparison, Google sitemap status, GA4 conversions and GBP admin view not obtained for this implementation. No verification of Google indexing, Google/AI rankings or citations. Received sales records needed for genuine/qualified lead counts. OEM credentials, project evidence/photo permissions, historical publication dates and exact legacy technical/pricing claims require authoritative confirmation before broader rewriting. No fabricated case studies.
+
+11. Google Business Profile checklist (no external edits made)
+Verify owner access; correct sole phone/email/website; accurate address and service area; correct business categories based on actual operations; real opening hours; services with relevant landing pages; genuine photos with rights; current enquiry destination; received-call/message records. Do not create additional offices, reviews or duplicate profiles. Current gaps are unverified without account inspection.
+
+12. Newly authored URLs
+https://gpspl.co.in/blog/corporate-av-planning-delhi-ncr
+https://gpspl.co.in/blog/new-office-av-infrastructure-planning
+https://gpspl.co.in/blog/conference-room-microphone-selection-placement
+https://gpspl.co.in/blog/dsp-professional-audio-procurement-guide
+https://gpspl.co.in/blog/pa-vs-background-music-system
+https://gpspl.co.in/blog/indoor-outdoor-led-display-buying-guide
+https://gpspl.co.in/blog/lcd-video-wall-vs-direct-view-led
+https://gpspl.co.in/blog/interactive-panel-vs-projector-classroom
+https://gpspl.co.in/blog/university-campus-av-infrastructure
+https://gpspl.co.in/blog/hotel-av-system-planning-guide
+https://gpspl.co.in/blog/restaurant-hotel-background-music-planning
+https://gpspl.co.in/blog/sitc-av-projects-explained
+https://gpspl.co.in/blog/conference-room-av-boq-checklist
+https://gpspl.co.in/blog/av-project-lifecycle-design-commissioning
+https://gpspl.co.in/blog/av-equipment-procurement-corporate-buyers
+
+13. Updated existing URLs
+https://gpspl.co.in/blog/conference-room-av-setup-guide
+https://gpspl.co.in/blog/conference-room-video-conferencing-setup-cost-india
+https://gpspl.co.in/blog/huddle-room-video-conferencing-setup-guide
+https://gpspl.co.in/blog/boardroom-acoustic-treatment-dsp-tuning-echo-cancellation-guide
+https://gpspl.co.in/blog/professional-audio-auditorium-guide
+https://gpspl.co.in/blog/active-led-wall-pixel-pitch-sizing-cost-guide
+https://gpspl.co.in/blog/samsung-business-tv-commercial-signage-guide
+https://gpspl.co.in/blog/retail-digital-signage-video-wall-guide
+https://gpspl.co.in/blog/smart-classroom-solutions-interactive-displays-hybrid
+https://gpspl.co.in/blog/hospital-healthcare-av-integration-ot-streaming-telemedicine-guide
+https://gpspl.co.in/blog/top-av-system-integrators-india-buyers-guide
+https://gpspl.co.in/blog/av-over-ip-network-architecture-dante-sdvoe-enterprise-guide
+https://gpspl.co.in/blog/boardroom-automation-amx-crestron-touch-panel-guide
+https://gpspl.co.in/blog/enterprise-digital-signage-network-cms-guide
+https://gpspl.co.in/blog/amc-vs-one-time-repair
+
+14. Publication status
+Prepared and validated in repository. Git commit/push and live checks recorded separately at completion; do not assume local build equals public deployment.
+
+15. Changed files
+JS/analytics.js
+JS/editorial-filter.js
+SEO-ARCHITECTURE-AUDIT-2026-11-19.json
+_redirects
+av-guides.html
+av-guides.xml
+blog-category/av-integration.html
+blog-category/av-technology.html
+blog-category/corporate-av.html
+blog-category/digital-signage.html
+blog-category/education.html
+blog-category/healthcare.html
+blog-category/hospitality.html
+blog-category/led-and-video-walls.html
+blog-category/procurement-and-buying-guides.html
+blog-category/professional-audio.html
+blog/active-led-wall-pixel-pitch-sizing-cost-guide.html
+blog/amc-vs-one-time-repair.html
+blog/av-equipment-procurement-corporate-buyers.html
+blog/av-over-ip-network-architecture-dante-sdvoe-enterprise-guide.html
+blog/av-project-lifecycle-design-commissioning.html
+blog/boardroom-acoustic-treatment-dsp-tuning-echo-cancellation-guide.html
+blog/boardroom-automation-amx-crestron-touch-panel-guide.html
+blog/conference-room-av-boq-checklist.html
+blog/conference-room-av-setup-guide.html
+blog/conference-room-microphone-selection-placement.html
+blog/conference-room-video-conferencing-setup-cost-india.html
+blog/corporate-av-planning-delhi-ncr.html
+blog/dsp-professional-audio-procurement-guide.html
+blog/enterprise-digital-signage-network-cms-guide.html
+blog/hospital-healthcare-av-integration-ot-streaming-telemedicine-guide.html
+blog/hotel-av-system-planning-guide.html
+blog/huddle-room-video-conferencing-setup-guide.html
+blog/indoor-outdoor-led-display-buying-guide.html
+blog/interactive-panel-vs-projector-classroom.html
+blog/lcd-video-wall-vs-direct-view-led.html
+blog/new-office-av-infrastructure-planning.html
+blog/pa-vs-background-music-system.html
+blog/professional-audio-auditorium-guide.html
+blog/restaurant-hotel-background-music-planning.html
+blog/retail-digital-signage-video-wall-guide.html
+blog/samsung-business-tv-commercial-signage-guide.html
+blog/sitc-av-projects-explained.html
+blog/smart-classroom-solutions-interactive-displays-hybrid.html
+blog/top-av-system-integrators-india-buyers-guide.html
+blog/university-campus-av-infrastructure.html
+css/editorial.css
+data/blog.json
+data/editorial/IMPLEMENTATION-REPORT-2026-12-04.txt
+data/editorial/PUBLISHING.txt
+data/editorial/audit-before-2026-12-04.json
+data/editorial/catalog.json
+data/editorial/commercial-keyword-map.json
+data/editorial/existing-guide-updates.json
+data/editorial/keyword-map.json
+data/editorial/local-crawl-2026-12-04.json
+data/editorial/new-guides.json
+modules/footer.html
+package.json
+resources.html
+scripts/build-content.mjs
+scripts/qa-editorial.mjs
+scripts/qa-seo-architecture.mjs
+sitemap.xml

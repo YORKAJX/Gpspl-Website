@@ -427,6 +427,14 @@
         }
 
         // High-Intent Quote / BOQ Buttons
+        if (anchor.hasAttribute("data-blog-service")) {
+            return ["blog_to_service_click", {
+                article_path: window.location.pathname,
+                service_path: href.split(/[?#]/)[0],
+                cta_label: text
+            }];
+        }
+
         if (lowerText.includes("quote") || lowerText.includes("boq") || lowerText.includes("estimate") || lowerText.includes("pricing")) {
             return ["request_quote_click", {
                 cta_label: text,

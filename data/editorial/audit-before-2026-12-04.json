@@ -1,0 +1,781 @@
+{
+  "stack": "Static HTML/JS, Netlify Functions, clean routes via _redirects, hand-maintained resources hub and data/blog.json",
+  "rows": [
+    {
+      "file": "404.html",
+      "title": "Page Not Found (404) | GPSPL Technology Solutions",
+      "description": "The requested GPSPL website page could not be found.",
+      "h1": 1,
+      "bytes": 6684,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "about-gpspl.html",
+      "title": "About GPSPL | AV System Integrator &amp; Distributor India",
+      "description": "About GPSPL (Global Peripheral Solution Pvt. Ltd.). Turnkey AV system integration, technology distribution, and AMC support in Delhi NCR and India.",
+      "h1": 1,
+      "bytes": 50657,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "active-led-wall-installation.html",
+      "title": "LED Wall Installation & Commissioning Delhi NCR | GPSPL",
+      "description": "Plan LED wall mounting, site readiness, power, commissioning and handover in Delhi NCR and across India. Request a site-specific installation scope.",
+      "h1": 1,
+      "bytes": 98228,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "active-led-wall-solutions.html",
+      "title": "Active LED Video Wall Delhi NCR | Installation | GPSPL",
+      "description": "Plan an indoor or outdoor Active LED wall: pixel pitch, processor, mounting, power, installation and calibration. Request a site-specific quotation.",
+      "h1": 1,
+      "bytes": 87261,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "active-led-wall-supplier-noida.html",
+      "title": "Active LED Wall Supplier & Installation Noida | GPSPL",
+      "description": "Authorized Active LED video wall supplier in Noida & Greater Noida. P0.9 to P2.5 indoor & outdoor displays for boardrooms & atriums. Call +91 89208 30377.",
+      "h1": 1,
+      "bytes": 22111,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "amc-maintenance-services.html",
+      "title": "AV AMC Maintenance Services in Delhi NCR &amp; SLA Support | GPSPL",
+      "description": "Enterprise AV AMC maintenance services in Delhi NCR. 4-hour emergency SLA for boardrooms, video walls, Crestron, Shure &amp; auditoriums. Call +91 89208 30377.",
+      "h1": 1,
+      "bytes": 46176,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "audio-technologies.html",
+      "title": "Pro Audio Equipment Supply: Speakers, Microphones & DSP | GPSPL",
+      "description": "Enquire about speakers, microphones, amplifiers and DSP equipment. Share models, quantities and compatibility requirements for Delhi NCR or Pan-India supply.",
+      "h1": 1,
+      "bytes": 55379,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "audio-visual-integration.html",
+      "title": "AV System Integrator Delhi NCR | Turnkey Projects | GPSPL",
+      "description": "One accountable team for AV design, BOQ, supply, installation, programming and handover across conference rooms, campuses, hotels and public venues.",
+      "h1": 1,
+      "bytes": 103053,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "auditorium-av-solutions.html",
+      "title": "Auditorium AV Solutions & Sound Systems | GPSPL",
+      "description": "Turnkey auditorium AV solution provider in Delhi NCR for 100 to 1000+ seat venues. Line arrays, stage LED walls & acoustic design. Get direct OEM pricing from GPSPL.",
+      "h1": 1,
+      "bytes": 73525,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "av-project-discovery-consultation.html",
+      "title": "AV Solutions India: Single Equipment to Turnkey Projects | GPSPL",
+      "description": "Book a turnkey AV consultation in Delhi NCR. Get expert site surveys, BOQ estimates, and CAD drawings for boardrooms and LED walls. Contact GPSPL engineers today.",
+      "h1": 1,
+      "bytes": 50182,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "av-system-integrator-bangalore.html",
+      "title": "AV System Integrator Bangalore | Boardrooms & LED | GPSPL",
+      "description": "Leading AV system integrator in Bangalore. Turnkey boardrooms, fine-pitch active LED walls, and auditorium audio for tech campuses. Request an OEM quote from GPSPL.",
+      "h1": 1,
+      "bytes": 33943,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "av-system-integrator-delhi-ncr.html",
+      "title": "AV System Integrator Delhi NCR | Turnkey AV Setup | GPSPL",
+      "description": "Leading turnkey AV system integrator in Delhi NCR (Nehru Place since 1997). Boardrooms, active LED walls, auditoriums & commercial audio. Call +91 89208 30377.",
+      "h1": 1,
+      "bytes": 71145,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "av-system-integrator-gurgaon.html",
+      "title": "AV System Integrator Gurgaon | Boardroom AV Setup | GPSPL",
+      "description": "Premier turnkey AV system integrator in Gurgaon & Cyber City. Boardrooms, video conferencing, active LED walls & pro audio with 4-hr SLA. Call +91 89208 30377.",
+      "h1": 1,
+      "bytes": 36239,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "av-system-integrator-hyderabad.html",
+      "title": "AV System Integrator Hyderabad | Active LED & AV | GPSPL",
+      "description": "Top AV system integrator in Hyderabad. Turnkey boardroom AV, active LED walls, and conference systems for HITEC City enterprises. Contact GPSPL for direct OEM BOQ.",
+      "h1": 1,
+      "bytes": 33652,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "av-system-integrator-mumbai.html",
+      "title": "AV System Integrator Mumbai | Active LED & AV | GPSPL",
+      "description": "Premier AV system integrator in Mumbai. Turnkey corporate boardrooms, active LED walls, and studio setups for BKC enterprises. Contact GPSPL for wholesale pricing.",
+      "h1": 1,
+      "bytes": 33714,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "av-system-integrator-noida.html",
+      "title": "AV System Integrator Noida | Control Rooms & AV | GPSPL",
+      "description": "Turnkey AV system integrator in Noida. 24/7 command control rooms, active LED walls, and corporate boardrooms with direct OEM pricing. Request a GPSPL quote today.",
+      "h1": 1,
+      "bytes": 19779,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "av-technology-distribution.html",
+      "title": "AV Distributor &amp; Equipment Supply Delhi NCR, India | GPSPL",
+      "description": "Buy commercial TVs, JBL audio, PTZ cameras and interactive panels for your business. Request model, quantity, availability and installation details from GPSPL.",
+      "h1": 1,
+      "bytes": 80751,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "brand-detail.html",
+      "title": "Brand Detail | GPSPL Technology Distribution &amp; Integration",
+      "description": "Brand-specific technology supply, pricing, integration, warranty coordination, installation and support from GPSPL.",
+      "h1": 1,
+      "bytes": 13873,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "careers.html",
+      "title": "Careers at GPSPL | Join Our AV &amp; Digital Signage Team",
+      "description": "Explore career opportunities at Global Peripheral Solutions Pvt. Ltd. Join our enterprise team in Audio Visual, Active LED displays, and smart classrooms.",
+      "h1": 1,
+      "bytes": 69929,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "case-studies.html",
+      "title": "Enterprise AV &amp; IT Integration Case Studies India | GPSPL",
+      "description": "Explore real GPSPL AV and IT case studies across Delhi NCR: enterprise boardrooms, smart classrooms, hotel LED walls, and railway command control centers.",
+      "h1": 1,
+      "bytes": 69877,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "command-control-center-av-solutions.html",
+      "title": "CCTV Command &amp; Control Room Solution Provider Delhi NCR | GPSPL",
+      "description": "Turnkey command and control room AV solutions in Delhi NCR. 24x7 NOC/SOC video walls, PTZ monitoring, KVM switching, and UPS backup. Request a GPSPL quote.",
+      "h1": 1,
+      "bytes": 65038,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "conference-room-solutions.html",
+      "title": "Conference Room Setup Delhi NCR | Boardroom AV | GPSPL",
+      "description": "Plan a complete boardroom or meeting-room setup: display, camera, microphones, speakers, control and Teams or Zoom integration. Request a site survey.",
+      "h1": 1,
+      "bytes": 129256,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "contact.html",
+      "title": "Contact GPSPL | AV, IT &amp; Automation Enquiry",
+      "description": "Contact GPSPL for AV integration, conference room setup, active LED walls, digital signage, IT infrastructure, professional audio, UPS and AMC support.",
+      "h1": 1,
+      "bytes": 68548,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "control-automation.html",
+      "title": "AV Control &amp; Room Automation Delhi NCR, India | GPSPL",
+      "description": "Plan AV control for meeting rooms, auditoriums and hospitality spaces. Discuss touch panels, switching, user workflows and integration in Delhi NCR and India.",
+      "h1": 1,
+      "bytes": 52842,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "corporate-projects.html",
+      "title": "Corporate AV Projects Delhi NCR &amp; India | GPSPL",
+      "description": "Explore GPSPL corporate AV project work for Delhi NCR and India: boardrooms, video conferencing and workplace displays. Discuss a similar office project.",
+      "h1": 1,
+      "bytes": 41647,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "coworking-space-av-solutions.html",
+      "title": "Coworking & Commercial Office AV Solutions | GPSPL",
+      "description": "Turnkey commercial office fitout and coworking AV solutions in Delhi NCR. Meeting pods, interactive boardrooms, and digital signage. Contact GPSPL today.",
+      "h1": 1,
+      "bytes": 60382,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "digital-signage-solutions.html",
+      "title": "Digital Signage Company Delhi NCR | LG &amp; Samsung | GPSPL",
+      "description": "Commercial displays, digital standees and signage CMS for retail, offices, hotels and hospitals. Request LG or Samsung supply and installation.",
+      "h1": 1,
+      "bytes": 81155,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "digital-standee-supplier-india.html",
+      "title": "Digital Standee Supplier India | Single & Bulk Enquiries | GPSPL",
+      "description": "Commercial digital standees and vertical totem displays in India. Hardware supply, cloud CMS, and installation support across Delhi NCR from GPSPL.",
+      "h1": 1,
+      "bytes": 14527,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "directors-message.html",
+      "title": "Director's Message | Sanjay Khurana | GPSPL Leadership",
+      "description": "Read the leadership message from Sanjay Khurana, Director of GPSPL, on AV distribution, turnkey integration, quality installations, and AMC support.",
+      "h1": 1,
+      "bytes": 32726,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "downloads.html",
+      "title": "Download Product Brochures & Catalogs PDF | GPSPL",
+      "description": "Download official manufacturer datasheets and brochures for Samsung TVs, LG CreateBoard panels, JBL audio, and Active LED walls directly from GPSPL.",
+      "h1": 1,
+      "bytes": 43902,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "education-projects.html",
+      "title": "Education AV Projects Delhi NCR &amp; India | GPSPL",
+      "description": "Explore GPSPL education AV project work for Delhi NCR and India: interactive displays, classroom audio and learning spaces. Discuss your campus requirements.",
+      "h1": 1,
+      "bytes": 41139,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "experience-center-av-solutions.html",
+      "title": "Experience Center &amp; Studio AV Delhi NCR, India | GPSPL",
+      "description": "Plan AV for experience centers, showrooms and studios: LED displays, audio, interactive content and control. Discuss equipment supply or turnkey integration.",
+      "h1": 1,
+      "bytes": 48676,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "faq.html",
+      "title": "FAQ | GPSPL AV, IT, Display &amp; Support Questions",
+      "description": "Frequently asked questions about GPSPL technology supply, AV integration, project delivery, warranty support, AMC and enterprise deployments.",
+      "h1": 1,
+      "bytes": 38952,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "featured-projects.html",
+      "title": "Featured AV Integration Projects India | GPSPL Case Proof",
+      "description": "View featured AV integration projects by GPSPL, showcasing boardrooms, active LED video walls, smart classrooms, and pro audio setups in India.",
+      "h1": 1,
+      "bytes": 41663,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "government-projects.html",
+      "title": "Government & PSU Turnkey AV Solutions | GPSPL",
+      "description": "GeM-registered government AV solution provider in Delhi NCR. 24/7 CCTV command centers, NOC video walls, and PSU auditoriums with direct OEM authorization.",
+      "h1": 1,
+      "bytes": 21717,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "healthcare-projects.html",
+      "title": "Hospital OPD Displays &amp; Healthcare AV Delhi NCR | GPSPL",
+      "description": "OPD queue displays, wayfinding signage, telemedicine rooms and hospital AV integration. Discuss a single department or multi-site healthcare rollout.",
+      "h1": 1,
+      "bytes": 43994,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "hotel-hospitality-av-solutions.html",
+      "title": "Hotel &amp; Hospitality AV Solution Provider Delhi NCR | GPSPL",
+      "description": "Hotel and hospitality AV solution provider in Delhi NCR: banquet LED walls, hotel TVs, meeting rooms, architectural sound &amp; background music. Call +91 89208 30377.",
+      "h1": 1,
+      "bytes": 53904,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "index.html",
+      "title": "AV System Integrator Delhi NCR | Turnkey Solutions | GPSPL",
+      "description": "Plan conference rooms, Active LED walls, professional audio, signage and classroom AV with GPSPL. Request equipment supply or turnkey integration.",
+      "h1": 1,
+      "bytes": 431510,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "industries.html",
+      "title": "AV Solutions by Industry Delhi NCR &amp; India | GPSPL",
+      "description": "Explore AV supply, upgrades and turnkey projects for offices, education, hotels, healthcare, retail, government, BFSI, property, media, automotive and gyms.",
+      "h1": 1,
+      "bytes": 124513,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "interactive-display-solutions.html",
+      "title": "Interactive Displays & 4K Smart Boards | GPSPL",
+      "description": "Tier-1 interactive display supplier in Delhi NCR. 4K IFPDs (65, 75, 86, 98 inch) with Google EDLA, Android 14/15, LG CreateBoard &amp; Samsung. Call +91 89208 30377.",
+      "h1": 1,
+      "bytes": 52100,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "it-infrastructure-solutions.html",
+      "title": "IT Equipment &amp; Printer Supply Delhi NCR, India | GPSPL",
+      "description": "Enterprise IT equipment, Epson printers, and server infrastructure supply in Delhi NCR and across India. Share your requirements for a direct GPSPL quote.",
+      "h1": 1,
+      "bytes": 54426,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "kvm-av-switching-solutions.html",
+      "title": "KVM &amp; AV Switching Solutions Delhi NCR, India | GPSPL",
+      "description": "Discuss KVM, AV switching, signal distribution and operator connectivity for offices and control rooms. Request supply or integration in Delhi NCR and India.",
+      "h1": 1,
+      "bytes": 41991,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "lg-commercial-tv-nu88c.html",
+      "title": "LG NU88C Commercial TV Price India (43\"-65\") | GPSPL",
+      "description": "Request LG NU88C commercial TV pricing for hotels, hospitals and corporate spaces. Compare 43-inch to 65-inch models, quantity and installation scope.",
+      "h1": 1,
+      "bytes": 68938,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "lg-commercial-tv-ua831c.html",
+      "title": "LG UA831C 4K Commercial TV Price in India | GPSPL",
+      "description": "Request LG UA831C commercial TV pricing for retail, hospitality and meeting spaces. Compare 43-inch to 75-inch models, quantities and installation scope.",
+      "h1": 1,
+      "bytes": 66706,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "lg-createboard-tr3er.html",
+      "title": "LG CreateBoard TR3ER Price & Specs India | GPSPL",
+      "description": "Authorized LG CreateBoard TR3ER supplier Delhi NCR & India. 4K 50-point multi-touch, Android 16 EDLA, and LG ConnectedCare. Request wholesale GPSPL pricing.",
+      "h1": 1,
+      "bytes": 76808,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "milestones.html",
+      "title": "Milestones, Awards &amp; Authorized Partnerships | GPSPL",
+      "description": "Explore GPSPL milestones, awards, authorized regional distributor recognitions and technology partnership achievements since 1997.",
+      "h1": 1,
+      "bytes": 41479,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "newsroom-broadcast-av-solutions.html",
+      "title": "Newsroom & Broadcast Studio AV Integration | GPSPL",
+      "description": "Plan newsroom displays, studio audio, cameras, lighting and control-room AV with GPSPL. Share your production workflow for a scoped supply and integration quotation.",
+      "h1": 1,
+      "bytes": 14005,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "our-vision.html",
+      "title": "Our Vision | Technology Driven AV &amp; IT | GPSPL",
+      "description": "The GPSPL vision is to deliver dependable AV, IT, display and support solutions through innovation, trusted partnerships and long-term customer focus.",
+      "h1": 1,
+      "bytes": 41264,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "peripheral-solutions.html",
+      "title": "Creative &amp; Business Peripherals Delhi NCR | GPSPL",
+      "description": "Discuss creative displays, input devices and business peripherals for studios, education and offices. Request model-specific supply pricing in Delhi NCR and India.",
+      "h1": 1,
+      "bytes": 18442,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "privacy-policy.html",
+      "title": "Privacy Policy &amp; Data Protection Practices | GPSPL",
+      "description": "Official Privacy Policy of Global Peripheral Solutions Pvt. Ltd. (GPSPL). Learn how we protect client enquiry data in compliance with India's DPDP Act 2023.",
+      "h1": 1,
+      "bytes": 35367,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "product-catalog.html",
+      "title": "AV & IT Product Catalog | Commercial Displays | GPSPL",
+      "description": "Browse GPSPL's AV and IT product catalog: Samsung Business TVs, LG commercial displays, interactive flat panels, active LED walls, and pro audio systems.",
+      "h1": 1,
+      "bytes": 41504,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "professional-audio-solutions.html",
+      "title": "JBL Professional Audio Integrator Delhi NCR | GPSPL",
+      "description": "Plan JBL speakers, microphones, amplifiers and DSP for offices, auditoriums, hospitality and religious venues. Request supply or sound-system integration.",
+      "h1": 1,
+      "bytes": 85411,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "projector-accessories.html",
+      "title": "Projectors &amp; AV Accessories Delhi NCR, India | GPSPL",
+      "description": "Discuss projectors, lenses, screens, mounting and AV accessories for offices, education and venues. Share room size and quantities for supply or installation.",
+      "h1": 1,
+      "bytes": 29480,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "projects.html",
+      "title": "Enterprise AV, Display &amp; IT Projects India | GPSPL Portfolio",
+      "description": "Explore GPSPL enterprise AV, display, smart classroom, Active LED, video wall, professional audio, IT infrastructure and support projects across India.",
+      "h1": 1,
+      "bytes": 62955,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "ptz-camera-solutions.html",
+      "title": "PTZ Cameras for Conference & Smart Classrooms | GPSPL",
+      "description": "Enterprise PTZ camera supply and integration for conference rooms, smart classrooms, and auditoriums across India. Request an OEM wholesale quote from GPSPL.",
+      "h1": 1,
+      "bytes": 16673,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "religious-place-av-solutions.html",
+      "title": "Religious Place Sound System Delhi NCR | GPSPL",
+      "description": "Plan clear speech, devotional music, JBL speakers, microphones, outdoor coverage and live-darshan displays for temples, gurdwaras, mosques and churches.",
+      "h1": 1,
+      "bytes": 18411,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "resources.html",
+      "title": "AV Resources, Buying Guides & Technology Insights | GPSPL",
+      "description": "Explore AV buyer guides, technology comparisons, conference room BOQ estimates, LED wall sizing calculators, and smart classroom blueprints from GPSPL.",
+      "h1": 1,
+      "bytes": 53227,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "samsung-business-tv-befx-h2.html",
+      "title": "Samsung Business TV BEFX-H2 Price in India | GPSPL",
+      "description": "Request Samsung BEFX-H2 Business TV pricing for 43-inch to 85-inch retail, office and hospitality requirements. Single units and bulk supply enquiries.",
+      "h1": 1,
+      "bytes": 68862,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "samsung-commercial-display-qbc.html",
+      "title": "Samsung QBC 4K Signage Display Price (43\"-85\") | GPSPL",
+      "description": "Authorized Samsung QBC commercial display supplier Delhi NCR & India. 4K UHD slim signage (QB43C to QB85C) with 16/7 runtime. Request a GPSPL wholesale quote.",
+      "h1": 1,
+      "bytes": 65622,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "samsung-commercial-display-qmc.html",
+      "title": "Samsung QMC 24/7 Commercial Display Price | GPSPL",
+      "description": "Authorized Samsung QMC 24/7 commercial display supplier Delhi NCR & India. 500 nit non-glare 4K UHD panel (QM43C to QM85C). Get direct OEM quotes from GPSPL.",
+      "h1": 1,
+      "bytes": 73013,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "smart-classroom-solutions.html",
+      "title": "Smart Classroom Setup Delhi NCR | Education AV | GPSPL",
+      "description": "Interactive panels, teaching audio, digital podiums and hybrid-learning cameras for schools and colleges. Discuss one classroom or a campus rollout.",
+      "h1": 1,
+      "bytes": 54463,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "team.html",
+      "title": "GPSPL Team | Leadership, Engineering &amp; Support",
+      "description": "GPSPL team structure across leadership, technology consultation, AV engineering, project delivery, operations and support.",
+      "h1": 1,
+      "bytes": 31941,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "technology-partners.html",
+      "title": "Technology Partners &amp; Distributor Ecosystem | GPSPL",
+      "description": "GPSPL works with LG, Harman, JBL, Samsung, Sony, HP Poly, Wacom, Lumens, Crestron, AMX, ATEN, Epson and Luminous for enterprise projects.",
+      "h1": 1,
+      "bytes": 47282,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "terms-disclaimer.html",
+      "title": "Terms &amp; Disclaimer | Commercial Policies | GPSPL",
+      "description": "Official Terms of Use, Commercial Scope Conditions, and Warranty Disclaimers of Global Peripheral Solutions Pvt. Ltd. (GPSPL) New Delhi.",
+      "h1": 1,
+      "bytes": 30350,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "thank-you.html",
+      "title": "Thank You for Contacting GPSPL",
+      "description": "Thank you for contacting GPSPL. Our team will review your technology supply, integration, support or AMC enquiry and respond shortly.",
+      "h1": 1,
+      "bytes": 9389,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "turnkey-av-projects-india.html",
+      "title": "Turnkey AV System Integrator in Delhi NCR &amp; India | GPSPL",
+      "description": "Turnkey AV project planning across India: corporate offices, smart classrooms, auditoriums, commercial TVs, LED walls, and pro sound systems from GPSPL.",
+      "h1": 1,
+      "bytes": 22739,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "unified-communication-collaboration.html",
+      "title": "Teams, Zoom & BYOD Meeting Room Planning | GPSPL",
+      "description": "Compare dedicated meeting-room and laptop-based collaboration workflows. Plan Teams, Zoom, guest access and IT requirements with GPSPL in Delhi NCR and India.",
+      "h1": 1,
+      "bytes": 98192,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "ups-power-backup-solutions.html",
+      "title": "UPS &amp; Power Backup Supply Delhi NCR, India | GPSPL",
+      "description": "Discuss UPS capacity, runtime and power backup for AV, IT and control rooms. Share your load, site and quantity for supply or installation in Delhi NCR and India.",
+      "h1": 1,
+      "bytes": 36532,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "video-technologies.html",
+      "title": "PTZ Cameras & Video Conferencing Tech India | GPSPL",
+      "description": "PTZ camera supply for conference rooms, lecture capture, auditoriums, and studios across India. Request a direct OEM wholesale quote from GPSPL engineers.",
+      "h1": 1,
+      "bytes": 57050,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "video-wall-solutions.html",
+      "title": "Video Wall Solutions Delhi NCR &amp; Pan-India | GPSPL",
+      "description": "Plan video walls for control rooms, retail, corporate and public spaces. Discuss display technology, controllers, mounting, installation and maintenance.",
+      "h1": 1,
+      "bytes": 83576,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/active-led-wall-cost-per-sq-ft-india-buyers-guide.html",
+      "title": "Active LED Wall Cost per Sq Ft India (2026 Guide) | GPSPL",
+      "description": "Detailed guide on active LED wall cost per sq ft in India (2026). Compare P1.2 to P2.5 indoor and outdoor display pricing. Request an OEM quote from GPSPL today.",
+      "h1": 1,
+      "bytes": 38890,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/active-led-wall-pixel-pitch-sizing-cost-guide.html",
+      "title": "Active LED Wall Pixel Pitch (P1.2-P2.5) & Cost Guide | GPSPL",
+      "description": "Complete guide to active LED pixel pitch, sizing calculations, and installation costs in India. Choose between P1.2 to P2.5 with expert assistance from GPSPL.",
+      "h1": 1,
+      "bytes": 31925,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/active-led-wall-vs-cob-microled-buying-cost-guide-india.html",
+      "title": "Active LED Wall vs COB vs MicroLED 2026 Buying Guide | GPSPL",
+      "description": "Compare SMD vs COB vs MicroLED video walls for enterprise boardrooms in India. Understand heat, contrast, and cost differences with turnkey insights from GPSPL.",
+      "h1": 1,
+      "bytes": 38913,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/amc-vs-one-time-repair.html",
+      "title": "AMC vs One-Time Repair for AV Systems in Delhi NCR | GPSPL",
+      "description": "Should your enterprise choose an annual maintenance contract or one-time repair? Compare response SLAs, spare costs, and uptime reliability with GPSPL AMC teams.",
+      "h1": 1,
+      "bytes": 27457,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/av-over-ip-network-architecture-dante-sdvoe-enterprise-guide.html",
+      "title": "AV-over-IP Network Architecture &amp; Dante Audio Guide 2026 | GPSPL",
+      "description": "Enterprise guide to AV-over-IP network architecture. Learn Dante audio, SDVoE 4K video, VLAN switching, and multicast routing from GPSPL certified AV engineers.",
+      "h1": 1,
+      "bytes": 31517,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/boardroom-acoustic-treatment-dsp-tuning-echo-cancellation-guide.html",
+      "title": "Boardroom Acoustic Treatment &amp; DSP Tuning Guide 2026 | GPSPL",
+      "description": "Master boardroom acoustic planning, RT60 reverberation control, DSP tuning, and AEC echo cancellation with practical integration guidelines from GPSPL engineers.",
+      "h1": 1,
+      "bytes": 28117,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/boardroom-automation-amx-crestron-touch-panel-guide.html",
+      "title": "Boardroom Automation: AMX, Crestron & Control Guide | GPSPL",
+      "description": "Complete guide to boardroom automation with Crestron, AMX, and Extron touch panels. Streamline lighting, audio, and video switching with turnkey setup by GPSPL.",
+      "h1": 1,
+      "bytes": 31312,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/command-control-center-video-wall-guide.html",
+      "title": "Command & Control Center Video Wall Architecture Guide | GPSPL",
+      "description": "Engineering guide for 24/7 NOC and SOC video walls. Learn ultra-narrow bezel LCD vs active LED, KVM switching, and redundancy from GPSPL control room experts.",
+      "h1": 1,
+      "bytes": 29875,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/commercial-tv-vs-consumer-tv-guide.html",
+      "title": "Commercial TV vs Consumer TV: Why Home TVs Fail in AV | GPSPL",
+      "description": "Understand the differences between commercial and consumer TVs: 16/7 vs 24/7 duty, 500 nits brightness, anti-glare, and commercial warranties explained by GPSPL.",
+      "h1": 1,
+      "bytes": 30846,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/conference-room-av-setup-guide.html",
+      "title": "Conference Room AV Setup Guide (2026 Equipment) | GPSPL",
+      "description": "Complete 2026 guide to conference room AV setup in India. Equipment checklists, Shure ceiling mics, PTZ cameras, and BOQ estimates for IT leaders from GPSPL.",
+      "h1": 1,
+      "bytes": 29482,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/conference-room-video-conferencing-setup-cost-india.html",
+      "title": "Conference Room AV Setup Cost in India (2026 BOQ Guide) | GPSPL",
+      "description": "Comprehensive breakdown of video conferencing room setup costs in India. Compare small, medium, and large boardroom BOQ budgets with turnkey guidance from GPSPL.",
+      "h1": 1,
+      "bytes": 36287,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/digital-podium-smart-lectern-integration-guide.html",
+      "title": "Digital Podium & Smart Lectern Setup Guide 2026 | GPSPL",
+      "description": "Guide to digital podiums and smart lecterns for auditoriums and classrooms. Learn touch controls, document cameras, and PA amplifier integration from GPSPL.",
+      "h1": 1,
+      "bytes": 27584,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/enterprise-digital-signage-network-cms-guide.html",
+      "title": "Enterprise Digital Signage & Cloud CMS Guide 2026 | GPSPL",
+      "description": "How to deploy and manage enterprise digital signage networks across multiple branches. Cloud CMS, MagicINFO, webOS, and hardware selection guide from GPSPL.",
+      "h1": 1,
+      "bytes": 28549,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/gym-fitness-studio-sound-system-installation-cost-india.html",
+      "title": "Commercial Gym Sound System Cost in India (2026) | GPSPL",
+      "description": "Commercial gym and fitness studio sound system installation cost guide in India. Speaker placement, multi-zone audio, and subwoofers engineered by GPSPL.",
+      "h1": 1,
+      "bytes": 30600,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/hospital-healthcare-av-integration-ot-streaming-telemedicine-guide.html",
+      "title": "Hospital & OT 4K Telemedicine AV Setup Guide | GPSPL",
+      "description": "Complete guide to hospital AV systems, OT 4K live streaming, telemedicine carts, and medical display integration. Consult GPSPL healthcare technology specialists.",
+      "h1": 1,
+      "bytes": 14336,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/huddle-room-video-conferencing-setup-guide.html",
+      "title": "Huddle Room Video Conferencing Setup Guide | GPSPL",
+      "description": "Design efficient huddle room video conferencing setups. USB-C all-in-one video bars, display mounting, and bring-your-own-device workflows explained by GPSPL.",
+      "h1": 1,
+      "bytes": 32958,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/led-wall-vs-projector.html",
+      "title": "LED Video Wall vs Projector: Office Display Guide | GPSPL",
+      "description": "Active LED video wall vs high-lumen laser projector: which is best for your office boardroom or auditorium? Compare ambient light, contrast, and cost with GPSPL.",
+      "h1": 1,
+      "bytes": 27636,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/mandir-temple-sound-system-acoustic-tuning-led-wall-guide.html",
+      "title": "Mandir & Temple Sound System & LED Wall Guide | GPSPL",
+      "description": "Acoustic design and active LED video wall engineering guide for mandirs, temples, and religious halls in India. Deliver pristine speech clarity with GPSPL audio.",
+      "h1": 1,
+      "bytes": 17438,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/modern-smart-classroom-architecture-interactive-flat-panels-digital-podium-india.html",
+      "title": "Smart Classroom Architecture: IFP & Digital Podiums | GPSPL",
+      "description": "Architecture guide for modern smart classrooms in India. Interactive flat panels, digital podiums, lecture capture, and acoustics engineered by GPSPL specialists.",
+      "h1": 1,
+      "bytes": 35467,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/podcast-recording-broadcast-studio-setup-cost-india.html",
+      "title": "Podcast & Broadcast Studio Setup Cost India | GPSPL",
+      "description": "Complete guide to podcast and broadcast studio setup costs in India. Acoustic isolation, Shure SM7B mics, Blackmagic switchers, and lighting designed by GPSPL.",
+      "h1": 1,
+      "bytes": 28830,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/professional-audio-auditorium-guide.html",
+      "title": "Auditorium Professional Audio System Buyer Guide | GPSPL",
+      "description": "Auditorium professional audio engineering guide: line array sizing, acoustic simulation, wireless microphone coordination, and DSP tuning explained by GPSPL.",
+      "h1": 1,
+      "bytes": 28306,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/retail-digital-signage-video-wall-guide.html",
+      "title": "Retail Digital Signage & Commercial Display Guide 2026 | GPSPL",
+      "description": "Guide to retail digital signage, ultra-bright window displays, and LED video walls for shopping malls and brand showrooms across India by GPSPL engineers.",
+      "h1": 1,
+      "bytes": 34478,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/samsung-business-tv-commercial-signage-guide.html",
+      "title": "Samsung Business TV & Signage: BEFX, QBC & QMC Guide | GPSPL",
+      "description": "Buyer's guide to Samsung Business TVs and commercial signage displays. Compare BEFX, QBC, and QMC series for 16/7 and 24/7 business applications with GPSPL.",
+      "h1": 1,
+      "bytes": 37050,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/smart-classroom-setup-cost-schools-colleges-india.html",
+      "title": "Smart Classroom Setup Cost in India (2026 BOQ) | GPSPL",
+      "description": "Smart classroom setup cost breakdown for schools and colleges in India. 4K interactive panels, OPS computers, and audio BOQ budgets explained by GPSPL.",
+      "h1": 1,
+      "bytes": 36128,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/smart-classroom-solutions-interactive-displays-hybrid.html",
+      "title": "Smart Classroom Solutions: Interactive Displays & AV | GPSPL",
+      "description": "Turnkey smart classroom solutions for hybrid education in India. Interactive displays, OPS computing, digital podiums, and teaching sound systems from GPSPL.",
+      "h1": 1,
+      "bytes": 33262,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/top-av-system-integrators-india-buyers-guide.html",
+      "title": "Top AV System Integrators in India: 2026 Guide | GPSPL",
+      "description": "Enterprise buyer's guide for choosing top AV system integrators in India. Evaluate direct OEM tier-1 sourcing, SLAs, engineering certifications, and GPSPL scope.",
+      "h1": 1,
+      "bytes": 44048,
+      "imagesWithoutAlt": 0
+    },
+    {
+      "file": "blog/video-conferencing-teams-rooms-vs-zoom-rooms-byod-guide.html",
+      "title": "Teams Rooms vs Zoom Rooms vs BYOD Comparison Guide | GPSPL",
+      "description": "Microsoft Teams Rooms vs Zoom Rooms vs BYOD: compare native conferencing room systems, touch controllers, and wireless sharing with turnkey guidance from GPSPL.",
+      "h1": 1,
+      "bytes": 31290,
+      "imagesWithoutAlt": 0
+    }
+  ]
+}

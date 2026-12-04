@@ -1,0 +1,12 @@
+.guide-categories { display:flex; flex-wrap:wrap; justify-content:flex-start; gap:.65rem; line-height:1.5; margin-bottom:1.5rem; }
+.guide-categories a { display:block; padding:.55rem .8rem; border:1px solid #d7e1eb; border-radius:999px; background:#fff; color:#132d48; font-size:.9rem; }
+.guide-categories a:hover { border-color:#bd412b; color:#9f301f; }
+#guide-search { display: block; width: min(100%, 42rem); padding: .85rem; border: 1px solid #94a3b8; border-radius: .5rem; font: inherit; }
+.blog-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.blog-card[hidden] { display: none; }
+.post-content p, .post-content li { overflow-wrap: anywhere; }
+.post-sidebar h2 { font-size: 1.15rem; }
+.post-sidebar ol { padding-left: 1.25rem; }
+.post-sidebar li { margin-bottom: .7rem; }
+.blog-hero nav a { color: #fff; }
+@media(max-width: 768px) { .post-layout { display: block; } .post-sidebar { margin-top: 2rem; } }

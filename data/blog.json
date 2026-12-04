@@ -169,5 +169,200 @@
       "Cost Analysis",
       "Delhi NCR"
     ]
+  },
+  {
+    "slug": "corporate-av-planning-delhi-ncr",
+    "title": "Corporate AV Planning in Delhi NCR: Rooms, Systems and Scope",
+    "excerpt": "Plan corporate AV by room use, IT ownership, site readiness and acceptance checks. A procurement guide for office owners in Delhi NCR.",
+    "category": "Corporate AV",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "3 min read",
+    "tags": [
+      "Corporate AV"
+    ]
+  },
+  {
+    "slug": "new-office-av-infrastructure-planning",
+    "title": "New Office AV Infrastructure: A Planning and Fit-Out Checklist",
+    "excerpt": "Coordinate AV with office interiors, IT and electrical work before ceilings close. Plan room standards, cable paths and phased commissioning.",
+    "category": "Corporate AV",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "3 min read",
+    "tags": [
+      "Corporate AV"
+    ]
+  },
+  {
+    "slug": "conference-room-microphone-selection-placement",
+    "title": "Conference Room Microphones: Selection, Placement and Testing",
+    "excerpt": "Compare table, ceiling, wireless and video-bar microphones using seating, acoustics and meeting workflow rather than advertised pickup distance alone.",
+    "category": "Professional Audio",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "3 min read",
+    "tags": [
+      "Professional Audio"
+    ]
+  },
+  {
+    "slug": "dsp-professional-audio-procurement-guide",
+    "title": "DSP in Professional Audio: What Buyers Need to Specify",
+    "excerpt": "Understand audio DSP routing, gain, EQ, conferencing processing and configuration handover before buying a processor or complete sound system.",
+    "category": "Professional Audio",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "3 min read",
+    "tags": [
+      "Professional Audio"
+    ]
+  },
+  {
+    "slug": "pa-vs-background-music-system",
+    "title": "PA vs Background Music Systems: Plan Speech, Music and Zones",
+    "excerpt": "Compare announcement and background-music requirements for offices, retail and hospitality. Define zones, priorities, controls and installation scope.",
+    "category": "Professional Audio",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "Professional Audio"
+    ]
+  },
+  {
+    "slug": "indoor-outdoor-led-display-buying-guide",
+    "title": "Indoor vs Outdoor LED Displays: Site and Procurement Checklist",
+    "excerpt": "Choose indoor or outdoor LED by environment, viewing distance, structure, access and content. Compare the complete installation scope before ordering.",
+    "category": "LED and Video Walls",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "3 min read",
+    "tags": [
+      "LED and Video Walls"
+    ]
+  },
+  {
+    "slug": "lcd-video-wall-vs-direct-view-led",
+    "title": "LCD Video Wall vs Direct-View LED: Compare the Installed System",
+    "excerpt": "Compare LCD video walls and direct-view LED for control rooms, reception and retail using content, viewing distance, access and total project scope.",
+    "category": "LED and Video Walls",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "LED and Video Walls"
+    ]
+  },
+  {
+    "slug": "interactive-panel-vs-projector-classroom",
+    "title": "Interactive Panel vs Projector: A Classroom Buying Guide",
+    "excerpt": "Compare classroom panels and projectors by student visibility, teaching workflow, lighting, mounting, support and existing equipment reuse.",
+    "category": "Education",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "Education"
+    ]
+  },
+  {
+    "slug": "university-campus-av-infrastructure",
+    "title": "University AV Infrastructure: Plan Classrooms, Halls and Support",
+    "excerpt": "Build a campus AV room schedule covering teaching, lecture capture, auditoriums, signage and support without forcing one package into every room.",
+    "category": "Education",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "Education"
+    ]
+  },
+  {
+    "slug": "hotel-av-system-planning-guide",
+    "title": "Hotel AV Systems: Guest Rooms, Banquets and Public Spaces",
+    "excerpt": "Plan hotel AV by guest-room, banquet, meeting and public-area needs. Separate television procurement, signage, sound and operational support.",
+    "category": "Hospitality",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "Hospitality"
+    ]
+  },
+  {
+    "slug": "restaurant-hotel-background-music-planning",
+    "title": "Background Music for Hotels and Restaurants: A Practical Brief",
+    "excerpt": "Specify restaurant and hotel background music by zones, listening comfort, staff controls, source ownership and realistic installation conditions.",
+    "category": "Hospitality",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "Hospitality"
+    ]
+  },
+  {
+    "slug": "sitc-av-projects-explained",
+    "title": "SITC in AV Projects: Supply, Installation, Testing and Commissioning",
+    "excerpt": "Understand what AV SITC should include, how to separate responsibilities and which acceptance records buyers should request before project handover.",
+    "category": "AV Integration",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "AV Integration"
+    ]
+  },
+  {
+    "slug": "conference-room-av-boq-checklist",
+    "title": "Conference Room AV BOQ: Build a Comparable Equipment Schedule",
+    "excerpt": "Prepare a conference-room AV bill of quantities covering displays, cameras, audio, controls, cabling, installation, licences and acceptance checks.",
+    "category": "Procurement and Buying Guides",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "Procurement and Buying Guides"
+    ]
+  },
+  {
+    "slug": "av-project-lifecycle-design-commissioning",
+    "title": "AV Project Lifecycle: From Brief and Design to Commissioning",
+    "excerpt": "Follow the stages of an AV project, including discovery, design approval, procurement, site readiness, commissioning and operational handover.",
+    "category": "AV Integration",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "AV Integration"
+    ]
+  },
+  {
+    "slug": "av-equipment-procurement-corporate-buyers",
+    "title": "AV Equipment Procurement: A Corporate Buyer's Checklist",
+    "excerpt": "Compare AV supply offers for single units and bulk orders using model accuracy, compatibility, warranty evidence, delivery scope and installation needs.",
+    "category": "Procurement and Buying Guides",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "Procurement and Buying Guides"
+    ]
   }
 ]

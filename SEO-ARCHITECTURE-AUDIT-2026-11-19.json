@@ -1,5 +1,5 @@
 {
-  "sitemapPages": 98,
+  "sitemapPages": 124,
   "brokenInternalLinks": [],
   "missingH1": [],
   "multipleH1": [],
@@ -7,49 +7,6 @@
   "duplicateTitles": [],
   "orphans": [],
   "lowLinkPages": [
-    {
-      "pathname": "/featured-projects",
-      "incoming": 1,
-      "sources": [
-        "/projects"
-      ]
-    },
-    {
-      "pathname": "/team",
-      "incoming": 1,
-      "sources": [
-        "/about-gpspl"
-      ]
-    },
-    {
-      "pathname": "/av-system-integrator-mumbai",
-      "incoming": 1,
-      "sources": [
-        "/audio-visual-integration"
-      ]
-    },
-    {
-      "pathname": "/av-system-integrator-bangalore",
-      "incoming": 1,
-      "sources": [
-        "/audio-visual-integration"
-      ]
-    },
-    {
-      "pathname": "/av-system-integrator-hyderabad",
-      "incoming": 1,
-      "sources": [
-        "/audio-visual-integration"
-      ]
-    },
-    {
-      "pathname": "/blog/gym-fitness-studio-sound-system-installation-cost-india",
-      "incoming": 2,
-      "sources": [
-        "/industries",
-        "/professional-audio-solutions"
-      ]
-    },
     {
       "pathname": "/av-system-integrator-noida",
       "incoming": 1,

@@ -1,0 +1,34 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import vm from 'node:vm';
+const source=JSON.parse(fs.readFileSync('data/editorial/new-guides.json'));
+const catalog=JSON.parse(fs.readFileSync('data/editorial/catalog.json'));
+const map=JSON.parse(fs.readFileSync('data/editorial/keyword-map.json'));
+assert.equal(map.length,30);
+assert.equal(new Set(map.map(p=>p.informationalUrl)).size,30);
+assert.equal(new Set(catalog.map(p=>p.slug)).size,catalog.length);
+for(const p of source){
+ const h=fs.readFileSync('blog/'+p.slug+'.html','utf8');
+ assert.equal((h.match(/<h1\b/g)||[]).length,1);
+ assert(h.includes('href="https://gpspl.co.in/blog/'+p.slug+'"'));
+ assert(h.includes('href="/'+p.service+'"'));
+ assert(h.includes('data-blog-service'));
+ assert(!/lorem ipsum|TODO|TBD/i.test(h));
+ assert(p.sections.length>=6 && p.checklist.length>=5);
+ const json=[...h.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap(m=>JSON.parse(m[1])['@graph']||[]);
+ const article=json.find(n=>n['@type']==='Article');assert(article && article.headline===p.title);
+ assert(h.includes('datetime="'+article.datePublished+'"'));
+ const ids=[...h.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length,'Duplicate IDs: '+p.slug);
+ for(const [,target] of h.matchAll(/href="#([^"]+)"/g)) assert(ids.includes(target),'Missing fragment '+target+' in '+p.slug);
+}
+const cards=[{dataset:{search:'Conference room'}},{dataset:{search:'SITC commissioning'}}];let onInput;const input={value:'',addEventListener:(_,fn)=>onInput=fn},status={};
+vm.runInNewContext(fs.readFileSync('JS/editorial-filter.js','utf8'),{document:{getElementById:id=>id==='guide-search'?input:status,querySelectorAll:()=>cards}});
+input.value='SITC';onInput();assert(cards[0].hidden && !cards[1].hidden);assert.equal(status.textContent,'1 guide');
+input.value='no such topic';onInput();assert(cards.every(c=>c.hidden));assert(status.textContent.startsWith('No matching'));
+input.value='';onInput();assert(cards.every(c=>!c.hidden));
+const analytics=fs.readFileSync('JS/analytics.js','utf8');
+const fn=analytics.slice(analytics.indexOf('    function linkKind(anchor)'),analytics.indexOf('    // 15. Global Click Event Tracking'));
+const linkKind=vm.runInNewContext('('+fn.trim()+')',{window:{location:{pathname:'/blog/example'}},URL});
+const result=linkKind({getAttribute:()=>'/conference-room-solutions?private=not-sent',textContent:'Explore service',hasAttribute:k=>k==='data-blog-service'});
+assert.equal(result[0],'blog_to_service_click');assert.equal(result[1].service_path,'/conference-room-solutions');
+console.log(`PASS: 30 mapped topics, ${source.length} new articles, metadata/schema/dates/anchors, search empty/single/reset states and privacy-safe article navigation event.`);

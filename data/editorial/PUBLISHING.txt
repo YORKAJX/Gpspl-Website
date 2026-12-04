@@ -1,0 +1,37 @@
+GPSPL guide publishing
+
+Run npm run build:content after editorial changes. npm run build also runs it.
+No new runtime dependency is required; all article and category text is static HTML.
+
+New articles: edit new-guides.json. Each record needs a unique slug, title,
+description, category, existing service slug, original sections and a checklist.
+Add a genuine YYYY-MM-DD publication date for future articles; the initial batch
+uses 2026-12-04. Do not change a publication date to make an old article look new.
+References are optional [label, URL] pairs. Verify technical claims against primary
+manufacturer documentation. Do not add invented stock, certifications or results.
+
+Legacy article bodies remain in blog/*.html. Their targeted procurement additions
+are maintained in existing-guide-updates.json. Existing URLs and original body
+content are preserved. Update dates are confined to the actual editorial update.
+The 30 requested topic intents are mapped in keyword-map.json. Commercial service
+pages are the transaction targets; guides address informational intent.
+
+The builder writes /av-guides, ten /blog-category/* routes, article HTML,
+data/editorial/catalog.json, the legacy data/blog.json metadata feed, RSS,
+sitemap entries and explicit Netlify clean-URL redirects. Do not edit generated
+article HTML as the source of truth. Edit its JSON source and rebuild.
+
+Before publishing run qa-editorial, qa-crawl-index, qa-search-schema,
+qa-seo-architecture, qa-lead-delivery, qa-whatsapp-context and qa-hero-whatsapp
+scripts with Node; then npm run build. Preview desktop and mobile in the browser.
+Do not submit a test enquiry to a real recipient without authorisation.
+
+Search filtering enhances the catalog only. All cards and category links are
+present in HTML without JavaScript. At 42 articles, separate pagination is not
+needed; add crawlable paginated routes if the catalog becomes unwieldy.
+RSS lives at /av-guides.xml. It lists real article dates, not a daily refreshed date.
+
+Blog-to-service clicks use the existing consent-aware GA4 tracker, event
+blog_to_service_click. Clicks are not received leads. No new GA4 property or
+tracking ID is installed. Use received enquiry records for qualification and
+cross-channel deduplication.

@@ -51,6 +51,7 @@ for (const [pathname, file] of urlToFile) {
 }
 
 findings.duplicateTitles = [...titles.entries()].filter(([, pages]) => pages.length > 1).map(([title, pages]) => ({ title, pages }));
+assert.equal(findings.missingTitle.length, 0, 'Pages without a title found');
 findings.orphans = [...incoming].filter(([pathname, sources]) => pathname !== '/' && sources.size === 0).map(([pathname]) => pathname);
 const lowLinkPages = [...incoming].filter(([pathname, sources]) => pathname !== '/' && sources.size > 0 && sources.size < 3)
   .map(([pathname, sources]) => ({ pathname, incoming: sources.size, sources: [...sources] }));

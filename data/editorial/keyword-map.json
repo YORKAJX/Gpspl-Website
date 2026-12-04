@@ -1,0 +1,302 @@
+[
+  {
+    "topic": 1,
+    "intent": "Corporate AV solutions",
+    "informationalUrl": "/blog/corporate-av-planning-delhi-ncr",
+    "commercialUrl": "/audio-visual-integration",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 2,
+    "intent": "Modern conference room design",
+    "informationalUrl": "/blog/conference-room-av-setup-guide",
+    "commercialUrl": "/conference-room-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 3,
+    "intent": "Boardroom equipment and integration",
+    "informationalUrl": "/blog/conference-room-video-conferencing-setup-cost-india",
+    "commercialUrl": "/conference-room-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 4,
+    "intent": "Huddle versus conference room",
+    "informationalUrl": "/blog/huddle-room-video-conferencing-setup-guide",
+    "commercialUrl": "/coworking-space-av-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 5,
+    "intent": "New office AV infrastructure",
+    "informationalUrl": "/blog/new-office-av-infrastructure-planning",
+    "commercialUrl": "/corporate-projects",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 6,
+    "intent": "Corporate audio system selection",
+    "informationalUrl": "/blog/boardroom-acoustic-treatment-dsp-tuning-echo-cancellation-guide",
+    "commercialUrl": "/professional-audio-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 7,
+    "intent": "Conference microphone selection",
+    "informationalUrl": "/blog/conference-room-microphone-selection-placement",
+    "commercialUrl": "/professional-audio-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 8,
+    "intent": "Audio DSP explained",
+    "informationalUrl": "/blog/dsp-professional-audio-procurement-guide",
+    "commercialUrl": "/audio-technologies",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 9,
+    "intent": "PA versus background music",
+    "informationalUrl": "/blog/pa-vs-background-music-system",
+    "commercialUrl": "/professional-audio-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 10,
+    "intent": "Auditorium sound design",
+    "informationalUrl": "/blog/professional-audio-auditorium-guide",
+    "commercialUrl": "/auditorium-av-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 11,
+    "intent": "Indoor versus outdoor LED",
+    "informationalUrl": "/blog/indoor-outdoor-led-display-buying-guide",
+    "commercialUrl": "/active-led-wall-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 12,
+    "intent": "Select commercial LED wall",
+    "informationalUrl": "/blog/active-led-wall-pixel-pitch-sizing-cost-guide",
+    "commercialUrl": "/active-led-wall-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 13,
+    "intent": "Business TV versus signage display",
+    "informationalUrl": "/blog/samsung-business-tv-commercial-signage-guide",
+    "commercialUrl": "/digital-signage-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 14,
+    "intent": "LCD versus direct-view LED",
+    "informationalUrl": "/blog/lcd-video-wall-vs-direct-view-led",
+    "commercialUrl": "/video-wall-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 15,
+    "intent": "Mall and retail digital signage",
+    "informationalUrl": "/blog/retail-digital-signage-video-wall-guide",
+    "commercialUrl": "/digital-signage-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 16,
+    "intent": "Smart classroom equipment checklist",
+    "informationalUrl": "/blog/smart-classroom-solutions-interactive-displays-hybrid",
+    "commercialUrl": "/smart-classroom-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 17,
+    "intent": "Interactive panel versus projector",
+    "informationalUrl": "/blog/interactive-panel-vs-projector-classroom",
+    "commercialUrl": "/interactive-display-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 18,
+    "intent": "University AV infrastructure",
+    "informationalUrl": "/blog/university-campus-av-infrastructure",
+    "commercialUrl": "/education-projects",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 19,
+    "intent": "Hotel AV guide",
+    "informationalUrl": "/blog/hotel-av-system-planning-guide",
+    "commercialUrl": "/hotel-hospitality-av-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 20,
+    "intent": "Hospital digital signage",
+    "informationalUrl": "/blog/hospital-healthcare-av-integration-ot-streaming-telemedicine-guide",
+    "commercialUrl": "/healthcare-projects",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 21,
+    "intent": "Hotel and restaurant background music",
+    "informationalUrl": "/blog/restaurant-hotel-background-music-planning",
+    "commercialUrl": "/professional-audio-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 22,
+    "intent": "AV SITC explained",
+    "informationalUrl": "/blog/sitc-av-projects-explained",
+    "commercialUrl": "/turnkey-av-projects-india",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 23,
+    "intent": "Conference room BOQ",
+    "informationalUrl": "/blog/conference-room-av-boq-checklist",
+    "commercialUrl": "/conference-room-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 24,
+    "intent": "Select AV integrator Delhi NCR",
+    "informationalUrl": "/blog/top-av-system-integrators-india-buyers-guide",
+    "commercialUrl": "/audio-visual-integration",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 25,
+    "intent": "AV project lifecycle",
+    "informationalUrl": "/blog/av-project-lifecycle-design-commissioning",
+    "commercialUrl": "/turnkey-av-projects-india",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 26,
+    "intent": "Corporate equipment procurement",
+    "informationalUrl": "/blog/av-equipment-procurement-corporate-buyers",
+    "commercialUrl": "/av-technology-distribution",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "New original article",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 27,
+    "intent": "AV over IP networks",
+    "informationalUrl": "/blog/av-over-ip-network-architecture-dante-sdvoe-enterprise-guide",
+    "commercialUrl": "/kvm-av-switching-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 28,
+    "intent": "Touch panel AV automation",
+    "informationalUrl": "/blog/boardroom-automation-amx-crestron-touch-panel-guide",
+    "commercialUrl": "/control-automation",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 29,
+    "intent": "Multi-location signage network",
+    "informationalUrl": "/blog/enterprise-digital-signage-network-cms-guide",
+    "commercialUrl": "/digital-signage-solutions",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  },
+  {
+    "topic": 30,
+    "intent": "AV AMC and maintenance",
+    "informationalUrl": "/blog/amc-vs-one-time-repair",
+    "commercialUrl": "/amc-maintenance-services",
+    "geography": "Delhi NCR first; other locations subject to scope and operational feasibility",
+    "status": "Existing URL retained and updated",
+    "searchVolume": "Unavailable",
+    "rank": "Unavailable"
+  }
+]
