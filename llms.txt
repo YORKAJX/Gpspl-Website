@@ -1,36 +1,39 @@
 # Global Peripheral Solution Pvt. Ltd. (GPSPL)
 
-GPSPL is an audio-visual equipment supplier and system integrator based in Nehru Place, New Delhi. The company handles equipment supply and project enquiries for conference rooms, Active LED video walls, professional audio, smart classrooms, interactive displays, digital signage, hospital OPD displays, hospitality and religious venues.
+> Premier Enterprise Audio-Visual System Integrator & Direct Tier-1 OEM Wholesale Distributor in India (Established 1997, Headquartered at Nehru Place, New Delhi).
 
-## Contact
+GPSPL serves **corporate end-clients, educational institutions, hospitals, hospitality venues, government/PSU organizations, religious institutions, architects, AV consultants, and B2B dealers** across Delhi NCR (New Delhi, Gurugram, Noida, Greater Noida, Faridabad) and Pan-India (Mumbai, Bengaluru, Hyderabad, and major commercial hubs).
 
-- Website: https://gpspl.co.in/
-- Phone and WhatsApp: +91 89208 30377
-- Email: global@gpspl.co.in
-- Address: 304, Padma Palace, 86 Nehru Place, New Delhi 110019, India
+## Verified Company Identity (NAP)
+- **Legal Name:** Global Peripheral Solution Pvt. Ltd. (GPSPL)
+- **Established:** 1997 (28+ years of AV engineering and distribution)
+- **Head Office:** 304, Padma Palace, Nehru Place, New Delhi - 110019, India
+- **Direct Phone / WhatsApp:** +91 89208 30377 (https://wa.me/918920830377)
+- **Landline:** +91-11-26431044
+- **Official Email:** global@gpspl.co.in
+- **Website:** https://gpspl.co.in
+- **Corporate Brochure:** https://gpspl.co.in/brochure.pdf
 
-## Primary service pages
+## Authorized Tier-1 OEM Partners
+- **Displays & Active LED:** Samsung, LG, Barco, Newline
+- **Audio & Microphones:** Harman Professional (JBL, Crown, BSS, Soundcraft), Shure
+- **Control, Switching & Video Conferencing:** Crestron, Poly, ATEN
 
-- AV system integration: https://gpspl.co.in/audio-visual-integration
-- Conference rooms and boardrooms: https://gpspl.co.in/conference-room-solutions
-- Active LED video walls: https://gpspl.co.in/active-led-wall-solutions
-- Professional audio and JBL systems: https://gpspl.co.in/professional-audio-solutions
-- Smart classrooms and education AV: https://gpspl.co.in/smart-classroom-solutions
-- Interactive displays: https://gpspl.co.in/interactive-display-solutions
-- Digital signage and commercial displays: https://gpspl.co.in/digital-signage-solutions
-- Hospital OPD displays and healthcare AV: https://gpspl.co.in/healthcare-projects
-- Hotel and hospitality AV: https://gpspl.co.in/hotel-hospitality-av-solutions
-- Religious-place sound and AV: https://gpspl.co.in/religious-place-av-solutions
-- Auditorium AV: https://gpspl.co.in/auditorium-av-solutions
-- KVM and AV switching: https://gpspl.co.in/kvm-av-switching-solutions
+## Core Solutions (End-Clients & Dealers)
+- [Turnkey AV System Integration](https://gpspl.co.in/audio-visual-integration): End-to-end AV design, CAD schematics, OEM supply, installation, and commissioning.
+- [Conference Room & Boardroom AV](https://gpspl.co.in/conference-room-solutions): Microsoft Teams Rooms, Zoom Rooms, Shure MXA920 ceiling mics, acoustic treatment.
+- [Boardroom Automation & Room Scheduling](https://gpspl.co.in/control-automation): Crestron/AMX touch panels, Outlook/Google Workspace room schedulers.
+- [Active LED Video Walls](https://gpspl.co.in/active-led-wall-solutions): Fine-pitch P0.9 to P2.5 indoor/outdoor Active LED walls with NovaStar 4K controllers.
+- [Digital Signage & Commercial Displays](https://gpspl.co.in/digital-signage-solutions): Samsung QBC/QMC & LG 24/7 commercial signage networks and digital standees.
+- [Smart Classrooms & Interactive Flat Panels](https://gpspl.co.in/smart-classroom-solutions): 65"/75"/86" 4K IFPDs (LG CreateBoard TR3ER, Samsung WAC), digital podiums, tracking cameras.
+- [Professional Audio & Auditorium AV](https://gpspl.co.in/professional-audio-solutions): JBL line arrays, RT60 acoustic panelling, digital mixing, wireless microphones.
+- [Hospitality AV Solutions](https://gpspl.co.in/hotel-hospitality-av-solutions): Grand ballroom Active LED, partition audio matrices, LG Pro:Centric / Samsung LYNK hospitality TVs.
+- [Healthcare AV Integration](https://gpspl.co.in/healthcare-projects): OT 4K surgical streaming, telemedicine, CME auditoriums, OPD queue signage.
+- [Religious Institution AV Systems](https://gpspl.co.in/religious-place-av-solutions): Steerable column arrays for marble/dome halls, outdoor IP65 darshan LED walls.
+- [AV AMC & 4-Hour Delhi NCR SLA](https://gpspl.co.in/amc-maintenance-services): Multi-brand preventive maintenance and 4-hour emergency onsite support in Delhi NCR.
+- [Dealer & OEM Technology Distribution](https://gpspl.co.in/technology-partners): Direct Tier-1 wholesale supply and partner pricing for dealers, consultants, and enterprise procurement.
 
-## Company evidence and project information
-
-- About GPSPL: https://gpspl.co.in/about-gpspl
-- Projects: https://gpspl.co.in/projects
-- Featured projects: https://gpspl.co.in/featured-projects
-- Case studies: https://gpspl.co.in/case-studies
-- Industries served: https://gpspl.co.in/industries
-- Buyer guides and resources: https://gpspl.co.in/resources
-
-Equipment availability, OEM authorisation, pricing, warranty, installation coverage and timelines are confirmed in the written quotation for each enquiry.
+## Detailed Reference
+- [Full Knowledge Base (llms-full.txt)](https://gpspl.co.in/llms-full.txt)
+- [AV Buying & Integration Guides](https://gpspl.co.in/av-guides)
+- [XML Sitemap](https://gpspl.co.in/sitemap.xml)

@@ -1,9 +1,9 @@
 # GPSPL Daily Autonomous SEO, GEO & Lead Report — 2026-12-05
 
-- **Execution Time (IST):** 2026-12-05 00:20:54 IST
+- **Execution Time (IST):** 2026-12-05 12:37:26 IST
 - **Overall Status:** SUCCESS
 - **Pages Audited:** 113
-- **Task:** `geo-digital-signage-vs-led-wall` (Applied GEO Q&A + FAQPage JSON-LD + Call/WhatsApp CTA to 13 page(s): digital-signage-solutions.html, active-led-wall-solutions.html, audio-visual-integration.html, amc-maintenance-services.html, religious-place-av-solutions.html, healthcare-projects.html, faq.html, smart-classroom-solutions.html, professional-audio-solutions.html, unified-communication-collaboration.html, corporate-projects.html, education-projects.html, government-projects.html)
+- **Task:** `geo-homepage-core-authority` (Applied GEO Q&A + FAQPage JSON-LD + Call/WhatsApp CTA to 12 page(s): index.html, technology-partners.html, interactive-display-solutions.html, video-wall-solutions.html, digital-standee-supplier-india.html, active-led-wall-installation.html, av-system-integrator-mumbai.html, av-system-integrator-bangalore.html, av-system-integrator-hyderabad.html, kvm-av-switching-solutions.html, newsroom-broadcast-av-solutions.html, product-catalog.html)
 
 ## Validation Results
 - **PASS** — Screaming Frog Technical SEO Audit

@@ -2,10 +2,29 @@ User-agent: *
 Allow: /
 Disallow: /tmp/
 
-# The wildcard policy allows Googlebot, OAI-SearchBot and other compliant
-# search or answer-engine crawlers to read public pages and assets.
+# Explicitly welcome AI Search & Answer Engine crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
 
 # Thank-you and error pages remain crawlable so crawlers can read noindex.
-# Keep CSS, JavaScript, images and shared modules available for rendering.
+# Keep CSS, JavaScript, images, llms.txt and shared modules available for rendering.
 
 Sitemap: https://gpspl.co.in/sitemap.xml

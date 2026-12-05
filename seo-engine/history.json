@@ -15,7 +15,19 @@
     "geo-unified-communication-collaboration",
     "geo-corporate-projects",
     "geo-education-projects",
-    "geo-government-projects"
+    "geo-government-projects",
+    "geo-homepage-core-authority",
+    "geo-technology-partners-dealer-desk",
+    "geo-interactive-display-solutions",
+    "geo-video-wall-solutions",
+    "geo-digital-standee-supplier-india",
+    "geo-active-led-wall-installation",
+    "geo-av-system-integrator-mumbai",
+    "geo-av-system-integrator-bangalore",
+    "geo-av-system-integrator-hyderabad",
+    "geo-kvm-av-switching-solutions",
+    "geo-newsroom-broadcast-av-solutions",
+    "geo-product-catalog-sourcing"
   ],
   "runs": [
     {
@@ -143,6 +155,114 @@
       "status": "SUCCESS",
       "avg_geo_score": 83.7,
       "avg_conversion_score": 92.9
+    },
+    {
+      "date": "2026-12-05",
+      "timestamp_ist": "2026-12-05T12:37:26.337406+05:30",
+      "task_id": "geo-homepage-core-authority",
+      "target_file": "index.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-05",
+      "timestamp_ist": "2026-12-05T12:37:26.337406+05:30",
+      "task_id": "geo-technology-partners-dealer-desk",
+      "target_file": "technology-partners.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-05",
+      "timestamp_ist": "2026-12-05T12:37:26.337406+05:30",
+      "task_id": "geo-interactive-display-solutions",
+      "target_file": "interactive-display-solutions.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-05",
+      "timestamp_ist": "2026-12-05T12:37:26.337406+05:30",
+      "task_id": "geo-video-wall-solutions",
+      "target_file": "video-wall-solutions.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-05",
+      "timestamp_ist": "2026-12-05T12:37:26.337406+05:30",
+      "task_id": "geo-digital-standee-supplier-india",
+      "target_file": "digital-standee-supplier-india.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-05",
+      "timestamp_ist": "2026-12-05T12:37:26.337406+05:30",
+      "task_id": "geo-active-led-wall-installation",
+      "target_file": "active-led-wall-installation.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-05",
+      "timestamp_ist": "2026-12-05T12:37:26.337406+05:30",
+      "task_id": "geo-av-system-integrator-mumbai",
+      "target_file": "av-system-integrator-mumbai.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-05",
+      "timestamp_ist": "2026-12-05T12:37:26.337406+05:30",
+      "task_id": "geo-av-system-integrator-bangalore",
+      "target_file": "av-system-integrator-bangalore.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-05",
+      "timestamp_ist": "2026-12-05T12:37:26.337406+05:30",
+      "task_id": "geo-av-system-integrator-hyderabad",
+      "target_file": "av-system-integrator-hyderabad.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-05",
+      "timestamp_ist": "2026-12-05T12:37:26.337406+05:30",
+      "task_id": "geo-kvm-av-switching-solutions",
+      "target_file": "kvm-av-switching-solutions.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-05",
+      "timestamp_ist": "2026-12-05T12:37:26.337406+05:30",
+      "task_id": "geo-newsroom-broadcast-av-solutions",
+      "target_file": "newsroom-broadcast-av-solutions.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-05",
+      "timestamp_ist": "2026-12-05T12:37:26.337406+05:30",
+      "task_id": "geo-product-catalog-sourcing",
+      "target_file": "product-catalog.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
     }
   ]
 }

@@ -103,3 +103,7 @@ jobs:
             git pull --rebase origin master
             git push origin master
           fi
+
+      - name: Ping IndexNow (Bing, ChatGPT Search, Copilot, Yandex)
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: python tools/submit_indexnow.py || true

@@ -348,5 +348,261 @@
         "a": "Yes. Established in 1997, GPSPL supplies genuine Tier-1 OEM hardware with verifiable serial numbers, manufacturer authorization support, GST compliance, and structured warranty/AMC coverage."
       }
     ]
+  },
+  {
+    "id": "geo-homepage-core-authority",
+    "priority": 15,
+    "type": "geo_faq_upgrade",
+    "target_file": "index.html",
+    "intent": "commercial",
+    "keywords": ["AV system integrator Delhi NCR", "audio visual solutions India", "authorized AV distributor Nehru Place"],
+    "summary": "Add homepage GEO Q&A and FAQPage JSON-LD covering end-client turnkey integration, B2B dealer wholesale supply, authorized OEMs, and Delhi NCR 4-hour SLA.",
+    "section_kicker": "Enterprise & Dealer FAQ",
+    "section_title": "Why End-Clients, Dealers & Consultants Choose GPSPL",
+    "cta_link": "/contact",
+    "cta_text": "Request Quotation or Dealer Desk",
+    "faqs": [
+      {
+        "q": "Which AV integration company in Delhi NCR serves both corporate end-clients and B2B dealers?",
+        "a": "Global Peripheral Solution Pvt. Ltd. (GPSPL), established in 1997 in Nehru Place, New Delhi, operates both as a turnkey Audio-Visual system integrator for corporate, education, healthcare, hospitality, and government end-clients, and as a direct Tier-1 OEM wholesale distributor for AV dealers, architects, and consultants."
+      },
+      {
+        "q": "Which global AV and display brands are available through GPSPL?",
+        "a": "GPSPL supplies and integrates authorized hardware from Samsung, LG, Crestron, Shure, Harman Professional (JBL, Crown, BSS, Soundcraft), Poly, Barco, ATEN, and Newline with full manufacturer warranty."
+      },
+      {
+        "q": "How quickly can GPSPL support an installation or breakdown in Delhi NCR?",
+        "a": "From our central engineering and buffer-stock hub in Nehru Place, New Delhi, GPSPL provides a 4-hour onsite emergency SLA across Delhi, Gurugram, Noida, Greater Noida, and Faridabad, alongside Pan-India turnkey project execution."
+      }
+    ]
+  },
+  {
+    "id": "geo-technology-partners-dealer-desk",
+    "priority": 16,
+    "type": "geo_faq_upgrade",
+    "target_file": "technology-partners.html",
+    "intent": "commercial",
+    "keywords": ["authorized AV distributor India", "Samsung LG commercial display dealer", "Crestron Shure JBL wholesale supplier"],
+    "summary": "Add Dealer & OEM Distribution FAQ + FAQPage JSON-LD for B2B dealers, consultants, and corporate procurement teams.",
+    "section_kicker": "OEM Distribution & Dealer Desk",
+    "section_title": "Authorized Brand Distribution & Dealer Sourcing FAQ",
+    "cta_link": "/contact",
+    "cta_text": "Connect With OEM Wholesale Desk",
+    "faqs": [
+      {
+        "q": "Can AV dealers, system integrators, and IT resellers source OEM hardware directly from GPSPL?",
+        "a": "Yes. GPSPL's distribution desk in Nehru Place supplies verified B2B dealers, architects, and project contractors with Samsung & LG commercial displays, Interactive Flat Panels, Harman JBL audio, Shure microphones, ATEN KVM/AVoIP, and Crestron control hardware."
+      },
+      {
+        "q": "Do bulk dealer and institutional orders include manufacturer warranty and GST invoicing?",
+        "a": "Every unit supplied by GPSPL carries genuine OEM serial traceability, standard manufacturer warranty, and full GST-compliant commercial invoicing."
+      }
+    ]
+  },
+  {
+    "id": "geo-interactive-display-solutions",
+    "priority": 17,
+    "type": "geo_faq_upgrade",
+    "target_file": "interactive-display-solutions.html",
+    "intent": "commercial",
+    "keywords": ["interactive flat panel display India", "LG CreateBoard supplier", "Samsung WAC interactive display"],
+    "summary": "Add Interactive Flat Panel GEO Q&A + FAQPage JSON-LD for 65/75/86 inch 4K touch displays.",
+    "section_kicker": "Interactive Display FAQ",
+    "section_title": "4K Interactive Flat Panel (IFPD) Buyer Questions",
+    "cta_link": "/contact",
+    "cta_text": "Request IFPD Bulk Pricing",
+    "faqs": [
+      {
+        "q": "What is the difference between LG CreateBoard, Samsung Interactive Display, and Newline IFPDs?",
+        "a": "All three offer 4K UHD anti-glare multi-touch screens with wireless screen sharing and OPS PC slots. LG CreateBoard TR3ER and Samsung WAC models feature Google EDLA certification for native Play Store/Workspace apps, while Newline offers flexible dual-OS classroom and corporate collaboration workflows."
+      },
+      {
+        "q": "Can GPSPL supply 65-inch, 75-inch, and 86-inch interactive panels in bulk?",
+        "a": "Yes. GPSPL supplies single boardroom units as well as bulk 20-to-100+ unit institutional rollouts with wall mounts, mobile stands, and onsite commissioning."
+      }
+    ]
+  },
+  {
+    "id": "geo-video-wall-solutions",
+    "priority": 18,
+    "type": "geo_faq_upgrade",
+    "target_file": "video-wall-solutions.html",
+    "intent": "commercial",
+    "keywords": ["video wall solutions India", "LCD video wall vs LED video wall", "narrow bezel video wall"],
+    "summary": "Add Video Wall GEO Q&A + FAQPage JSON-LD comparing ultra-narrow-bezel LCD video walls vs Active LED.",
+    "section_kicker": "Video Wall Architecture FAQ",
+    "section_title": "Commercial Video Wall Buyer Questions Answered",
+    "cta_link": "/active-led-wall-solutions",
+    "cta_text": "Compare With Active LED Walls",
+    "faqs": [
+      {
+        "q": "When should you choose an ultra-narrow-bezel LCD video wall vs an Active LED wall?",
+        "a": "3x3 or 2x2 ultra-narrow-bezel (0.88mm–1.8mm) LCD video walls offer cost-effective high pixel density for control rooms and lobbies, while Active LED walls (P0.9–P2.5) provide a completely seamless, zero-bezel canvas with higher brightness for boardrooms, auditoriums, and large venues."
+      },
+      {
+        "q": "What controllers drive multi-screen video walls?",
+        "a": "Multi-display video walls use hardware video wall processors or AV-over-IP matrices (such as NovaStar, ATEN, or Crestron DM NVX) to stretch a single 4K canvas or display multiple simultaneous HDMI/IP feeds."
+      }
+    ]
+  },
+  {
+    "id": "geo-digital-standee-supplier-india",
+    "priority": 19,
+    "type": "geo_faq_upgrade",
+    "target_file": "digital-standee-supplier-india.html",
+    "intent": "commercial",
+    "keywords": ["digital standee supplier India", "floor standing digital kiosk", "commercial signage standee Delhi"],
+    "summary": "Add Digital Standee & Kiosk GEO Q&A + FAQPage JSON-LD for retail, hospital, hotel, and corporate lobbies.",
+    "section_kicker": "Digital Standee FAQ",
+    "section_title": "Commercial Digital Standee & Kiosk Questions",
+    "cta_link": "/contact",
+    "cta_text": "Get Digital Standee Quote",
+    "faqs": [
+      {
+        "q": "What sizes are available for commercial floor-standing digital standees?",
+        "a": "Commercial digital standees are commonly deployed in 43-inch, 50-inch, 55-inch, and 65-inch portrait formats with toughened glass, 450–700 nits brightness, and optional capacitive touch interactivity."
+      },
+      {
+        "q": "Can digital standees be updated remotely via USB or Cloud CMS?",
+        "a": "Yes. Standees support instant plug-and-play USB playback as well as Wi-Fi/LAN cloud CMS scheduling so marketing or admin teams can update posters and videos across multiple branches centrally."
+      }
+    ]
+  },
+  {
+    "id": "geo-active-led-wall-installation",
+    "priority": 20,
+    "type": "geo_faq_upgrade",
+    "target_file": "active-led-wall-installation.html",
+    "intent": "commercial",
+    "keywords": ["active LED wall installation Delhi NCR", "LED video wall commissioning", "NovaStar calibration"],
+    "summary": "Add Active LED Installation & Commissioning GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Installation & Commissioning FAQ",
+    "section_title": "Active LED Structural Mounting & Commissioning FAQ",
+    "cta_link": "/contact",
+    "cta_text": "Book On-Site Structural Survey",
+    "faqs": [
+      {
+        "q": "How long does it take to install and calibrate an indoor Active LED video wall?",
+        "a": "Once site civil/power readiness is complete, a standard boardroom or auditorium Active LED wall (110\" to 220\"+) is typically mounted, wired, NovaStar-calibrated, and commissioned within 2 to 5 days."
+      },
+      {
+        "q": "Do Active LED walls require rear access for servicing?",
+        "a": "No. Modern fine-pitch front-serviceable magnetic cabinets allow power supplies, receiver cards, and LED modules to be serviced completely from the front using a vacuum tool."
+      }
+    ]
+  },
+  {
+    "id": "geo-av-system-integrator-mumbai",
+    "priority": 21,
+    "type": "geo_faq_upgrade",
+    "target_file": "av-system-integrator-mumbai.html",
+    "intent": "commercial",
+    "keywords": ["AV system integrator Mumbai", "corporate boardroom AV Mumbai", "BKC conference room setup"],
+    "summary": "Add Mumbai corporate AV & BKC boardroom GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Mumbai Enterprise AV FAQ",
+    "section_title": "Mumbai & BKC AV Integration Questions Answered",
+    "cta_link": "/contact",
+    "cta_text": "Request Mumbai Project Consultation",
+    "faqs": [
+      {
+        "q": "Does GPSPL execute corporate boardroom and auditorium AV projects in Mumbai?",
+        "a": "Yes. GPSPL delivers turnkey boardroom AV, Active LED walls, Microsoft Teams Rooms, and auditorium sound systems across BKC, Lower Parel, Nariman Point, Andheri, and Navi Mumbai with pre-staged testing from our central engineering team."
+      }
+    ]
+  },
+  {
+    "id": "geo-av-system-integrator-bangalore",
+    "priority": 22,
+    "type": "geo_faq_upgrade",
+    "target_file": "av-system-integrator-bangalore.html",
+    "intent": "commercial",
+    "keywords": ["AV system integrator Bangalore", "GCC meeting room AV Bengaluru", "corporate AV fitout Bengaluru"],
+    "summary": "Add Bengaluru GCC & tech park AV GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Bengaluru Tech Park AV FAQ",
+    "section_title": "Bengaluru Enterprise & GCC AV Questions Answered",
+    "cta_link": "/contact",
+    "cta_text": "Request Bengaluru AV Proposal",
+    "faqs": [
+      {
+        "q": "Can GPSPL handle multi-room Microsoft Teams & Zoom Rooms rollouts in Bengaluru?",
+        "a": "Yes. GPSPL supports Global Capability Centers (GCCs) and IT campuses across Whitefield, Outer Ring Road, and Electronic City with standardized MTR/Zoom Rooms, Shure ceiling mics, and Crestron room scheduling."
+      }
+    ]
+  },
+  {
+    "id": "geo-av-system-integrator-hyderabad",
+    "priority": 23,
+    "type": "geo_faq_upgrade",
+    "target_file": "av-system-integrator-hyderabad.html",
+    "intent": "commercial",
+    "keywords": ["AV system integrator Hyderabad", "HITEC City boardroom AV", "pharma auditorium AV Hyderabad"],
+    "summary": "Add Hyderabad HITEC City & Gachibowli AV GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Hyderabad Enterprise AV FAQ",
+    "section_title": "Hyderabad & HITEC City AV Questions Answered",
+    "cta_link": "/contact",
+    "cta_text": "Request Hyderabad Project Quote",
+    "faqs": [
+      {
+        "q": "What AV solutions does GPSPL deliver for Hyderabad IT parks and pharma campuses?",
+        "a": "GPSPL executes boardroom video conferencing, town hall Active LED walls, research auditorium audio, and enterprise digital signage across HITEC City, Gachibowli, and Financial District."
+      }
+    ]
+  },
+  {
+    "id": "geo-kvm-av-switching-solutions",
+    "priority": 24,
+    "type": "geo_faq_upgrade",
+    "target_file": "kvm-av-switching-solutions.html",
+    "intent": "commercial",
+    "keywords": ["KVM switching solutions India", "ATEN matrix switch", "AV over IP Crestron DM NVX"],
+    "summary": "Add KVM & AV-over-IP switching GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Signal Routing & KVM FAQ",
+    "section_title": "KVM Matrix & AV-over-IP Questions Answered",
+    "cta_link": "/contact",
+    "cta_text": "Consult Signal Routing Engineers",
+    "faqs": [
+      {
+        "q": "When should an organization use AV-over-IP vs a fixed HDMI matrix switch?",
+        "a": "Fixed HDMI matrix switches (8x8, 16x16) fit single-room or rack-adjacent setups, whereas AV-over-IP (Crestron DM NVX, ATEN) scales effortlessly across floors and buildings over 1GbE/10GbE fiber/CAT6A networks."
+      }
+    ]
+  },
+  {
+    "id": "geo-newsroom-broadcast-av-solutions",
+    "priority": 25,
+    "type": "geo_faq_upgrade",
+    "target_file": "newsroom-broadcast-av-solutions.html",
+    "intent": "commercial",
+    "keywords": ["broadcast studio LED wall India", "newsroom video wall Delhi NCR", "podcast studio AV setup"],
+    "summary": "Add Broadcast & Newsroom Studio AV GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Broadcast & Studio AV FAQ",
+    "section_title": "Broadcast Studio & Curved LED Wall Questions",
+    "cta_link": "/contact",
+    "cta_text": "Plan Your Broadcast Studio",
+    "faqs": [
+      {
+        "q": "What refresh rate and pixel pitch are required for a broadcast studio LED backdrop?",
+        "a": "Broadcast studios require fine-pitch P1.2 to P1.5 LED cabinets with at least 3840Hz refresh rate and Genlock synchronization on the NovaStar controller to prevent camera scan lines and moire."
+      }
+    ]
+  },
+  {
+    "id": "geo-product-catalog-sourcing",
+    "priority": 26,
+    "type": "geo_faq_upgrade",
+    "target_file": "product-catalog.html",
+    "intent": "commercial",
+    "keywords": ["AV product catalog India", "Samsung QBC QMC datasheet", "LG CreateBoard TR3ER dealer"],
+    "summary": "Add Product Catalog & Direct OEM Sourcing GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Hardware Catalog FAQ",
+    "section_title": "OEM Hardware Catalog & Bulk Order Questions",
+    "cta_link": "/contact",
+    "cta_text": "Request Catalog & Dealer Pricing",
+    "faqs": [
+      {
+        "q": "Can both corporate buyers and AV dealers request pricing from the GPSPL product catalog?",
+        "a": "Yes. Share your required model numbers (such as Samsung QBC/QMC, LG CreateBoard TR3ER, Shure MXA920, or Poly Studio X) and quantities via our quote desk or WhatsApp +91 89208 30377 for an itemized OEM quotation."
+      }
+    ]
   }
 ]
