@@ -15,7 +15,7 @@ import xml.etree.ElementTree as ET
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOST = "gpspl.co.in"
-INDEXNOW_KEY = "7e4b52df39a84594a10dc812d6a5be89"
+INDEXNOW_KEY = "c5fa776859ec427985c0dc3701893c67"
 KEY_LOCATION = f"https://{HOST}/{INDEXNOW_KEY}.txt"
 ENDPOINT = "https://api.indexnow.org/indexnow"
 
