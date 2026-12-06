@@ -92,6 +92,7 @@ def build_geo_section_html(task):
       <p class="gpspl-geo-cta-copy"><strong>Planning an AV deployment in Delhi NCR or Pan-India?</strong> Speak directly with GPSPL's engineering desk (Est. 1997, Nehru Place).</p>
       <div class="gpspl-geo-cta-actions">
         <a href="tel:+918920830377" class="gpspl-geo-btn-primary">Call +91 89208 30377</a>
+        <a href="mailto:global@gpspl.co.in?subject=AV%20Project%20Enquiry%20-%20GPSPL" class="gpspl-geo-btn-primary" style="background:#334155;">Mail: <span style="text-decoration:underline;">global@gpspl.co.in</span></a>
         <a href="{cta_link}" class="gpspl-geo-btn-primary" style="background:#1e3a8a;">{cta_text}</a>
         <a href="https://wa.me/918920830377" target="_blank" rel="noopener noreferrer" class="gpspl-geo-btn-secondary">WhatsApp Quote</a>
       </div>
