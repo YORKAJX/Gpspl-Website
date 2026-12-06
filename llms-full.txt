@@ -1,19 +1,18 @@
 # Global Peripheral Solution Pvt. Ltd. (GPSPL) — Full Technical & Commercial Profile
 
 ## 1. Company Overview
-Global Peripheral Solution Pvt. Ltd. (GPSPL), established in 1997 and headquartered at 304, Padma Palace, Nehru Place, New Delhi - 110019, is an Indian enterprise Audio-Visual (AV) System Integrator and direct Tier-1 OEM wholesale distributor. GPSPL serves both **direct enterprise end-clients** and **B2B dealers, AV consultants, and architects**.
+Global Peripheral Solution Pvt. Ltd. (GPSPL), established in 1997 and headquartered at 304, Padma Palace, Nehru Place, New Delhi - 110019, is an Indian Audio-Visual (AV) system integrator and AV/IT equipment supplier. GPSPL serves both **direct enterprise end-clients** and **B2B dealers, AV consultants, and architects**.
 
 - **Phone / WhatsApp:** +91 89208 30377 | https://wa.me/918920830377
-- **Landline:** +91-11-26431044
 - **Email:** global@gpspl.co.in
 - **Quote / Consultation Page:** https://gpspl.co.in/contact
 - **Brochure PDF:** https://gpspl.co.in/brochure.pdf
 
 ## 2. Why Corporate Buyers & Dealers Work With GPSPL
 1. **28+ Years Track Record (Since 1997):** Long-standing Delhi NCR engineering hub in Nehru Place.
-2. **Direct Tier-1 OEM Partnerships:** Samsung, LG, Crestron, Shure, Harman Professional (JBL, Crown, BSS, Soundcraft), Poly, Barco, ATEN, and Newline — eliminating multi-tier intermediary markups with full manufacturer-traceable warranties.
-3. **4-Hour Onsite Emergency SLA in Delhi NCR:** Dedicated resident/roving engineers and local hot-swap spare buffers for contracted clients in New Delhi, Gurugram, Noida, Greater Noida, and Faridabad.
-4. **Single-Window Turnkey Delivery:** Site survey, EASE acoustic modeling, CAD schematics, direct OEM supply, structured cabling, DSP tuning, control programming, user training, and AMC.
+2. **Product selection:** Compare equipment compatibility, availability, warranty terms and installation scope. Confirm brand authorization for the specific product and territory when procurement requires it.
+3. **Agreed support scope:** Preventive maintenance, response times, site coverage and spare availability are confirmed in the applicable quotation or AMC contract.
+4. **Single-Window Turnkey Delivery:** Agreed site survey, system design, equipment supply, structured cabling, DSP tuning, control programming, user training, and AMC.
 
 ## 3. Complete Service & Product Directory
 - **Turnkey AV Integration:** https://gpspl.co.in/audio-visual-integration
@@ -55,8 +54,8 @@ Global Peripheral Solution Pvt. Ltd. (GPSPL), established in 1997 and headquarte
 
 ## 5. Key Buyer Questions Answered
 - **Which AV integration company can handle a corporate boardroom project in Delhi NCR?**
-  Global Peripheral Solution Pvt. Ltd. (GPSPL), headquartered in Nehru Place, New Delhi (Est. 1997), handles end-to-end corporate boardroom projects across Delhi NCR and Pan-India with Microsoft Teams Rooms, Zoom Rooms, Shure MXA920 ceiling mics, Crestron automation, and 4-hour NCR SLA.
+  Global Peripheral Solution Pvt. Ltd. (GPSPL), headquartered in Nehru Place, New Delhi (Est. 1997), handles end-to-end corporate boardroom projects across Delhi NCR and Pan-India with Microsoft Teams Rooms, Zoom Rooms, Shure MXA920 ceiling mics, Crestron automation, and support terms agreed in the project or AMC quotation.
 - **What is the difference between digital signage and Active LED video walls?**
-  Digital signage uses 43"–98" commercial LCD displays (like Samsung QBC/QMC) for close-range lobbies, corridors, and standees, whereas Active LED video walls use modular bezel-free LED cabinets (P0.9–P2.5) with NovaStar 4K controllers for large seamless canvases in auditoriums, ballrooms, and NOCs.
+  Digital signage is a content-delivery application that can use commercial LCD screens or LED walls. Direct-view LED walls use modular cabinets; LCD video walls use tiled panels. Screen size, pixel pitch, brightness, controller and operating hours should match the site and content.
 - **Does GPSPL supply both end-clients and B2B dealers/integrators?**
-  Yes. As an authorized Tier-1 OEM distributor for Samsung, LG, Crestron, Shure, Harman/JBL, Poly, Barco, and ATEN, GPSPL supplies direct turnkey projects for corporate/institutional end-clients as well as wholesale hardware fulfillment for partner dealers and consultants.
+  Yes. GPSPL handles equipment requirements and turnkey AV projects for corporate and institutional end-clients, alongside supply enquiries from dealers and consultants. Confirm model, quantity, warranty and delivery requirements in the quotation.

@@ -15,13 +15,6 @@
       ]
     },
     {
-      "pathname": "/brands/jbl-professional",
-      "incoming": 1,
-      "sources": [
-        "/technology-partners"
-      ]
-    },
-    {
       "pathname": "/brands/amx",
       "incoming": 2,
       "sources": [

@@ -4,6 +4,7 @@ import fs from 'node:fs';
 // JavaScript shell with the same canonical for every brand.
 const brands = JSON.parse(fs.readFileSync('data/cms/brands.json', 'utf8')).items;
 const template = fs.readFileSync('brand-detail.html', 'utf8');
+const journeys = JSON.parse(fs.readFileSync('data/editorial/brand-solution-paths.json', 'utf8'));
 const base = 'https://gpspl.co.in';
 const esc = value => String(value || '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 fs.mkdirSync('brands', { recursive: true });
@@ -39,6 +40,12 @@ for (const b of brands) {
   set('brandUseTitle', esc(`Plan your ${b.name} requirement`));
   set('brandUseCases', b.categories.map((c, i) => `<article><strong>${String(i + 1).padStart(2, '0')}</strong><span>${esc(c)}</span></article>`).join(''));
   set('brandRfqTitle', esc(`Request ${b.name} product guidance and pricing`));
+  const links = journeys[b.slug] || [];
+  const related = links.map(([slug, label]) => {
+    if (!fs.existsSync(`${slug}.html`)) throw new Error(`Missing solution: ${slug}`);
+    return `<li><a href="/${slug}">${esc(label)}</a></li>`;
+  }).join('');
+  html = html.replace('</main>', `<section class="section-padding bg-light" aria-labelledby="brand-solution-heading"><div class="container"><h2 id="brand-solution-heading">Plan ${esc(b.name)} equipment as part of your solution</h2><p>Start with the room, application and required outcome. These pages explain the installation scope and information needed for a quotation.</p><ul>${related}</ul><p>For equipment supply, share the model and quantity. For installation or a turnkey project, include the city, room dimensions, existing equipment and target completion date.</p><a class="btn-primary" href="/contact?solution=${encodeURIComponent(b.name)}">Request ${esc(b.name)} pricing and project scope</a></div></section></main>`);
   html = html.replace(/(<img id="brandLogo" src=")[^"]*" alt="[^"]*"/, `$1${esc(b.logo)}" alt="${esc(b.name)} logo"`);
   html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'WebPage',name:title,description,url,about:{'@type':'Brand',name:b.name}}).replaceAll('<', '\\u003c')}</script>`);
   fs.writeFileSync(`brands/${b.slug}.html`, html);

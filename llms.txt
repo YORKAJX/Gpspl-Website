@@ -1,20 +1,19 @@
 # Global Peripheral Solution Pvt. Ltd. (GPSPL)
 
-> Premier Enterprise Audio-Visual System Integrator & Direct Tier-1 OEM Wholesale Distributor in India (Established 1997, Headquartered at Nehru Place, New Delhi).
+> Audio-Visual System Integrator and AV/IT Equipment Supplier in India (Established 1997, Headquartered at Nehru Place, New Delhi).
 
 GPSPL serves **corporate end-clients, educational institutions, hospitals, hospitality venues, government/PSU organizations, religious institutions, architects, AV consultants, and B2B dealers** across Delhi NCR (New Delhi, Gurugram, Noida, Greater Noida, Faridabad) and Pan-India (Mumbai, Bengaluru, Hyderabad, and major commercial hubs).
 
-## Verified Company Identity (NAP)
+## Company Contact Information
 - **Legal Name:** Global Peripheral Solution Pvt. Ltd. (GPSPL)
 - **Established:** 1997 (28+ years of AV engineering and distribution)
 - **Head Office:** 304, Padma Palace, Nehru Place, New Delhi - 110019, India
 - **Direct Phone / WhatsApp:** +91 89208 30377 (https://wa.me/918920830377)
-- **Landline:** +91-11-26431044
 - **Official Email:** global@gpspl.co.in
 - **Website:** https://gpspl.co.in
 - **Corporate Brochure:** https://gpspl.co.in/brochure.pdf
 
-## Authorized Tier-1 OEM Partners
+## Product and Integration Portfolio
 - **Displays & Active LED:** Samsung, LG, Barco, Newline
 - **Audio & Microphones:** Harman Professional (JBL, Crown, BSS, Soundcraft), Shure
 - **Control, Switching & Video Conferencing:** Crestron, Poly, ATEN
@@ -30,8 +29,8 @@ GPSPL serves **corporate end-clients, educational institutions, hospitals, hospi
 - [Hospitality AV Solutions](https://gpspl.co.in/hotel-hospitality-av-solutions): Grand ballroom Active LED, partition audio matrices, LG Pro:Centric / Samsung LYNK hospitality TVs.
 - [Healthcare AV Integration](https://gpspl.co.in/healthcare-projects): OT 4K surgical streaming, telemedicine, CME auditoriums, OPD queue signage.
 - [Religious Institution AV Systems](https://gpspl.co.in/religious-place-av-solutions): Steerable column arrays for marble/dome halls, outdoor IP65 darshan LED walls.
-- [AV AMC & 4-Hour Delhi NCR SLA](https://gpspl.co.in/amc-maintenance-services): Multi-brand preventive maintenance and 4-hour emergency onsite support in Delhi NCR.
-- [Dealer & OEM Technology Distribution](https://gpspl.co.in/technology-partners): Direct Tier-1 wholesale supply and partner pricing for dealers, consultants, and enterprise procurement.
+- [AV AMC and Maintenance](https://gpspl.co.in/amc-maintenance-services): Multi-brand maintenance; response times, coverage and exclusions are confirmed in the agreed support contract.
+- [Dealer & OEM Technology Distribution](https://gpspl.co.in/technology-partners): Equipment supply and scope-based quotations for dealers, consultants, and enterprise procurement.
 
 ## Detailed Reference
 - [Full Knowledge Base (llms-full.txt)](https://gpspl.co.in/llms-full.txt)
