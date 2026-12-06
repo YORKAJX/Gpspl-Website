@@ -2773,7 +2773,7 @@
       "h1s": [
         "IT Equipment, Printers & Infrastructure Solutions"
       ],
-      "h2_count": 11,
+      "h2_count": 12,
       "h3_count": 14,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -2783,7 +2783,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "BreadcrumbList"
+        "BreadcrumbList",
+        "FAQPage"
       ],
       "schema_valid": true
     },

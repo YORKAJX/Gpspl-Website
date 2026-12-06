@@ -604,5 +604,165 @@
         "a": "Yes. Share your required model numbers (such as Samsung QBC/QMC, LG CreateBoard TR3ER, Shure MXA920, or Poly Studio X) and quantities via our quote desk or WhatsApp +91 89208 30377 for an itemized OEM quotation."
       }
     ]
+  },
+  {
+    "id": "geo-it-infrastructure-solutions",
+    "priority": 27,
+    "type": "geo_faq_upgrade",
+    "target_file": "it-infrastructure-solutions.html",
+    "intent": "commercial",
+    "keywords": ["enterprise IT infrastructure Delhi NCR", "structured cabling PoE switching AV", "server rack and AV network"],
+    "summary": "Add Enterprise IT & AV Network Infrastructure GEO Q&A + FAQPage JSON-LD covering PoE++ switching, VLAN segmentation for Dante/AVoIP, and structured cabling.",
+    "section_kicker": "IT & AV Network FAQ",
+    "section_title": "Enterprise IT & AV Network Infrastructure Questions",
+    "cta_link": "/contact",
+    "cta_text": "Consult IT & AV Engineers",
+    "faqs": [
+      {
+        "q": "How do enterprise IT networks support AV-over-IP and Dante audio?",
+        "a": "Modern conference rooms and campuses run video and audio over managed Gigabit/10GbE PoE++ switches with dedicated VLANs, QoS prioritization, and IGMP snooping so Dante audio and 4K AVoIP streams operate without jitter or packet loss."
+      },
+      {
+        "q": "Does GPSPL handle structured cabling, racks, and active switching alongside AV?",
+        "a": "Yes. GPSPL executes end-to-end passive CAT6A/fiber cabling, AV/IT equipment rack dressing, managed switching, and UPS power backup under a single turnkey scope."
+      }
+    ]
+  },
+  {
+    "id": "geo-projector-accessories",
+    "priority": 28,
+    "type": "geo_faq_upgrade",
+    "target_file": "projector-accessories.html",
+    "intent": "commercial",
+    "keywords": ["commercial laser projector Delhi NCR", "motorized ALR projection screen", "auditorium laser projector India"],
+    "summary": "Add Commercial Laser Projectors & Motorized ALR Screens GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Projection Engineering FAQ",
+    "section_title": "Commercial Laser Projector & ALR Screen Questions",
+    "cta_link": "/contact",
+    "cta_text": "Request Projector & Screen Quote",
+    "faqs": [
+      {
+        "q": "Why choose a commercial laser projector over a lamp projector?",
+        "a": "Laser projectors deliver 20,000+ hours of maintenance-free operation without periodic lamp replacements, instant power-on, higher lumen stability (5,000 to 20,000+ lumens), and lower total cost of ownership for auditoriums and lecture halls."
+      },
+      {
+        "q": "When is an Ambient Light Rejecting (ALR) motorized screen recommended?",
+        "a": "ALR motorized screens reject overhead office or classroom lighting to preserve contrast and readability in bright rooms, retracting cleanly into the ceiling when not in use."
+      }
+    ]
+  },
+  {
+    "id": "geo-ups-power-backup-solutions",
+    "priority": 29,
+    "type": "geo_faq_upgrade",
+    "target_file": "ups-power-backup-solutions.html",
+    "intent": "commercial",
+    "keywords": ["online UPS for AV racks", "power backup for Active LED wall", "surge protection boardroom AV"],
+    "summary": "Add Online UPS & Clean Power Backup GEO Q&A + FAQPage JSON-LD for Active LED walls, DSP racks, and conference rooms.",
+    "section_kicker": "AV Power & Protection FAQ",
+    "section_title": "Online UPS & AV Power Conditioning Questions",
+    "cta_link": "/contact",
+    "cta_text": "Size UPS for Your AV Setup",
+    "faqs": [
+      {
+        "q": "Why do Active LED walls and AV racks require Online Double-Conversion UPS?",
+        "a": "Active LED power supplies, DSPs, and video processors are sensitive to voltage sags and generator switchover spikes. Online Double-Conversion UPS delivers zero-transfer-time pure sine wave power to prevent hardware damage and mid-meeting reboots."
+      }
+    ]
+  },
+  {
+    "id": "geo-av-project-discovery-consultation",
+    "priority": 30,
+    "type": "geo_faq_upgrade",
+    "target_file": "av-project-discovery-consultation.html",
+    "intent": "commercial",
+    "keywords": ["AV consultation Delhi NCR", "free AV site survey", "BOQ and CAD AV design"],
+    "summary": "Add AV Site Survey & Consultation GEO Q&A + FAQPage JSON-LD explaining what happens during a GPSPL engineering survey.",
+    "section_kicker": "Site Survey & BOQ FAQ",
+    "section_title": "AV Site Survey & Project Discovery Questions",
+    "cta_link": "/contact",
+    "cta_text": "Book Your Site Survey",
+    "faqs": [
+      {
+        "q": "What does GPSPL evaluate during an onsite AV site survey in Delhi NCR?",
+        "a": "Our engineers measure room dimensions, ceiling height, ambient lighting, reverberation/echo, viewing distances, power/conduit paths, and seating layouts to produce an accurate CAD schematic and itemized OEM BOQ."
+      }
+    ]
+  },
+  {
+    "id": "geo-video-technologies",
+    "priority": 31,
+    "type": "geo_faq_upgrade",
+    "target_file": "video-technologies.html",
+    "intent": "commercial",
+    "keywords": ["commercial display technologies India", "4K AV distribution", "wireless presentation systems"],
+    "summary": "Add Commercial Video Technologies GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Video Systems FAQ",
+    "section_title": "Enterprise Video Display & Distribution Questions",
+    "cta_link": "/contact",
+    "cta_text": "Discuss Video Requirements",
+    "faqs": [
+      {
+        "q": "How do you choose between commercial LFDs, interactive flat panels, and Active LED walls?",
+        "a": "Commercial LFDs suit standard presentation and signage, interactive flat panels add multi-touch annotation for classrooms and agile teams, and Active LED walls provide seamless large-format canvases for executive boardrooms and auditoriums."
+      }
+    ]
+  },
+  {
+    "id": "geo-audio-technologies",
+    "priority": 32,
+    "type": "geo_faq_upgrade",
+    "target_file": "audio-technologies.html",
+    "intent": "commercial",
+    "keywords": ["commercial audio technologies", "Dante DSP audio", "ceiling beamforming microphones"],
+    "summary": "Add Commercial Audio Technologies GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Audio Engineering FAQ",
+    "section_title": "Commercial Audio & DSP Processing Questions",
+    "cta_link": "/contact",
+    "cta_text": "Consult Audio Engineers",
+    "faqs": [
+      {
+        "q": "Why is a dedicated Audio DSP necessary in professional conference rooms?",
+        "a": "A hardware DSP performs Acoustic Echo Cancellation (AEC), automatic gain control, and room EQ tuning so remote callers never hear their own echo and every seat in the room sounds clear."
+      }
+    ]
+  },
+  {
+    "id": "geo-industries-hub",
+    "priority": 33,
+    "type": "geo_faq_upgrade",
+    "target_file": "industries.html",
+    "intent": "commercial",
+    "keywords": ["AV solutions by industry India", "corporate education healthcare hospitality AV"],
+    "summary": "Add Industries Served GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Sector Expertise FAQ",
+    "section_title": "Industry-Specific AV Integration Questions",
+    "cta_link": "/contact",
+    "cta_text": "Request Industry Case Reference",
+    "faqs": [
+      {
+        "q": "Which industries does GPSPL serve across Delhi NCR and India?",
+        "a": "GPSPL delivers sector-tailored AV solutions for corporate offices, universities and K-12 schools, hospitals and medical colleges, luxury hotels and banquet venues, government/PSU command centers, coworking spaces, and religious institutions."
+      }
+    ]
+  },
+  {
+    "id": "geo-about-gpspl",
+    "priority": 34,
+    "type": "geo_faq_upgrade",
+    "target_file": "about-gpspl.html",
+    "intent": "informational",
+    "keywords": ["Global Peripheral Solution Pvt Ltd", "GPSPL Nehru Place", "AV company since 1997"],
+    "summary": "Add Company Credibility GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Company Credentials FAQ",
+    "section_title": "About Global Peripheral Solution Pvt. Ltd. (GPSPL)",
+    "cta_link": "/contact",
+    "cta_text": "Connect With GPSPL Leadership",
+    "faqs": [
+      {
+        "q": "How long has GPSPL been operating in India's AV and IT infrastructure market?",
+        "a": "Global Peripheral Solution Pvt. Ltd. (GPSPL) was established in 1997 and has over 28 years of experience from its headquarters in Nehru Place, New Delhi, serving enterprise end-clients and B2B partners across India."
+      }
+    ]
   }
 ]

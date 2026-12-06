@@ -27,7 +27,8 @@
     "geo-av-system-integrator-hyderabad",
     "geo-kvm-av-switching-solutions",
     "geo-newsroom-broadcast-av-solutions",
-    "geo-product-catalog-sourcing"
+    "geo-product-catalog-sourcing",
+    "geo-it-infrastructure-solutions"
   ],
   "runs": [
     {
@@ -262,6 +263,15 @@
       "target_file": "product-catalog.html",
       "status": "SUCCESS",
       "avg_geo_score": 86.6,
+      "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-06",
+      "timestamp_ist": "2026-12-06T15:00:54.523493+05:30",
+      "task_id": "geo-it-infrastructure-solutions",
+      "target_file": "it-infrastructure-solutions.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 86.8,
       "avg_conversion_score": 94.3
     }
   ]
