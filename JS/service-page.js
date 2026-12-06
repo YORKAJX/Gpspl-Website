@@ -529,7 +529,7 @@ document.addEventListener("DOMContentLoaded", () => {
                                     <small>${escapeHtml(partner.category)}</small>
                                     <p>${escapeHtml(partner.description)}</p>
                                 </div>
-                                <a href="/brand-detail.html?brand=${escapeHtml(brandSlug(partner.name))}">View brand</a>
+                                <a href="/brands/${escapeHtml(brandSlug(partner.name))}">View brand</a>
                             </article>
                         `).join("")}
                     </div>

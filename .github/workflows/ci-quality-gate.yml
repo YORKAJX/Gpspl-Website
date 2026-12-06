@@ -32,6 +32,8 @@ jobs:
         run: |
           npm run build
           npm run check:js
+          node scripts/qa-brand-indexing.mjs
+          node scripts/qa-crawl-index.mjs
 
       - name: Run Screaming Frog Technical SEO Audit
         run: python tools/screaming_frog_audit.py

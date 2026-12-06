@@ -11,7 +11,7 @@
 
         const link = document.createElement('a');
         link.className = 'partner-card-detail-link';
-        link.href = `/brand-detail.html?brand=${slugify(title.textContent)}`;
+        link.href = `/brands/${slugify(title.textContent)}`;
         link.textContent = 'View brand detail';
         card.appendChild(link);
     });

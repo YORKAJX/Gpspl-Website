@@ -1054,6 +1054,9 @@
     }
 
     function applySeo() {
+        // Brand metadata is rendered at build time. Do not collapse distinct
+        // brands back onto the legacy generic page or race its async renderer.
+        if (document.querySelector('main[data-cms-page="brand-detail"]')) return;
         const key = currentPageKey();
         const existingTitle = document.title && document.title.trim();
         const existingDescription = document.head.querySelector('meta[name="description"]')?.getAttribute("content");

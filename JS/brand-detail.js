@@ -1,6 +1,6 @@
 (function () {
     const params = new URLSearchParams(window.location.search);
-    const requestedSlug = params.get("brand") || "harman-professional";
+    const requestedSlug = document.body.dataset.brandSlug || params.get("brand") || "harman-professional";
 
     const officialWebsites = {
         "harman-professional": "https://pro.harman.com/",
@@ -87,6 +87,9 @@
         const categories = brand.categories || [];
         const officialUrl = officialWebsites[slug];
         const status = brand.authorizedStatus || "Technology portfolio";
+        const canonical = `https://gpspl.co.in/brands/${slug}`;
+        document.querySelector('link[rel="canonical"]')?.setAttribute('href', canonical);
+        document.querySelector('meta[property="og:url"]')?.setAttribute('content', canonical);
 
         document.title = brand.seo?.title || `${name} Products, Integration & Support | GPSPL`;
         const metaDescription = document.querySelector('meta[name="description"]');

@@ -15,9 +15,103 @@ https://www.gpspl.co.in/* https://gpspl.co.in/:splat 301!
 /backend/* /404 404!
 
 # 3. Homepage & Deprecated URLs
-/index.html / 301
+/index.html / 301!
 /active-led-video-wall.html /active-led-wall-solutions 301!
 /active-led-video-wall /active-led-wall-solutions 301
+
+
+
+
+# BEGIN GENERATED BRAND ROUTES
+/brand-detail brand=harman-professional /brands/harman-professional 301!
+/brand-detail.html brand=harman-professional /brands/harman-professional 301!
+/brands/harman-professional.html /brands/harman-professional 301!
+/brands/harman-professional /brands/harman-professional.html 200
+/brand-detail brand=jbl-professional /brands/jbl-professional 301!
+/brand-detail.html brand=jbl-professional /brands/jbl-professional 301!
+/brands/jbl-professional.html /brands/jbl-professional 301!
+/brands/jbl-professional /brands/jbl-professional.html 200
+/brand-detail brand=amx /brands/amx 301!
+/brand-detail.html brand=amx /brands/amx 301!
+/brands/amx.html /brands/amx 301!
+/brands/amx /brands/amx.html 200
+/brand-detail brand=samsung /brands/samsung 301!
+/brand-detail.html brand=samsung /brands/samsung 301!
+/brands/samsung.html /brands/samsung 301!
+/brands/samsung /brands/samsung.html 200
+/brand-detail brand=lg-business-solutions /brands/lg-business-solutions 301!
+/brand-detail.html brand=lg-business-solutions /brands/lg-business-solutions 301!
+/brands/lg-business-solutions.html /brands/lg-business-solutions 301!
+/brands/lg-business-solutions /brands/lg-business-solutions.html 200
+/brand-detail brand=sony /brands/sony 301!
+/brand-detail.html brand=sony /brands/sony 301!
+/brands/sony.html /brands/sony 301!
+/brands/sony /brands/sony.html 200
+/brand-detail brand=hp /brands/hp 301!
+/brand-detail.html brand=hp /brands/hp 301!
+/brands/hp.html /brands/hp 301!
+/brands/hp /brands/hp.html 200
+/brand-detail brand=hp-poly /brands/hp-poly 301!
+/brand-detail.html brand=hp-poly /brands/hp-poly 301!
+/brands/hp-poly.html /brands/hp-poly 301!
+/brands/hp-poly /brands/hp-poly.html 200
+/brand-detail brand=lenovo /brands/lenovo 301!
+/brand-detail.html brand=lenovo /brands/lenovo 301!
+/brands/lenovo.html /brands/lenovo 301!
+/brands/lenovo /brands/lenovo.html 200
+/brand-detail brand=dell /brands/dell 301!
+/brand-detail.html brand=dell /brands/dell 301!
+/brands/dell.html /brands/dell 301!
+/brands/dell /brands/dell.html 200
+/brand-detail brand=acer /brands/acer 301!
+/brand-detail.html brand=acer /brands/acer 301!
+/brands/acer.html /brands/acer 301!
+/brands/acer /brands/acer.html 200
+/brand-detail brand=wacom /brands/wacom 301!
+/brand-detail.html brand=wacom /brands/wacom 301!
+/brands/wacom.html /brands/wacom 301!
+/brands/wacom /brands/wacom.html 200
+/brand-detail brand=lumens /brands/lumens 301!
+/brand-detail.html brand=lumens /brands/lumens 301!
+/brands/lumens.html /brands/lumens 301!
+/brands/lumens /brands/lumens.html 200
+/brand-detail brand=absen /brands/absen 301!
+/brand-detail.html brand=absen /brands/absen 301!
+/brands/absen.html /brands/absen 301!
+/brands/absen /brands/absen.html 200
+/brand-detail brand=sennheiser /brands/sennheiser 301!
+/brand-detail.html brand=sennheiser /brands/sennheiser 301!
+/brands/sennheiser.html /brands/sennheiser 301!
+/brands/sennheiser /brands/sennheiser.html 200
+/brand-detail brand=crestron /brands/crestron 301!
+/brand-detail.html brand=crestron /brands/crestron 301!
+/brands/crestron.html /brands/crestron 301!
+/brands/crestron /brands/crestron.html 200
+/brand-detail brand=newline /brands/newline 301!
+/brand-detail.html brand=newline /brands/newline 301!
+/brands/newline.html /brands/newline 301!
+/brands/newline /brands/newline.html 200
+/brand-detail brand=maxhub /brands/maxhub 301!
+/brand-detail.html brand=maxhub /brands/maxhub 301!
+/brands/maxhub.html /brands/maxhub 301!
+/brands/maxhub /brands/maxhub.html 200
+/brand-detail brand=aten /brands/aten 301!
+/brand-detail.html brand=aten /brands/aten 301!
+/brands/aten.html /brands/aten 301!
+/brands/aten /brands/aten.html 200
+/brand-detail brand=epson /brands/epson 301!
+/brand-detail.html brand=epson /brands/epson 301!
+/brands/epson.html /brands/epson 301!
+/brands/epson /brands/epson.html 200
+/brand-detail brand=benq /brands/benq 301!
+/brand-detail.html brand=benq /brands/benq 301!
+/brands/benq.html /brands/benq 301!
+/brands/benq /brands/benq.html 200
+/brand-detail brand=luminous /brands/luminous 301!
+/brand-detail.html brand=luminous /brands/luminous 301!
+/brands/luminous.html /brands/luminous 301!
+/brands/luminous /brands/luminous.html 200
+# END GENERATED BRAND ROUTES
 
 # 4. Root Pages Clean URLs
 /about-gpspl.html /about-gpspl 301!

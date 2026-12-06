@@ -73,12 +73,6 @@
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://gpspl.co.in/brand-detail</loc>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://gpspl.co.in/careers</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -589,4 +583,26 @@
   <url><loc>https://gpspl.co.in/blog/conference-room-av-boq-checklist</loc></url>
   <url><loc>https://gpspl.co.in/blog/av-project-lifecycle-design-commissioning</loc></url>
   <url><loc>https://gpspl.co.in/blog/av-equipment-procurement-corporate-buyers</loc></url>
+  <url><loc>https://gpspl.co.in/brands/harman-professional</loc></url>
+  <url><loc>https://gpspl.co.in/brands/jbl-professional</loc></url>
+  <url><loc>https://gpspl.co.in/brands/amx</loc></url>
+  <url><loc>https://gpspl.co.in/brands/samsung</loc></url>
+  <url><loc>https://gpspl.co.in/brands/lg-business-solutions</loc></url>
+  <url><loc>https://gpspl.co.in/brands/sony</loc></url>
+  <url><loc>https://gpspl.co.in/brands/hp</loc></url>
+  <url><loc>https://gpspl.co.in/brands/hp-poly</loc></url>
+  <url><loc>https://gpspl.co.in/brands/lenovo</loc></url>
+  <url><loc>https://gpspl.co.in/brands/dell</loc></url>
+  <url><loc>https://gpspl.co.in/brands/acer</loc></url>
+  <url><loc>https://gpspl.co.in/brands/wacom</loc></url>
+  <url><loc>https://gpspl.co.in/brands/lumens</loc></url>
+  <url><loc>https://gpspl.co.in/brands/absen</loc></url>
+  <url><loc>https://gpspl.co.in/brands/sennheiser</loc></url>
+  <url><loc>https://gpspl.co.in/brands/crestron</loc></url>
+  <url><loc>https://gpspl.co.in/brands/newline</loc></url>
+  <url><loc>https://gpspl.co.in/brands/maxhub</loc></url>
+  <url><loc>https://gpspl.co.in/brands/aten</loc></url>
+  <url><loc>https://gpspl.co.in/brands/epson</loc></url>
+  <url><loc>https://gpspl.co.in/brands/benq</loc></url>
+  <url><loc>https://gpspl.co.in/brands/luminous</loc></url>
 </urlset>

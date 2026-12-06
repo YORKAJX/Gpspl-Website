@@ -1,5 +1,5 @@
 {
-  "sitemapPages": 124,
+  "sitemapPages": 145,
   "brokenInternalLinks": [],
   "missingH1": [],
   "multipleH1": [],
@@ -12,6 +12,65 @@
       "incoming": 1,
       "sources": [
         "/audio-visual-integration"
+      ]
+    },
+    {
+      "pathname": "/brands/jbl-professional",
+      "incoming": 1,
+      "sources": [
+        "/technology-partners"
+      ]
+    },
+    {
+      "pathname": "/brands/amx",
+      "incoming": 2,
+      "sources": [
+        "/control-automation",
+        "/technology-partners"
+      ]
+    },
+    {
+      "pathname": "/brands/hp",
+      "incoming": 1,
+      "sources": [
+        "/technology-partners"
+      ]
+    },
+    {
+      "pathname": "/brands/lenovo",
+      "incoming": 1,
+      "sources": [
+        "/technology-partners"
+      ]
+    },
+    {
+      "pathname": "/brands/dell",
+      "incoming": 1,
+      "sources": [
+        "/technology-partners"
+      ]
+    },
+    {
+      "pathname": "/brands/acer",
+      "incoming": 1,
+      "sources": [
+        "/technology-partners"
+      ]
+    },
+    {
+      "pathname": "/brands/wacom",
+      "incoming": 2,
+      "sources": [
+        "/",
+        "/technology-partners"
+      ]
+    },
+    {
+      "pathname": "/brands/luminous",
+      "incoming": 2,
+      "sources": [
+        "/",
+        "/technology-partners"
       ]
     }
   ]

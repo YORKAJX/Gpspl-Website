@@ -14,7 +14,7 @@
     "qa:boq:100": "node scripts/qa-room-configurator-100.mjs",
     "optimize:images": "node scripts/optimize-images.mjs --source=assests/images --out=assests/images/optimized --quality=78",
     "optimize:projects": "node scripts/optimize-images.mjs --source=assests/images/projects/gpspl-real --out=assests/images/projects/gpspl-real/optimized --quality=80",
-    "build:content": "node scripts/build-content.mjs",
+    "build:content": "node scripts/build-content.mjs && node scripts/build-brands.mjs",
     "prebuild": "npm run build:content"
   },
   "devDependencies": {
