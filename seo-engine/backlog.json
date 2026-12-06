@@ -764,5 +764,81 @@
         "a": "Global Peripheral Solution Pvt. Ltd. (GPSPL) was established in 1997 and has over 28 years of experience from its headquarters in Nehru Place, New Delhi, serving enterprise end-clients and B2B partners across India."
       }
     ]
+  },
+  {
+    "id": "geo-peripheral-solutions",
+    "priority": 35,
+    "type": "geo_faq_upgrade",
+    "target_file": "peripheral-solutions.html",
+    "intent": "commercial",
+    "keywords": ["IT peripherals wholesale Delhi NCR", "Wacom pen display dealer India", "enterprise workstation accessories"],
+    "summary": "Add Enterprise IT Peripherals & Studio Accessories GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "IT & Studio Peripherals FAQ",
+    "section_title": "Enterprise Peripherals & OEM Supply Questions",
+    "cta_link": "/contact",
+    "cta_text": "Request Bulk Peripheral Quote",
+    "faqs": [
+      {
+        "q": "Does GPSPL supply Wacom displays, docks, and enterprise IT peripherals in bulk?",
+        "a": "Yes. GPSPL supplies Wacom creative pen displays, USB-C/Thunderbolt enterprise docks, commercial monitors, and boardroom accessories with GST invoicing and OEM warranty for corporates, studios, and institutions."
+      }
+    ]
+  },
+  {
+    "id": "geo-featured-projects",
+    "priority": 36,
+    "type": "geo_faq_upgrade",
+    "target_file": "featured-projects.html",
+    "intent": "commercial",
+    "keywords": ["GPSPL AV projects India", "1500+ AV installations", "boardroom auditorium LED case studies"],
+    "summary": "Add Featured AV Projects GEO Q&A + FAQPage JSON-LD highlighting 1,500+ turnkey installations.",
+    "section_kicker": "Project Delivery FAQ",
+    "section_title": "Turnkey AV Execution & 1,500+ Project Track Record",
+    "cta_link": "/contact",
+    "cta_text": "Discuss Your Upcoming Project",
+    "faqs": [
+      {
+        "q": "How many AV and display projects has GPSPL delivered across India?",
+        "a": "Since 1997, GPSPL has delivered 1,500+ turnkey AV, boardroom, auditorium, smart classroom, and commercial display projects across Delhi NCR and Pan-India."
+      }
+    ]
+  },
+  {
+    "id": "geo-projects-portfolio",
+    "priority": 37,
+    "type": "geo_faq_upgrade",
+    "target_file": "projects.html",
+    "intent": "commercial",
+    "keywords": ["AV system integrator portfolio Delhi NCR", "corporate and campus AV installations"],
+    "summary": "Add Portfolio GEO Q&A + FAQPage JSON-LD covering site survey to AMC handover.",
+    "section_kicker": "Execution Process FAQ",
+    "section_title": "How GPSPL Delivers Turnkey AV Projects",
+    "cta_link": "/contact",
+    "cta_text": "Schedule a Site Assessment",
+    "faqs": [
+      {
+        "q": "What is GPSPL's end-to-end delivery workflow for a new AV project?",
+        "a": "Every project follows a 5-stage engineering workflow: onsite acoustic/visual survey, CAD schematic & itemized OEM BOQ, pre-staged rack testing, certified installation & DSP calibration, and user training with optional 4-hour NCR SLA AMC."
+      }
+    ]
+  },
+  {
+    "id": "geo-resources-hub",
+    "priority": 38,
+    "type": "geo_faq_upgrade",
+    "target_file": "resources.html",
+    "intent": "informational",
+    "keywords": ["AV buyer guides India", "boardroom and LED wall cost guides"],
+    "summary": "Add AV Resources & Buyer Guides GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Buyer Resources FAQ",
+    "section_title": "AV Planning Guides & Specification Resources",
+    "cta_link": "/av-guides",
+    "cta_text": "Browse All 42+ AV Guides",
+    "faqs": [
+      {
+        "q": "Where can IT heads and procurement teams find AV sizing and BOQ checklists?",
+        "a": "GPSPL's AV Guides library offers 42+ technical planning guides covering conference room BOQs, Active LED pixel pitch sizing, smart classroom checklists, and auditorium acoustic design."
+      }
+    ]
   }
 ]

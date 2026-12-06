@@ -28,7 +28,18 @@
     "geo-kvm-av-switching-solutions",
     "geo-newsroom-broadcast-av-solutions",
     "geo-product-catalog-sourcing",
-    "geo-it-infrastructure-solutions"
+    "geo-it-infrastructure-solutions",
+    "geo-projector-accessories",
+    "geo-ups-power-backup-solutions",
+    "geo-av-project-discovery-consultation",
+    "geo-video-technologies",
+    "geo-audio-technologies",
+    "geo-industries-hub",
+    "geo-about-gpspl",
+    "geo-peripheral-solutions",
+    "geo-featured-projects",
+    "geo-projects-portfolio",
+    "geo-resources-hub"
   ],
   "runs": [
     {
@@ -273,6 +284,105 @@
       "status": "SUCCESS",
       "avg_geo_score": 86.8,
       "avg_conversion_score": 94.3
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp_ist": "2026-12-07T00:17:31.544943+05:30",
+      "task_id": "geo-projector-accessories",
+      "target_file": "projector-accessories.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 89.4,
+      "avg_conversion_score": 94.5
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp_ist": "2026-12-07T00:17:31.544943+05:30",
+      "task_id": "geo-ups-power-backup-solutions",
+      "target_file": "ups-power-backup-solutions.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 89.4,
+      "avg_conversion_score": 94.5
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp_ist": "2026-12-07T00:17:31.544943+05:30",
+      "task_id": "geo-av-project-discovery-consultation",
+      "target_file": "av-project-discovery-consultation.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 89.4,
+      "avg_conversion_score": 94.5
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp_ist": "2026-12-07T00:17:31.544943+05:30",
+      "task_id": "geo-video-technologies",
+      "target_file": "video-technologies.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 89.4,
+      "avg_conversion_score": 94.5
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp_ist": "2026-12-07T00:17:31.544943+05:30",
+      "task_id": "geo-audio-technologies",
+      "target_file": "audio-technologies.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 89.4,
+      "avg_conversion_score": 94.5
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp_ist": "2026-12-07T00:17:31.544943+05:30",
+      "task_id": "geo-industries-hub",
+      "target_file": "industries.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 89.4,
+      "avg_conversion_score": 94.5
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp_ist": "2026-12-07T00:17:31.544943+05:30",
+      "task_id": "geo-about-gpspl",
+      "target_file": "about-gpspl.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 89.4,
+      "avg_conversion_score": 94.5
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp_ist": "2026-12-07T00:17:31.544943+05:30",
+      "task_id": "geo-peripheral-solutions",
+      "target_file": "peripheral-solutions.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 89.4,
+      "avg_conversion_score": 94.5
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp_ist": "2026-12-07T00:17:31.544943+05:30",
+      "task_id": "geo-featured-projects",
+      "target_file": "featured-projects.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 89.4,
+      "avg_conversion_score": 94.5
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp_ist": "2026-12-07T00:17:31.544943+05:30",
+      "task_id": "geo-projects-portfolio",
+      "target_file": "projects.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 89.4,
+      "avg_conversion_score": 94.5
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp_ist": "2026-12-07T00:17:31.544943+05:30",
+      "task_id": "geo-resources-hub",
+      "target_file": "resources.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 89.4,
+      "avg_conversion_score": 94.5
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "summary": {
-    "total_pages": 126,
+    "total_pages": 148,
     "broken_links_count": 0,
     "broken_images_count": 0,
     "redirect_links_count": 0,
     "canonical_issues_count": 0,
     "robots_issues_count": 0,
-    "title_issues_count": 0,
+    "title_issues_count": 1,
     "duplicate_titles_count": 0,
     "desc_issues_count": 0,
     "duplicate_descs_count": 0,
@@ -23,7 +23,12 @@
   "redirect_chain_links": [],
   "canonical_issues": [],
   "robots_issues": [],
-  "title_issues": [],
+  "title_issues": [
+    [
+      "brands/harman-professional.html",
+      "Title too long (70 chars): Harman Professional Distributor & Integration Part..."
+    ]
+  ],
   "duplicate_titles": {},
   "desc_issues": [],
   "duplicate_descriptions": {},
@@ -79,7 +84,7 @@
       "h1s": [
         "Built on supply. Proven in the room."
       ],
-      "h2_count": 10,
+      "h2_count": 11,
       "h3_count": 30,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -90,6 +95,7 @@
       "og_status": "OK",
       "schema_types": [
         "BreadcrumbList",
+        "FAQPage",
         "AboutPage"
       ],
       "schema_valid": true
@@ -230,7 +236,7 @@
       "h1s": [
         "Professional Audio Equipment Supply & Compatibility"
       ],
-      "h2_count": 9,
+      "h2_count": 10,
       "h3_count": 13,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -240,7 +246,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -289,7 +296,7 @@
       "h1s": [
         "Auditorium AV. Line arrays & acoustics."
       ],
-      "h2_count": 7,
+      "h2_count": 8,
       "h3_count": 10,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -347,7 +354,7 @@
       "h1s": [
         "AV Solutions: From One Device to Complete Turnkey Projects"
       ],
-      "h2_count": 5,
+      "h2_count": 6,
       "h3_count": 20,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -357,7 +364,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Service"
+        "Service",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -2107,6 +2115,644 @@
       ],
       "schema_valid": true
     },
+    "brands/absen.html": {
+      "rel_path": "brands/absen.html",
+      "title": "Absen Active LED Display Solutions | GPSPL",
+      "title_len": 42,
+      "title_status": "OK",
+      "desc": "Request Absen active LED walls, LED modules, controllers, supply, installation and support from GPSPL.",
+      "desc_len": 102,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/absen",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Absen Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/acer.html": {
+      "rel_path": "brands/acer.html",
+      "title": "Acer Business Laptops, Desktops & IT Peripherals | GPSPL",
+      "title_len": 56,
+      "title_status": "OK",
+      "desc": "Request Acer laptops, desktops, RAM, SSD and IT peripheral supply support from GPSPL.",
+      "desc_len": 85,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/acer",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Acer Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/amx.html": {
+      "rel_path": "brands/amx.html",
+      "title": "AMX Control & Automation Solutions in India | GPSPL",
+      "title_len": 51,
+      "title_status": "OK",
+      "desc": "Plan AMX control and automation systems with GPSPL distribution and integration support.",
+      "desc_len": 88,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/amx",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "AMX Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/aten.html": {
+      "rel_path": "brands/aten.html",
+      "title": "ATEN AV Switching, KVM & Connectivity Solutions | GPSPL",
+      "title_len": 55,
+      "title_status": "OK",
+      "desc": "Source ATEN KVM, AV switching, extenders, connectivity and control-room infrastructure through GPSPL.",
+      "desc_len": 101,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/aten",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "ATEN Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/benq.html": {
+      "rel_path": "brands/benq.html",
+      "title": "BenQ Signage, Projector & Display Solutions | GPSPL",
+      "title_len": 51,
+      "title_status": "OK",
+      "desc": "Request BenQ signage, projectors, interactive displays and professional visual solutions from GPSPL.",
+      "desc_len": 100,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/benq",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "BenQ Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/crestron.html": {
+      "rel_path": "brands/crestron.html",
+      "title": "Crestron Control & Automation Solutions | GPSPL",
+      "title_len": 47,
+      "title_status": "OK",
+      "desc": "Plan Crestron control, automation, switching, and room technology solutions with GPSPL.",
+      "desc_len": 87,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/crestron",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Crestron Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/dell.html": {
+      "rel_path": "brands/dell.html",
+      "title": "Dell Business Laptops, Desktops & IT Peripherals | GPSPL",
+      "title_len": 56,
+      "title_status": "OK",
+      "desc": "Request Dell laptops, desktops, RAM, SSD and IT peripheral supply support from GPSPL.",
+      "desc_len": 85,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/dell",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Dell Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/epson.html": {
+      "rel_path": "brands/epson.html",
+      "title": "Epson Projector & Peripheral Solutions | GPSPL",
+      "title_len": 46,
+      "title_status": "OK",
+      "desc": "Request Epson projectors, printers, visual systems, installation and support from GPSPL.",
+      "desc_len": 88,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/epson",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Epson Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/harman-professional.html": {
+      "rel_path": "brands/harman-professional.html",
+      "title": "Harman Professional Distributor & Integration Partner in India | GPSPL",
+      "title_len": 70,
+      "title_status": "TOO_LONG",
+      "desc": "Request Harman Professional products, integration, deployment, and support from GPSPL.",
+      "desc_len": 86,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/harman-professional",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Harman Professional Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/hp-poly.html": {
+      "rel_path": "brands/hp-poly.html",
+      "title": "HP IT Peripherals & HP Poly Collaboration Solutions | GPSPL",
+      "title_len": 59,
+      "title_status": "OK",
+      "desc": "Request HP laptops, desktops, printers, cartridges and HP Poly collaboration products from GPSPL.",
+      "desc_len": 97,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/hp-poly",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "HP / HP Poly Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/hp.html": {
+      "rel_path": "brands/hp.html",
+      "title": "HP Laptops, Printers & IT Peripherals | GPSPL",
+      "title_len": 45,
+      "title_status": "OK",
+      "desc": "Request HP laptops, desktops, printers, cartridges and business peripheral supply support from GPSPL.",
+      "desc_len": 101,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/hp",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "HP Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/jbl-professional.html": {
+      "rel_path": "brands/jbl-professional.html",
+      "title": "JBL Professional Products & Support in India | GPSPL",
+      "title_len": 52,
+      "title_status": "OK",
+      "desc": "Source JBL Professional audio products with design, integration, and support from GPSPL.",
+      "desc_len": 88,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/jbl-professional",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "JBL Professional Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/lenovo.html": {
+      "rel_path": "brands/lenovo.html",
+      "title": "Lenovo Business Laptops, Desktops & IT Peripherals | GPSPL",
+      "title_len": 58,
+      "title_status": "OK",
+      "desc": "Request Lenovo laptops, desktops, RAM, SSD and IT peripheral supply support from GPSPL.",
+      "desc_len": 87,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/lenovo",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Lenovo Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/lg-business-solutions.html": {
+      "rel_path": "brands/lg-business-solutions.html",
+      "title": "LG Commercial Displays, Signage & Active LED Distributor | GPSPL",
+      "title_len": 64,
+      "title_status": "OK",
+      "desc": "Request LG commercial displays, screen displays, digital signage, video wall, active LED, installation and support from GPSPL.",
+      "desc_len": 126,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/lg-business-solutions",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "LG Business Solutions Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/lumens.html": {
+      "rel_path": "brands/lumens.html",
+      "title": "Lumens PTZ Cameras & Lecture Capture | GPSPL",
+      "title_len": 44,
+      "title_status": "OK",
+      "desc": "Request Lumens PTZ cameras, lecture capture products and AV camera solutions from GPSPL.",
+      "desc_len": 88,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/lumens",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Lumens Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/luminous.html": {
+      "rel_path": "brands/luminous.html",
+      "title": "Luminous UPS & Power Backup Solutions | GPSPL",
+      "title_len": 45,
+      "title_status": "OK",
+      "desc": "Request Luminous online UPS, offline UPS, batteries, and power backup support for AV and IT rooms through GPSPL.",
+      "desc_len": 112,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/luminous",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Luminous Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/maxhub.html": {
+      "rel_path": "brands/maxhub.html",
+      "title": "MAXHUB Interactive Display Solutions | GPSPL",
+      "title_len": 44,
+      "title_status": "OK",
+      "desc": "Request MAXHUB interactive panels, collaboration displays, smart classroom screens, installation and support from GPSPL.",
+      "desc_len": 120,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/maxhub",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "MAXHUB Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/newline.html": {
+      "rel_path": "brands/newline.html",
+      "title": "Newline Interactive Display Solutions | GPSPL",
+      "title_len": 45,
+      "title_status": "OK",
+      "desc": "Request Newline interactive panels, smart classroom displays, and collaboration solutions from GPSPL.",
+      "desc_len": 101,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/newline",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Newline Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/samsung.html": {
+      "rel_path": "brands/samsung.html",
+      "title": "Samsung Commercial Display Solutions | GPSPL",
+      "title_len": 44,
+      "title_status": "OK",
+      "desc": "Request Samsung commercial displays, signage solutions, installation, and support from GPSPL.",
+      "desc_len": 93,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/samsung",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Samsung Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/sennheiser.html": {
+      "rel_path": "brands/sennheiser.html",
+      "title": "Sennheiser Professional Audio Products | GPSPL",
+      "title_len": 46,
+      "title_status": "OK",
+      "desc": "Request Sennheiser microphones and professional audio solutions with GPSPL supply, design, integration, and support.",
+      "desc_len": 116,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/sennheiser",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Sennheiser Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/sony.html": {
+      "rel_path": "brands/sony.html",
+      "title": "Sony Professional Visual Systems | GPSPL",
+      "title_len": 40,
+      "title_status": "OK",
+      "desc": "Source Sony professional visual systems with GPSPL design, integration, and support.",
+      "desc_len": 84,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/sony",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Sony Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
+    "brands/wacom.html": {
+      "rel_path": "brands/wacom.html",
+      "title": "Wacom Creative Peripheral Solutions | GPSPL",
+      "title_len": 43,
+      "title_status": "OK",
+      "desc": "Source Wacom creative technology with GPSPL product guidance and support.",
+      "desc_len": 73,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/brands/wacom",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Wacom Products, Pricing, Integration & Support"
+      ],
+      "h2_count": 5,
+      "h3_count": 1,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "WebPage"
+      ],
+      "schema_valid": true
+    },
     "careers.html": {
       "rel_path": "careers.html",
       "title": "Careers at GPSPL | Join Our AV & Digital Signage Team",
@@ -2564,7 +3210,7 @@
       "h1s": [
         "Featured AV, display and classroom projects built around real site needs."
       ],
-      "h2_count": 7,
+      "h2_count": 8,
       "h3_count": 19,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -2574,7 +3220,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -2714,7 +3361,7 @@
       "h1s": [
         "Enterprise AV, Display & Automation Engineered by Industry"
       ],
-      "h2_count": 15,
+      "h2_count": 16,
       "h3_count": 37,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -2724,7 +3371,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -3011,7 +3659,7 @@
       "h1s": [
         "Creative & Peripheral Solutions"
       ],
-      "h2_count": 5,
+      "h2_count": 6,
       "h3_count": 6,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -3021,7 +3669,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -3130,7 +3779,7 @@
       "h1s": [
         "Projectors & Accessories"
       ],
-      "h2_count": 7,
+      "h2_count": 8,
       "h3_count": 9,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -3140,7 +3789,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -3159,7 +3809,7 @@
       "h1s": [
         "Enterprise AV, display and IT projects delivered with accountable support."
       ],
-      "h2_count": 10,
+      "h2_count": 11,
       "h3_count": 25,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -3169,7 +3819,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -3217,7 +3868,7 @@
       "h1s": [
         "Religious Place Sound Systems & AV Integration in Delhi NCR"
       ],
-      "h2_count": 12,
+      "h2_count": 13,
       "h3_count": 3,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -3247,7 +3898,7 @@
       "h1s": [
         "Expert Guides for Smarter AV Decisions"
       ],
-      "h2_count": 24,
+      "h2_count": 25,
       "h3_count": 1,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -3257,7 +3908,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -3659,7 +4311,7 @@
       "h1s": [
         "UPS & Power Backup Solutions"
       ],
-      "h2_count": 10,
+      "h2_count": 11,
       "h3_count": 13,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -3669,7 +4321,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "BreadcrumbList"
+        "BreadcrumbList",
+        "FAQPage"
       ],
       "schema_valid": true
     },
@@ -3688,7 +4341,7 @@
       "h1s": [
         "PTZ Cameras & Video Conferencing Solutions"
       ],
-      "h2_count": 10,
+      "h2_count": 11,
       "h3_count": 20,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -3698,7 +4351,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "FAQPage"
       ],
       "schema_valid": true
     },
