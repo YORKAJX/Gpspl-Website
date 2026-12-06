@@ -7,12 +7,24 @@
     color: #0f172a;
 }
 
-/* Balanced Brand Cloud Pills */
+/* Balanced Brand Cloud Pills (6-col single row on desktop) */
 .product-detail-page .product-brand-cloud {
     display: grid !important;
-    grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)) !important;
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
     gap: 14px !important;
     margin: 28px 0 36px !important;
+}
+
+@media (max-width: 1024px) {
+    .product-detail-page .product-brand-cloud {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .product-detail-page .product-brand-cloud {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
 }
 
 .product-detail-page .product-brand-cloud span {
@@ -168,14 +180,64 @@
 
 /* Upgrade Bland White/Grey Text-Only Sections (Regional, Scope, Buyer Guide, Industries, Quote Readiness) */
 .product-detail-page #regional-procurement .container,
+.product-detail-page #buyer-planning-links .container,
+.product-detail-page aside.buyer-scope .container,
+.product-detail-page section#priority-applications .container,
 .product-detail-page .buyer-guide-expansion .container {
     max-width: 1180px !important;
     margin: 0 auto !important;
     background: #ffffff !important;
     border: 1px solid rgba(15, 23, 42, 0.09) !important;
     border-radius: 18px !important;
-    padding: clamp(28px, 4vw, 48px) !important;
+    padding: clamp(28px, 4vw, 44px) !important;
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05) !important;
+    color: #0f172a !important;
+}
+
+.product-detail-page .product-range-section {
+    background: #fbf9f6 !important;
+    padding: 40px 20px !important;
+}
+
+.product-detail-page .product-range-panel,
+.product-detail-page .product-range-panel > div {
+    width: 100% !important;
+    max-width: 100% !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+.product-detail-page #regional-procurement h2,
+.product-detail-page #buyer-planning-links h2,
+.product-detail-page aside.buyer-scope h2,
+.product-detail-page section#priority-applications h2 {
+    color: #0f172a !important;
+    font-weight: 800 !important;
+    font-size: clamp(1.45rem, 2.5vw, 2rem) !important;
+    margin-bottom: 14px !important;
+}
+
+.product-detail-page #regional-procurement p,
+.product-detail-page #buyer-planning-links p,
+.product-detail-page aside.buyer-scope p,
+.product-detail-page section#priority-applications p {
+    color: #334155 !important;
+    line-height: 1.7 !important;
+    font-size: 0.98rem !important;
+}
+
+.product-detail-page #regional-procurement a,
+.product-detail-page #buyer-planning-links a,
+.product-detail-page aside.buyer-scope a,
+.product-detail-page section#priority-applications a {
+    color: #b91f1f !important;
+    font-weight: 700 !important;
+}
+
+.product-detail-page #regional-procurement a.btn-primary,
+.product-detail-page section#priority-applications a.btn-primary {
+    color: #ffffff !important;
 }
 
 .product-detail-page .buyer-guide-expansion h2,
