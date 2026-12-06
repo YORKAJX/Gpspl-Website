@@ -6,7 +6,7 @@
     "redirect_links_count": 0,
     "canonical_issues_count": 0,
     "robots_issues_count": 0,
-    "title_issues_count": 1,
+    "title_issues_count": 0,
     "duplicate_titles_count": 0,
     "desc_issues_count": 0,
     "duplicate_descs_count": 0,
@@ -23,12 +23,7 @@
   "redirect_chain_links": [],
   "canonical_issues": [],
   "robots_issues": [],
-  "title_issues": [
-    [
-      "brands/harman-professional.html",
-      "Title too long (70 chars): Harman Professional Distributor & Integration Part..."
-    ]
-  ],
+  "title_issues": [],
   "duplicate_titles": {},
   "desc_issues": [],
   "duplicate_descriptions": {},
@@ -2349,9 +2344,9 @@
     },
     "brands/harman-professional.html": {
       "rel_path": "brands/harman-professional.html",
-      "title": "Harman Professional Distributor & Integration Partner in India | GPSPL",
-      "title_len": 70,
-      "title_status": "TOO_LONG",
+      "title": "Harman Professional Distributor & Integration Partner | GPSPL",
+      "title_len": 61,
+      "title_status": "OK",
       "desc": "Request Harman Professional products, integration, deployment, and support from GPSPL.",
       "desc_len": 86,
       "desc_status": "OK",

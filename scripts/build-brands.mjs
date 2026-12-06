@@ -12,7 +12,8 @@ let rules = '# BEGIN GENERATED BRAND ROUTES\n';
 for (const b of brands) {
   if (!/^[a-z0-9-]+$/.test(b.slug)) throw new Error('Invalid brand slug');
   const path = `/brands/${b.slug}`, url = base + path;
-  const title = b.seo?.title || `${b.name} Products & Integration | GPSPL`;
+  const rawTitle = b.seo?.title || `${b.name} Products & Integration | GPSPL`;
+  const title = rawTitle.length > 64 ? `${rawTitle.replace(/\s*\|\s*GPSPL.*$/i, '').slice(0, 54).replace(/\s+\S*$/, '')} | GPSPL` : rawTitle;
   const description = b.seo?.description || b.summary;
   let html = template.replace('<body>', `<body data-brand-slug="${b.slug}">`)
     .replace(/(href|src)="(css|JS)\//g, '$1="/$2/')
