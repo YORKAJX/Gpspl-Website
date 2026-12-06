@@ -124,55 +124,111 @@
     <div id="header-container"></div>
     <main class="product-detail-page" data-cms-page="digital-signage-solutions" data-cms-collection="products">
         <style>
-            .gpspl-studio-trust-strip { background: #071526; border-top: 1px solid rgba(255,255,255,0.08); border-bottom: 1px solid rgba(255,255,255,0.12); padding: 18px 0; color: #ffffff; }
-            .gpspl-studio-trust-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; align-items: center; }
-            .gpspl-studio-trust-item { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; padding: 12px 16px; display: flex; flex-direction: column; gap: 2px; }
-            .gpspl-studio-trust-item strong { font-size: 1.25rem; font-weight: 800; color: #38bdf8; line-height: 1.2; }
-            .gpspl-studio-trust-item span { font-size: 0.82rem; color: #cbd5e1; font-weight: 600; }
-            .gpspl-signage-gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; align-items: stretch; }
+            .gpspl-studio-page-hero { background: linear-gradient(135deg, #fbf9f6 0%, #f4f1ea 100%); border-bottom: 1px solid rgba(15, 23, 42, 0.08); padding: clamp(44px, 6vw, 76px) 0; color: #0f172a; }
+            .gpspl-studio-hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(28px, 4vw, 48px); align-items: center; }
+            @media (max-width: 960px) { .gpspl-studio-hero-grid { grid-template-columns: 1fr; } }
+            .gpspl-studio-eyebrow { display: inline-flex; align-items: center; gap: 8px; background: rgba(216, 45, 45, 0.09); color: #b91f1f; font-size: 0.76rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; margin-bottom: 16px; }
+            .gpspl-studio-hero-copy h1 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(2rem, 3.8vw, 3.15rem); font-weight: 800; line-height: 1.12; color: #0f172a; margin: 0 0 16px 0; letter-spacing: -0.02em; }
+            .gpspl-studio-hero-copy h1 em { font-style: italic; color: #d82d2d; font-weight: 700; }
+            .gpspl-studio-hero-copy > p { font-size: 1.02rem; line-height: 1.72; color: #475569; margin: 0 0 24px 0; max-width: 620px; }
+            .gpspl-studio-cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 26px; }
+            .gpspl-studio-proof-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; border-top: 1px solid rgba(15, 23, 42, 0.1); padding-top: 20px; }
+            @media (max-width: 600px) { .gpspl-studio-proof-row { grid-template-columns: 1fr; } }
+            .gpspl-studio-proof-card { background: #ffffff; border: 1px solid rgba(15, 23, 42, 0.08); border-radius: 10px; padding: 12px 14px; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03); }
+            .gpspl-studio-proof-card strong { display: block; font-size: 1.25rem; font-weight: 800; color: #0f172a; line-height: 1.2; }
+            .gpspl-studio-proof-card span { font-size: 0.78rem; color: #64748b; font-weight: 600; }
+            .gpspl-studio-showcase-card { background: #0f172a; border-radius: 18px; overflow: hidden; color: #ffffff; box-shadow: 0 24px 54px rgba(15, 23, 42, 0.18); border: 1px solid rgba(255, 255, 255, 0.08); }
+            .gpspl-studio-showcase-media { position: relative; overflow: hidden; height: 270px; background: #071526; }
+            .gpspl-studio-showcase-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s ease; }
+            .gpspl-studio-showcase-card:hover .gpspl-studio-showcase-media img { transform: scale(1.04); }
+            .gpspl-studio-showcase-badge { position: absolute; top: 14px; left: 14px; background: rgba(15, 23, 42, 0.86); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.35); font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; }
+            .gpspl-studio-showcase-body { padding: 20px 22px; display: grid; gap: 12px; }
+            .gpspl-studio-showcase-body h2 { margin: 0; font-size: 1.15rem; font-weight: 800; color: #ffffff; }
+            .gpspl-studio-spec-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-size: 0.82rem; color: #cbd5e1; }
+            .gpspl-studio-spec-list div { background: rgba(255,255,255,0.05); padding: 8px 10px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.08); }
+            .gpspl-studio-spec-list strong { display: block; color: #ffffff; font-size: 0.78rem; margin-bottom: 2px; }
+            .product-brand-cloud span img { max-height: 28px !important; width: auto !important; max-width: 110px !important; object-fit: contain !important; }
+            .gpspl-signage-gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; align-items: stretch; }
             .gpspl-signage-photo-card { margin: 0; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 4px 18px rgba(15,23,42,0.06); transition: transform 0.35s ease, box-shadow 0.35s ease; }
             .gpspl-signage-photo-card:hover { transform: translateY(-6px); box-shadow: 0 16px 34px rgba(15,23,42,0.14); }
-            .gpspl-signage-photo-wrap { overflow: hidden; height: 220px; background: #0f172a; }
+            .gpspl-signage-photo-wrap { overflow: hidden; height: 230px; background: #0f172a; }
             .gpspl-signage-photo-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.55s ease, filter 0.35s ease; }
             .gpspl-signage-photo-card:hover .gpspl-signage-photo-wrap img { transform: scale(1.06); filter: brightness(1.04); }
             .gpspl-signage-photo-card figcaption { padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
-            .gpspl-signage-photo-card figcaption span { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #dc2626; }
+            .gpspl-signage-photo-card figcaption span { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #d82d2d; }
             .gpspl-signage-photo-card figcaption strong { font-size: 0.96rem; color: #0f172a; line-height: 1.4; }
         </style>
-        <section class="solution-page-hero"><img src="/assests/images/projects/gpspl-real/polished/direct-retail-menu-board.webp" alt="Digital signage menu board and public display solution by GPSPL" decoding="async" fetchpriority="high" width="899" height="620"><div class="container"><p class="sub-headline">Commercial Display Supply &amp; Signage Integration &bull; 1,500+ Projects Delivered &bull; Estd. 1997</p><h1>Digital Signage Company in Delhi NCR &amp; Commercial Displays</h1><p>GPSPL supplies and installs digital signage and commercial displays for retail stores, showrooms, malls, offices, hotels and hospitals (1,500+ projects delivered since 1997). Choose a single Samsung or LG display, digital standee, menu-board system or a multi-store screen rollout. We scope mounting, cabling, content playback, compatible management software, testing and staff handover around your premises.</p><div class="product-hero-actions" style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 20px;"><a href="/contact?solution=Digital%20Signage%20Solutions#contact-enquiry-form" class="btn-primary" style="display: inline-flex; align-items: center; gap: 8px;"><i class="fas fa-file-contract"></i> Request Signage BOQ &rarr;</a><a href="https://wa.me/918920830377?text=Hello%20GPSPL%2C%20I%20need%20a%20quote%20for%20Digital%20Signage%20Displays%20%2F%20Cloud%20CMS%20%2F%20Standees." class="btn-whatsapp-quote" target="_blank" rel="noopener noreferrer" style="background: #25d366; color: #ffffff; padding: 12px 20px; border-radius: 8px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 14px rgba(37,211,102,0.35);"><i class="fab fa-whatsapp" style="font-size: 1.1rem;"></i> WhatsApp Fast Quote</a><a href="tel:+918920830377" class="btn-secondary" style="color: #fff; border: 1.5px solid rgba(255,255,255,0.4); padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 8px;"><i class="fas fa-phone-alt" style="color: #38bdf8;"></i> Call +91 89208 30377</a><a href="mailto:global@gpspl.co.in?subject=Digital%20Signage%20%26%20Commercial%20Display%20Enquiry%20-%20GPSPL" class="btn-primary" style="background: #ffffff; color: #0f172a; border: 1.5px solid #cbd5e1; padding: 12px 20px; border-radius: 8px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;"><i class="fas fa-envelope" style="color: #dc2626;"></i> Mail Us at <span style="text-decoration: underline;">global@gpspl.co.in</span></a></div></div></section>
-        <section class="gpspl-studio-trust-strip" aria-label="GPSPL Digital Signage Proof Metrics">
+
+        <section class="gpspl-studio-page-hero">
             <div class="container">
-                <div class="gpspl-studio-trust-grid">
-                    <div class="gpspl-studio-trust-item"><strong>1,500+</strong><span>Commercial Display &amp; AV Projects Delivered</span></div>
-                    <div class="gpspl-studio-trust-item"><strong>Samsung &amp; LG</strong><span>Authorized Tier-1 Commercial Display Supply</span></div>
-                    <div class="gpspl-studio-trust-item"><strong>16/7 &amp; 24/7 Duty</strong><span>350 to 700+ Nits Anti-Glare Signage</span></div>
-                    <div class="gpspl-studio-trust-item"><strong>4-Hour SLA</strong><span>Rapid Support Across Delhi NCR</span></div>
+                <div class="gpspl-studio-hero-grid">
+                    <div class="gpspl-studio-hero-copy">
+                        <div class="gpspl-studio-eyebrow"><i class="fas fa-desktop" aria-hidden="true"></i> Commercial Displays &amp; Standees &bull; 1,500+ Projects &bull; Estd. 1997</div>
+                        <h1>Digital Signage &amp; Commercial Displays.<br><em>Built for 24/7 visibility.</em></h1>
+                        <p>GPSPL supplies and installs commercial digital signage, floor-standing standees, menu boards, and multi-screen video walls for retail stores, malls, restaurants, offices, hotels, and hospitals (1,500+ projects delivered since 1997). Authorized Samsung &amp; LG Tier-1 partner with MagicINFO / SuperSign Cloud CMS.</p>
+                        <div class="gpspl-studio-cta-row">
+                            <a href="tel:+918920830377" class="btn-primary" style="background: #0f172a; border-color: #0f172a; color: #ffffff; padding: 12px 18px; border-radius: 8px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;"><i class="fas fa-phone-alt" style="color: #38bdf8;"></i> Call +91 89208 30377</a>
+                            <a href="https://wa.me/918920830377?text=Hello%20GPSPL%2C%20I%20need%20a%20quote%20for%20Digital%20Signage%20Displays%20%2F%20Cloud%20CMS%20%2F%20Standees." target="_blank" rel="noopener noreferrer" style="background: #15803d; color: #ffffff; padding: 12px 18px; border-radius: 8px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;"><i class="fab fa-whatsapp"></i> WhatsApp Fast Quote</a>
+                            <a href="mailto:global@gpspl.co.in?subject=Digital%20Signage%20%26%20Standee%20Enquiry%20-%20GPSPL" style="background: #ffffff; color: #0f172a; border: 1.5px solid #cbd5e1; padding: 12px 18px; border-radius: 8px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;"><i class="fas fa-envelope" style="color: #d82d2d;"></i> Mail Us at <span style="text-decoration: underline;">global@gpspl.co.in</span></a>
+                            <a href="/contact?solution=Digital%20Signage%20Solutions#contact-enquiry-form" class="btn-primary" style="background: #d82d2d; border-color: #d82d2d; padding: 12px 18px; border-radius: 8px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;"><i class="fas fa-file-contract"></i> Request Signage BOQ</a>
+                        </div>
+                        <div class="gpspl-studio-proof-row">
+                            <div class="gpspl-studio-proof-card"><strong>1,500+</strong><span>Display &amp; AV Deployments</span></div>
+                            <div class="gpspl-studio-proof-card"><strong>Samsung &amp; LG</strong><span>16/7 &amp; 24/7 Commercial Panels</span></div>
+                            <div class="gpspl-studio-proof-card"><strong>4-Hour SLA</strong><span>Nehru Place Onsite Support</span></div>
+                        </div>
+                    </div>
+                    <aside class="gpspl-studio-showcase-card" aria-label="Digital Signage & Standee Showcase">
+                        <div class="gpspl-studio-showcase-media">
+                            <img src="/assests/images/projects/gpspl-real/digital-signage-lg-3x2-videowall-supersign.jpg" alt="LG 3x2 commercial digital signage video wall with SuperSign CMS installed by GPSPL" decoding="async" fetchpriority="high" width="1024" height="768">
+                            <span class="gpspl-studio-showcase-badge">LG &amp; Samsung Commercial</span>
+                        </div>
+                        <div class="gpspl-studio-showcase-body">
+                            <h2>Turnkey Signage, Standees &amp; Cloud CMS</h2>
+                            <div class="gpspl-studio-spec-list">
+                                <div><strong>Display Sizes</strong>43" to 98" UHD + Standees</div>
+                                <div><strong>Brightness</strong>350 to 700+ Nits Anti-Glare</div>
+                                <div><strong>Cloud CMS</strong>MagicINFO / SuperSign / VXT</div>
+                                <div><strong>Warranty</strong>3-Year Commercial Onsite</div>
+                            </div>
+                            <a href="/digital-standee-supplier-india" style="background: #d96538; color: #ffffff; text-align: center; padding: 11px 16px; border-radius: 8px; font-weight: 800; text-decoration: none; font-size: 0.9rem;">Explore Digital Standees &amp; Kiosks &rarr;</a>
+                        </div>
+                    </aside>
                 </div>
             </div>
         </section>
+
         <section class="section-padding bg-light" aria-label="Digital Signage Real Installations">
             <div class="container">
                 <header class="section-title" style="text-align: center; max-width: 820px; margin: 0 auto 36px;">
                     <p class="section-eyebrow">Real Site Deployments</p>
-                    <h2>Commercial Signage &amp; Display Installations Across India</h2>
-                    <p>Explore live deployments across retail menu boards, hospital clinics, corporate lobbies, and Samsung/LG commercial display rollouts.</p>
+                    <h2>Digital Standees, Menu Boards &amp; Commercial Signage Across India</h2>
+                    <p>Live GPSPL deployments across retail counters, mall atriums, dining halls, entertainment arenas, and corporate signage walls.</p>
                 </header>
                 <div class="gpspl-signage-gallery-grid">
                     <figure class="gpspl-signage-photo-card">
-                        <div class="gpspl-signage-photo-wrap"><img src="/assests/images/projects/gpspl-real/direct-retail-menu-board.jpeg" alt="Retail digital menu board signage installation by GPSPL" loading="lazy" decoding="async" width="899" height="1599"></div>
-                        <figcaption><span>Retail &amp; F&amp;B</span><strong>High-brightness digital menu boards &amp; promotional signage screens.</strong></figcaption>
+                        <div class="gpspl-signage-photo-wrap"><img src="/assests/images/projects/gpspl-real/digital-standee-floor-cms-bikano.jpg" alt="Floor-standing red commercial digital standee with Cloud CMS installed at retail counter by GPSPL" loading="lazy" decoding="async" width="712" height="1024"></div>
+                        <figcaption><span>Floor-Standing Standee</span><strong>Commercial digital standee with Cloud CMS remote scheduling at retail counter.</strong></figcaption>
                     </figure>
                     <figure class="gpspl-signage-photo-card">
-                        <div class="gpspl-signage-photo-wrap"><img src="/assests/images/projects/gpspl-real/dentistry-clinic-display.jpeg" alt="Clinic and healthcare digital display installation by GPSPL" loading="lazy" decoding="async" width="1200" height="1600"></div>
-                        <figcaption><span>Healthcare &amp; Clinics</span><strong>Patient information &amp; OPD token displays with clean wall mounting.</strong></figcaption>
+                        <div class="gpspl-signage-photo-wrap"><img src="/assests/images/projects/gpspl-real/digital-signage-mall-atrium-display.jpg" alt="Large commercial mall atrium digital signage screen installed by GPSPL" loading="lazy" decoding="async" width="1024" height="576"></div>
+                        <figcaption><span>Mall Atrium Signage</span><strong>High-brightness large-format commercial signage for mall directories &amp; brand promos.</strong></figcaption>
+                    </figure>
+                    <figure class="gpspl-signage-photo-card">
+                        <div class="gpspl-signage-photo-wrap"><img src="/assests/images/projects/gpspl-real/digital-signage-restaurant-menu-boards.jpg" alt="Multi-screen synchronized restaurant digital menu boards installed by GPSPL" loading="lazy" decoding="async" width="1024" height="768"></div>
+                        <figcaption><span>QSR &amp; Food Court</span><strong>Multi-screen synchronized digital menu board array across full service counter.</strong></figcaption>
+                    </figure>
+                    <figure class="gpspl-signage-photo-card">
+                        <div class="gpspl-signage-photo-wrap"><img src="/assests/images/projects/gpspl-real/digital-signage-bowling-ceiling-array.jpg" alt="Ceiling-mounted multi-display array in entertainment and bowling zone installed by GPSPL" loading="lazy" decoding="async" width="1024" height="576"></div>
+                        <figcaption><span>Entertainment &amp; Gaming</span><strong>Ceiling-suspended commercial display array for bowling &amp; hospitality lounges.</strong></figcaption>
+                    </figure>
+                    <figure class="gpspl-signage-photo-card">
+                        <div class="gpspl-signage-photo-wrap"><img src="/assests/images/projects/gpspl-real/digital-signage-lg-3x2-videowall-supersign.jpg" alt="LG 3x2 commercial DisplayPort video wall calibration by GPSPL" loading="lazy" decoding="async" width="1024" height="768"></div>
+                        <figcaption><span>3x2 Signage Wall</span><strong>LG 55-inch 3x2 ultra-narrow-bezel DisplayPort video wall with SuperSign CMS.</strong></figcaption>
                     </figure>
                     <figure class="gpspl-signage-photo-card">
                         <div class="gpspl-signage-photo-wrap"><img src="/assests/images/projects/gpspl-real/corporate-boardroom-display.jpeg" alt="Corporate commercial display installation by GPSPL" loading="lazy" decoding="async" width="1600" height="1200"></div>
-                        <figcaption><span>Corporate Lobbies</span><strong>Samsung &amp; LG commercial 4K displays for reception &amp; meeting zones.</strong></figcaption>
-                    </figure>
-                    <figure class="gpspl-signage-photo-card">
-                        <div class="gpspl-signage-photo-wrap"><img src="/assests/images/products/lg-commercial-tv-nu88c.jpg" alt="LG NanoCell NU88C commercial 4K signage TV" loading="lazy" decoding="async" width="1376" height="768"></div>
-                        <figcaption><span>LG Commercial TV</span><strong>LG NU88C &amp; UA831C 4K Pro:Centric displays (43" to 85").</strong></figcaption>
+                        <figcaption><span>Corporate Lobbies</span><strong>Samsung &amp; LG commercial 4K displays for reception &amp; executive zones.</strong></figcaption>
                     </figure>
                 </div>
             </div>
@@ -180,7 +236,7 @@
         <section class="product-depth-section section-padding" data-admin-section="product-overview">
             <div class="container">
                 <div class="product-depth-heading"><div><p class="section-eyebrow">Supply + Design + Integrate + Support</p><h2>Display networks that stay useful after installation.</h2></div><p>GPSPL designs signage around audience visibility, brightness, content update workflow, player location, mounting, cabling, uptime and support so screens become a managed communication system.</p></div>
-                <div class="product-brand-cloud"><span><img src="assests/images/patners/samsung-wordmark.svg" alt="Samsung logo" loading="lazy" decoding="async" width="420" height="96"><b>Samsung</b></span><span><img src="assests/images/patners/sony-logo.svg" alt="Sony logo" loading="lazy" decoding="async" width="1280" height="225"><b>Sony</b></span><span><img src="assests/images/patners/lg-electronics-modern.svg" alt="LG logo" loading="lazy" decoding="async" width="5076" height="757"><b>LG</b></span><span><img src="assests/images/patners/benq-logo.svg" alt="BenQ logo" loading="lazy" decoding="async" width="369" height="111"><b>BenQ</b></span><span><img src="assests/images/patners/absen-wordmark-clean.png" alt="Absen logo" loading="lazy" decoding="async" width="420" height="110"><b>Absen</b></span><span><img src="assests/images/patners/aten.svg" alt="ATEN logo" loading="lazy" decoding="async" width="2500" height="2500"><b>ATEN</b></span></div>
+                <div class="product-brand-cloud"><span><img src="assests/images/patners/samsung-wordmark.svg" alt="Samsung logo" loading="lazy" decoding="async" width="420" height="96"><b>Samsung</b></span><span><img src="assests/images/patners/sony-logo.svg" alt="Sony logo" loading="lazy" decoding="async" width="1280" height="225"><b>Sony</b></span><span><img src="assests/images/patners/lg-electronics-modern.svg" alt="LG logo" loading="lazy" decoding="async" width="5076" height="757"><b>LG</b></span><span><img src="assests/images/patners/benq-logo.svg" alt="BenQ logo" loading="lazy" decoding="async" width="369" height="111"><b>BenQ</b></span><span><img src="assests/images/patners/absen-wordmark-clean.png" alt="Absen logo" loading="lazy" decoding="async" width="420" height="110"><b>Absen</b></span><span><img src="assests/images/patners/aten.svg" alt="ATEN Pro AV logo" loading="lazy" decoding="async" width="75" height="20"><b>ATEN Pro AV</b></span></div>
                 <div class="product-story-grid"><article><span>01</span><h3>Commercial Displays</h3><p>Professional screens for lobbies, corridors, menu boards, retail zones and internal communication.</p></article><article><span>02</span><h3>Media Players</h3><p>Player planning, input sources, content scheduling and simple operation for non-technical teams.</p></article><article><span>03</span><h3>LED & Video Walls</h3><p>Large-format signage using active LED or video wall systems when standard displays are not enough.</p></article><article><span>04</span><h3>AMC & Uptime</h3><p>Mounting, calibration, warranty coordination, content workflow handover and service planning.</p></article></div>
             </div>
         </section>

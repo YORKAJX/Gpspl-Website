@@ -262,33 +262,80 @@
 </div>
     <main class="product-detail-page" data-cms-page="active-led-wall-solutions" data-cms-collection="products">
         <style>
-            .gpspl-studio-trust-strip { background: #071526; border-top: 1px solid rgba(255,255,255,0.08); border-bottom: 1px solid rgba(255,255,255,0.12); padding: 18px 0; color: #ffffff; }
-            .gpspl-studio-trust-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; align-items: center; }
-            .gpspl-studio-trust-item { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; padding: 12px 16px; display: flex; flex-direction: column; gap: 2px; }
-            .gpspl-studio-trust-item strong { font-size: 1.25rem; font-weight: 800; color: #38bdf8; line-height: 1.2; }
-            .gpspl-studio-trust-item span { font-size: 0.82rem; color: #cbd5e1; font-weight: 600; }
-            .active-led-gallery-grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important; gap: 20px !important; align-items: stretch !important; }
-            .active-led-gallery-grid figure { margin: 0 !important; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 4px 16px rgba(15,23,42,0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; }
-            .active-led-gallery-grid figure:hover { transform: translateY(-5px); box-shadow: 0 14px 30px rgba(15,23,42,0.12); }
-            .active-led-gallery-grid figure img { width: 100%; height: 220px; object-fit: cover; display: block; transition: transform 0.45s ease; }
-            .active-led-gallery-grid figure:hover img { transform: scale(1.04); }
+            .gpspl-studio-page-hero { background: linear-gradient(135deg, #fbf9f6 0%, #f4f1ea 100%); border-bottom: 1px solid rgba(15, 23, 42, 0.08); padding: clamp(44px, 6vw, 76px) 0; color: #0f172a; }
+            .gpspl-studio-hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(28px, 4vw, 48px); align-items: center; }
+            @media (max-width: 960px) { .gpspl-studio-hero-grid { grid-template-columns: 1fr; } }
+            .gpspl-studio-eyebrow { display: inline-flex; align-items: center; gap: 8px; background: rgba(216, 45, 45, 0.09); color: #b91f1f; font-size: 0.76rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; margin-bottom: 16px; }
+            .gpspl-studio-hero-copy h1 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: clamp(2rem, 3.8vw, 3.15rem); font-weight: 800; line-height: 1.12; color: #0f172a; margin: 0 0 16px 0; letter-spacing: -0.02em; }
+            .gpspl-studio-hero-copy h1 em { font-style: italic; color: #d82d2d; font-weight: 700; }
+            .gpspl-studio-hero-copy > p { font-size: 1.02rem; line-height: 1.72; color: #475569; margin: 0 0 24px 0; max-width: 620px; }
+            .gpspl-studio-cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 26px; }
+            .gpspl-studio-proof-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; border-top: 1px solid rgba(15, 23, 42, 0.1); padding-top: 20px; }
+            @media (max-width: 600px) { .gpspl-studio-proof-row { grid-template-columns: 1fr; } }
+            .gpspl-studio-proof-card { background: #ffffff; border: 1px solid rgba(15, 23, 42, 0.08); border-radius: 10px; padding: 12px 14px; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03); }
+            .gpspl-studio-proof-card strong { display: block; font-size: 1.25rem; font-weight: 800; color: #0f172a; line-height: 1.2; }
+            .gpspl-studio-proof-card span { font-size: 0.78rem; color: #64748b; font-weight: 600; }
+            .gpspl-studio-showcase-card { background: #0f172a; border-radius: 18px; overflow: hidden; color: #ffffff; box-shadow: 0 24px 54px rgba(15, 23, 42, 0.18); border: 1px solid rgba(255, 255, 255, 0.08); }
+            .gpspl-studio-showcase-media { position: relative; overflow: hidden; height: 270px; background: #071526; }
+            .gpspl-studio-showcase-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s ease; }
+            .gpspl-studio-showcase-card:hover .gpspl-studio-showcase-media img { transform: scale(1.04); }
+            .gpspl-studio-showcase-badge { position: absolute; top: 14px; left: 14px; background: rgba(15, 23, 42, 0.86); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.35); font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; }
+            .gpspl-studio-showcase-body { padding: 20px 22px; display: grid; gap: 12px; }
+            .gpspl-studio-showcase-body h2 { margin: 0; font-size: 1.15rem; font-weight: 800; color: #ffffff; }
+            .gpspl-studio-spec-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-size: 0.82rem; color: #cbd5e1; }
+            .gpspl-studio-spec-list div { background: rgba(255,255,255,0.05); padding: 8px 10px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.08); }
+            .gpspl-studio-spec-list strong { display: block; color: #ffffff; font-size: 0.78rem; margin-bottom: 2px; }
+            .product-brand-cloud span img { max-height: 28px !important; width: auto !important; max-width: 110px !important; object-fit: contain !important; }
+            .active-led-gallery-grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important; gap: 20px !important; align-items: stretch !important; }
+            .active-led-gallery-grid figure { margin: 0 !important; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 4px 16px rgba(15,23,42,0.05); transition: transform 0.35s ease, box-shadow 0.35s ease; }
+            .active-led-gallery-grid figure:hover { transform: translateY(-5px); box-shadow: 0 16px 32px rgba(15,23,42,0.12); }
+            .active-led-gallery-grid figure img { width: 100%; height: 220px; object-fit: cover; display: block; transition: transform 0.5s ease; }
+            .active-led-gallery-grid figure:hover img { transform: scale(1.05); }
             .active-led-gallery-grid figure figcaption { padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
         </style>
-        <section class="solution-page-hero"><img src="/assests/images/projects/gpspl-real/polished/active-led-mall-atrium-cover.jpeg" alt="Active LED wall installation with cabinets, controller and calibration support by GPSPL" decoding="async" fetchpriority="high" width="768" height="1024"><div class="container"><p class="sub-headline">Premier Active LED System Integrator &bull; 1,500+ Projects Delivered &bull; Estd. 1997</p><h1>Active LED Video Wall Solution Provider in Delhi NCR | Fine Pitch P1.2 to P2.5</h1><p>Delhi NCR's premier active LED video wall solution provider (Nehru Place since 1997, 1,500+ turnkey projects delivered). We design, supply, mount, calibrate, and support indoor fine-pitch LED video walls (P0.9, P1.2, P1.5, P1.8) and high-brightness outdoor displays for corporate experience centres, executive boardrooms, auditoriums, retail malls, and command centers. Authorized OEM supply with NovaStar 4K processing and guaranteed 4-hour rapid onsite SLA.</p><div class="product-hero-proof-strip"><span>1,500+ Projects Delivered</span><span>Pixel Pitch P0.9–P2.5</span><span>NovaStar 4K + 4-Hr NCR SLA</span></div><div class="product-hero-actions" style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><a href="tel:+918920830377" class="btn-primary" style="background: #0f172a; border: 1.5px solid rgba(255,255,255,0.2); color: #ffffff; padding: 12px 20px; border-radius: 8px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;"><i class="fas fa-phone-alt" style="color: #38bdf8;"></i> Call +91 89208 30377</a><a href="https://wa.me/918920830377?text=Hello%20GPSPL%2C%20I%20need%20an%20instant%20Active%20LED%20Wall%20quote%20with%20pixel%20pitch%20pricing%20(P1.2%2C%20P1.5%2C%20P1.8%2C%20P2.5)." class="btn-whatsapp-quote" target="_blank" rel="noopener noreferrer" style="background: #25d366; color: #ffffff; padding: 12px 20px; border-radius: 8px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 14px rgba(37,211,102,0.35);"><i class="fab fa-whatsapp" style="font-size: 1.1rem;"></i> WhatsApp Fast Quote</a><a href="mailto:global@gpspl.co.in?subject=Active%20LED%20Video%20Wall%20Enquiry%20-%20GPSPL" class="btn-primary" style="background: #ffffff; color: #0f172a; border: 1.5px solid #cbd5e1; padding: 12px 20px; border-radius: 8px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;"><i class="fas fa-envelope" style="color: #dc2626;"></i> Mail Us at <span style="text-decoration: underline;">global@gpspl.co.in</span></a><a href="/#instant-boq-planner" class="btn-primary" style="display: inline-flex; align-items: center; gap: 8px;"><i class="fas fa-calculator"></i> Calculate LED Wall BOQ</a><a href="/active-led-wall-installation" class="btn-secondary product-hero-secondary">Installation Scope</a></div></div></section>
-        <section class="gpspl-studio-trust-strip" aria-label="GPSPL Active LED Proof Metrics">
+
+        <section class="gpspl-studio-page-hero">
             <div class="container">
-                <div class="gpspl-studio-trust-grid">
-                    <div class="gpspl-studio-trust-item"><strong>1,500+</strong><span>Turnkey AV &amp; LED Projects Delivered</span></div>
-                    <div class="gpspl-studio-trust-item"><strong>28+ Years</strong><span>Established 1997 in Nehru Place, Delhi</span></div>
-                    <div class="gpspl-studio-trust-item"><strong>3840Hz + NovaStar</strong><span>Broadcast Flicker-Free 4K Processing</span></div>
-                    <div class="gpspl-studio-trust-item"><strong>4-Hour SLA</strong><span>Rapid Onsite Support in Delhi NCR</span></div>
+                <div class="gpspl-studio-hero-grid">
+                    <div class="gpspl-studio-hero-copy">
+                        <div class="gpspl-studio-eyebrow"><i class="fas fa-tv" aria-hidden="true"></i> Premier Active LED Integrator &bull; 1,500+ Projects &bull; Estd. 1997</div>
+                        <h1>Active LED Video Walls in Delhi NCR.<br><em>Engineered for zero downtime.</em></h1>
+                        <p>Delhi NCR's premier active LED video wall solution provider (Nehru Place since 1997, 1,500+ turnkey projects delivered). We design, supply, mount, calibrate, and support indoor fine-pitch LED video walls (P0.9, P1.2, P1.5, P1.8) and high-brightness outdoor displays with NovaStar 4K processing and guaranteed 4-hour rapid onsite SLA.</p>
+                        <div class="gpspl-studio-cta-row">
+                            <a href="tel:+918920830377" class="btn-primary" style="background: #0f172a; border-color: #0f172a; color: #ffffff; padding: 12px 18px; border-radius: 8px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;"><i class="fas fa-phone-alt" style="color: #38bdf8;"></i> Call +91 89208 30377</a>
+                            <a href="https://wa.me/918920830377?text=Hello%20GPSPL%2C%20I%20need%20an%20instant%20Active%20LED%20Wall%20quote%20with%20pixel%20pitch%20pricing%20(P1.2%2C%20P1.5%2C%20P1.8%2C%20P2.5)." target="_blank" rel="noopener noreferrer" style="background: #15803d; color: #ffffff; padding: 12px 18px; border-radius: 8px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;"><i class="fab fa-whatsapp"></i> WhatsApp Fast Quote</a>
+                            <a href="mailto:global@gpspl.co.in?subject=Active%20LED%20Video%20Wall%20Enquiry%20-%20GPSPL" style="background: #ffffff; color: #0f172a; border: 1.5px solid #cbd5e1; padding: 12px 18px; border-radius: 8px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;"><i class="fas fa-envelope" style="color: #d82d2d;"></i> Mail Us at <span style="text-decoration: underline;">global@gpspl.co.in</span></a>
+                            <a href="/#instant-boq-planner" class="btn-primary" style="background: #d82d2d; border-color: #d82d2d; padding: 12px 18px; border-radius: 8px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;"><i class="fas fa-calculator"></i> Calculate LED BOQ</a>
+                        </div>
+                        <div class="gpspl-studio-proof-row">
+                            <div class="gpspl-studio-proof-card"><strong>1,500+</strong><span>Turnkey AV &amp; LED Projects</span></div>
+                            <div class="gpspl-studio-proof-card"><strong>3840Hz + 4K</strong><span>NovaStar COEx Controllers</span></div>
+                            <div class="gpspl-studio-proof-card"><strong>4-Hour SLA</strong><span>Nehru Place Onsite Support</span></div>
+                        </div>
+                    </div>
+                    <aside class="gpspl-studio-showcase-card" aria-label="Active LED Engineering Showcase">
+                        <div class="gpspl-studio-showcase-media">
+                            <img src="/assests/images/projects/gpspl-real/active-led-newsroom-studio-curved.jpg" alt="Curved broadcast studio Active LED video wall installation by GPSPL" decoding="async" fetchpriority="high" width="1024" height="768">
+                            <span class="gpspl-studio-showcase-badge">Broadcast &amp; Enterprise LED</span>
+                        </div>
+                        <div class="gpspl-studio-showcase-body">
+                            <h2>Turnkey Active LED + Controller Architecture</h2>
+                            <div class="gpspl-studio-spec-list">
+                                <div><strong>Pixel Pitch Range</strong>P0.9 • P1.2 • P1.5 • P1.8 • P2.5</div>
+                                <div><strong>Video Processing</strong>NovaStar 4K COEx &amp; Genlock</div>
+                                <div><strong>Serviceability</strong>Magnetic Front-Access Modules</div>
+                                <div><strong>Redundancy</strong>Dual-Loop Signal &amp; Dual PSU</div>
+                            </div>
+                            <a href="/active-led-wall-installation" style="background: #d96538; color: #ffffff; text-align: center; padding: 11px 16px; border-radius: 8px; font-weight: 800; text-decoration: none; font-size: 0.9rem;">Explore Installation &amp; Site Prep Scope &rarr;</a>
+                        </div>
+                    </aside>
                 </div>
             </div>
         </section>
         <section class="product-depth-section section-padding" data-admin-section="product-overview">
             <div class="container">
                 <div class="product-depth-heading"><div><p class="section-eyebrow">Supply + Design + Integrate + Support</p><h2>Active LED walls should be specified from the viewing experience backwards.</h2></div><p>A professional LED wall decision starts with the room, audience distance, content type, ambient light, mounting surface, service access, controller workflow and support expectation, not only screen size.</p></div>
-                <div class="product-brand-cloud"><span><img src="assests/images/patners/absen-wordmark-clean.png" alt="Absen logo" loading="lazy" decoding="async" width="420" height="110"><b>Absen</b></span><span><img src="assests/images/patners/samsung-wordmark.svg" alt="Samsung logo" loading="lazy" decoding="async" width="420" height="96"><b>Samsung</b></span><span><img src="assests/images/patners/lg-electronics-modern.svg" alt="LG logo" loading="lazy" decoding="async" width="5076" height="757"><b>LG</b></span><span><img src="assests/images/patners/benq-logo.svg" alt="BenQ logo" loading="lazy" decoding="async" width="369" height="111"><b>BenQ</b></span><span><img src="assests/images/patners/sony-logo.svg" alt="Sony logo" loading="lazy" decoding="async" width="1280" height="225"><b>Sony</b></span><span><img src="assests/images/patners/aten.svg" alt="ATEN logo" loading="lazy" decoding="async" width="2500" height="2500"><b>ATEN</b></span></div>
+                <div class="product-brand-cloud"><span><img src="assests/images/patners/absen-wordmark-clean.png" alt="Absen logo" loading="lazy" decoding="async" width="420" height="110"><b>Absen</b></span><span><img src="assests/images/patners/samsung-wordmark.svg" alt="Samsung logo" loading="lazy" decoding="async" width="420" height="96"><b>Samsung</b></span><span><img src="assests/images/patners/lg-electronics-modern.svg" alt="LG logo" loading="lazy" decoding="async" width="5076" height="757"><b>LG</b></span><span><img src="assests/images/patners/benq-logo.svg" alt="BenQ logo" loading="lazy" decoding="async" width="369" height="111"><b>BenQ</b></span><span><img src="assests/images/patners/sony-logo.svg" alt="Sony logo" loading="lazy" decoding="async" width="1280" height="225"><b>Sony</b></span><span><img src="assests/images/patners/aten.svg" alt="ATEN Pro AV logo" loading="lazy" decoding="async" width="75" height="20"><b>ATEN Pro AV</b></span></div>
                 <div class="product-story-grid"><article><span>01</span><h3>Indoor fine-pitch LED</h3><p>For boardrooms, lobbies, auditoriums, experience centers and premium corporate display environments.</p></article><article><span>02</span><h3>Outdoor display walls</h3><p>For public-facing communication where brightness, weather readiness, structure and service access matter.</p></article><article><span>03</span><h3>Processor and control workflow</h3><p>LED controllers, processors, source switching, mapping and content workflow are planned before handover.</p></article><article><span>04</span><h3>Calibration and AMC readiness</h3><p>Alignment, color uniformity, spare planning, cabinet access and preventive maintenance reduce downtime.</p></article></div>
             </div>
         </section>
@@ -384,6 +431,18 @@
                     <p>These project visuals show different LED and large-format display applications: corporate rooms, retail areas, atrium displays, menu boards, auditorium environments and installation-ready display walls.</p>
                 </div>
                 <div class="active-led-gallery-grid">
+                    <figure>
+                        <img src="/assests/images/projects/gpspl-real/active-led-newsroom-studio-curved.jpg" alt="Curved broadcast newsroom Active LED video wall and circular LED ring installed by GPSPL" loading="lazy" decoding="async" width="1024" height="768">
+                        <figcaption><span>Broadcast Studio LED</span><strong>Curved fine-pitch Active LED wall &amp; ceiling ring ticker (3840Hz flicker-free).</strong></figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assests/images/projects/gpspl-real/active-led-executive-boardroom-ptz.jpg" alt="Executive corporate boardroom Active LED display wall with PTZ camera and ceiling microphones" loading="lazy" decoding="async" width="1024" height="458">
+                        <figcaption><span>Executive Boardroom LED</span><strong>Seamless boardroom Active LED wall integrated with PTZ camera &amp; ceiling mics.</strong></figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/assests/images/projects/gpspl-real/active-led-seamless-calibrated-wall.jpg" alt="Completed seamless calibrated multi-panel display wall installed by GPSPL" loading="lazy" decoding="async" width="1024" height="768">
+                        <figcaption><span>Calibrated Control Wall</span><strong>Color-calibrated seamless display wall ready for 24/7 enterprise monitoring.</strong></figcaption>
+                    </figure>
                     <figure class="active-led-gallery-feature">
                         <img src="assests/images/projects/active-led-gallery/active-led-project-01.jpeg" alt="Large active LED wall display installed for presentation and event content" loading="lazy" decoding="async" width="1600" height="1200">
                         <figcaption><span>Presentation Wall</span><strong>Large-format LED wall for high-impact content visibility.</strong></figcaption>
