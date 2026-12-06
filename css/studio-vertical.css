@@ -1,0 +1,229 @@
+/* GPSPL Unified Studio Vertical Design System
+   Matches Homepage (#fbf9f6 warm cream, #0f172a deep navy, #d82d2d red, #15803d emerald)
+   Fixes bland text walls, 3+1 orphan grids, narrow checklist boxes, and zero-overlap spacing. */
+
+.product-detail-page {
+    background: #fbf9f6;
+    color: #0f172a;
+}
+
+/* Balanced Brand Cloud Pills */
+.product-detail-page .product-brand-cloud {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)) !important;
+    gap: 14px !important;
+    margin: 28px 0 36px !important;
+}
+
+.product-detail-page .product-brand-cloud span {
+    background: #ffffff !important;
+    border: 1px solid rgba(15, 23, 42, 0.1) !important;
+    border-radius: 14px !important;
+    padding: 16px 14px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    min-height: 86px !important;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease !important;
+}
+
+.product-detail-page .product-brand-cloud span:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.09) !important;
+    border-color: rgba(216, 45, 45, 0.35) !important;
+}
+
+.product-detail-page .product-brand-cloud span img {
+    height: 30px !important;
+    width: auto !important;
+    max-width: 120px !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+
+/* Fix 3+1 Orphan Grids (Common Mistakes, 4-Card Stories, RFQ Checklist) */
+.product-detail-page .product-story-grid,
+.buyer-mistakes-section .container > div:last-child,
+.product-detail-page .mistakes-grid,
+.product-detail-page .guidance-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+}
+
+@media (max-width: 1024px) {
+    .product-detail-page .product-story-grid,
+    .buyer-mistakes-section .container > div:last-child,
+    .product-detail-page .mistakes-grid,
+    .product-detail-page .guidance-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .product-detail-page .product-story-grid,
+    .buyer-mistakes-section .container > div:last-child,
+    .product-detail-page .mistakes-grid,
+    .product-detail-page .guidance-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+.buyer-mistakes-section {
+    background: #fbf9f6 !important;
+    padding: 56px 20px !important;
+}
+
+.buyer-mistakes-section .container,
+.industries-served-section .container,
+.quote-readiness-section .container {
+    max-width: 1180px !important;
+    padding: 0 20px !important;
+}
+
+.buyer-mistakes-section .container > div:last-child > div {
+    background: #ffffff !important;
+    border: 1px solid rgba(15, 23, 42, 0.09) !important;
+    border-top: 3px solid #d82d2d !important;
+    border-radius: 14px !important;
+    padding: 24px 20px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.buyer-mistakes-section .container > div:last-child > div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(15, 23, 42, 0.09) !important;
+}
+
+.industries-served-section {
+    background: #ffffff !important;
+    padding: 56px 20px !important;
+}
+
+.industries-served-section .container > div:last-child {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+}
+
+@media (max-width: 900px) {
+    .industries-served-section .container > div:last-child {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+.industries-served-section .container > div:last-child > a {
+    background: #fbf9f6 !important;
+    border: 1px solid rgba(15, 23, 42, 0.1) !important;
+    border-radius: 14px !important;
+    padding: 22px 16px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease !important;
+}
+
+.industries-served-section .container > div:last-child > a:hover {
+    transform: translateY(-4px);
+    border-color: rgba(216, 45, 45, 0.4) !important;
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08) !important;
+}
+
+.quote-readiness-section {
+    background: #fbf9f6 !important;
+    padding: 56px 20px !important;
+}
+
+.quote-readiness-section .container > div {
+    background: #0f172a !important;
+    border-radius: 18px !important;
+    padding: clamp(28px, 4vw, 44px) !important;
+    display: grid !important;
+    grid-template-columns: 1.4fr 0.6fr !important;
+    gap: 28px !important;
+    align-items: center !important;
+}
+
+@media (max-width: 860px) {
+    .quote-readiness-section .container > div {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+.product-detail-page .product-story-grid article {
+    background: #ffffff !important;
+    border: 1px solid rgba(15, 23, 42, 0.09) !important;
+    border-top: 3px solid #d82d2d !important;
+    border-radius: 14px !important;
+    padding: 22px 20px !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.product-detail-page .product-story-grid article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(15, 23, 42, 0.09) !important;
+}
+
+/* Upgrade Bland White/Grey Text-Only Sections (Regional, Scope, Buyer Guide, Industries, Quote Readiness) */
+.product-detail-page #regional-procurement .container,
+.product-detail-page .buyer-guide-expansion .container {
+    max-width: 1180px !important;
+    margin: 0 auto !important;
+    background: #ffffff !important;
+    border: 1px solid rgba(15, 23, 42, 0.09) !important;
+    border-radius: 18px !important;
+    padding: clamp(28px, 4vw, 48px) !important;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05) !important;
+}
+
+.product-detail-page .buyer-guide-expansion h2,
+.product-detail-page #regional-procurement h2 {
+    color: #0f172a !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em;
+}
+
+.product-detail-page .buyer-guide-expansion h3 {
+    color: #0f172a !important;
+    border-left: 4px solid #d82d2d;
+    padding-left: 14px;
+    margin-top: 28px !important;
+}
+
+/* Industries Served 5-Column Full-Width Grid */
+.product-detail-page .industries-grid,
+.product-detail-page [data-admin-section*="industries"] > .container > div:last-child {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)) !important;
+    gap: 16px !important;
+    max-width: 1180px !important;
+    margin: 0 auto !important;
+}
+
+/* Full-Container Dark Studio Quote Readiness Card */
+.product-detail-page [style*="background: #071526"],
+.product-detail-page [style*="background:#071526"] {
+    max-width: 1180px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    border-radius: 18px !important;
+    border: 1px solid rgba(56, 189, 248, 0.18) !important;
+    box-shadow: 0 20px 44px rgba(7, 21, 38, 0.18) !important;
+}
+
+/* Smooth Transitions on GEO FAQ Accordion Cards */
+.gpspl-geo-faq-section {
+    background: #fbf9f6 !important;
+}
+
+.gpspl-geo-qa-item {
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease !important;
+}
+
+.gpspl-geo-qa-item:hover {
+    transform: translateY(-2px);
+    border-color: rgba(216, 45, 45, 0.3) !important;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06) !important;
+}
