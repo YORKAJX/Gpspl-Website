@@ -1,9 +1,9 @@
 {
-  "generated_at_ist": "2026-12-05T12:37:41.883515+05:30",
+  "generated_at_ist": "2026-12-06T15:01:19.953485+05:30",
   "total_html_scanned": 113,
   "public_pages_count": 108,
   "sitemap_urls_count": 124,
-  "avg_geo_score": 86.6,
+  "avg_geo_score": 86.8,
   "avg_conversion_score": 94.3,
   "missing_from_sitemap": [],
   "root_pages_missing_faq_schema": [
@@ -17,7 +17,6 @@
     "downloads.html",
     "featured-projects.html",
     "industries.html",
-    "it-infrastructure-solutions.html",
     "milestones.html",
     "our-vision.html",
     "peripheral-solutions.html",
@@ -776,10 +775,10 @@
       "file": "it-infrastructure-solutions.html",
       "is_utility": false,
       "in_sitemap": true,
-      "has_faq_schema": false,
+      "has_faq_schema": true,
       "has_schema": false,
       "has_h1": true,
-      "h2_count": 11,
+      "h2_count": 12,
       "has_whatsapp": true,
       "has_tel": true,
       "has_mailto": true,
@@ -787,7 +786,7 @@
       "has_analytics": true,
       "has_nap_phone": true,
       "has_nap_email": true,
-      "geo_score": 50,
+      "geo_score": 75,
       "conversion_score": 100
     },
     {
