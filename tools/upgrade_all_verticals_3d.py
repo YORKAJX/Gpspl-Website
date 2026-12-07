@@ -181,6 +181,12 @@ TARGETS = [
     "samsung-business-tv-befx-h2.html",
     "lg-commercial-tv-nu88c.html",
     "lg-commercial-tv-ua831c.html",
+    "digital-standee-supplier-india.html",
+    "active-led-wall-installation.html",
+    "corporate-projects.html",
+    "education-projects.html",
+    "government-projects.html",
+    "healthcare-projects.html",
 ]
 
 
