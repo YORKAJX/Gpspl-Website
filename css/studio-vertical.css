@@ -289,3 +289,29 @@
     border-color: rgba(216, 45, 45, 0.3) !important;
     box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06) !important;
 }
+
+/* Fix Dark-on-Dark Text & Invisible Secondary Buttons in .service-page Sections */
+.service-page .service-btn-secondary {
+    background: #0f172a !important;
+    color: #ffffff !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+.service-page [class*="intent"],
+.service-page [class*="cta"],
+.service-page .service-cta-band,
+.service-page .search-intent-section {
+    color: #ffffff !important;
+}
+
+.service-page [class*="intent"] h2,
+.service-page [class*="intent"] h3,
+.service-page [class*="cta"] h2,
+.service-page [class*="cta"] h3 {
+    color: #ffffff !important;
+}
+
+.service-page [class*="intent"] p,
+.service-page [class*="cta"] p {
+    color: #cbd5e1 !important;
+}
