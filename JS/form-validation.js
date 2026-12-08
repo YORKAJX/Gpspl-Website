@@ -237,7 +237,9 @@
         }).then(async response => {
           const data = await response.json().catch(() => ({}));
           if (!response.ok || data.success !== true || data.skipped || data.status === "queued") {
-            throw new Error(data.error || "Your enquiry was not confirmed. Please retry or contact GPSPL directly.");
+            const err = new Error(data.error || "Your enquiry was not confirmed. Please retry or contact GPSPL directly.");
+            err.statusCode = response.status;
+            throw err;
           }
           clearTimeout(timeout);
           box.className = "form-submit-status is-success";
@@ -252,11 +254,21 @@
           clearTimeout(timeout);
           box.className = "form-submit-status is-error";
           box.textContent = error.name === "AbortError"
-            ? "Delivery is taking longer than expected. Please call +91 89208 30377 or continue on WhatsApp."
+            ? "Delivery is taking longer than expected. Send directly on WhatsApp or call +91 89208 30377."
             : error.message;
-          const recovery = document.createElement("p");
-          recovery.textContent = "Your details are still in this form. You can send your requirement through WhatsApp or call the project desk: ";
-          const whatsapp = document.createElement("a");
+          const recovery = document.createElement("div");
+          recovery.style.marginTop = "12px";
+          const recoveryTitle = document.createElement("p");
+          recoveryTitle.style.margin = "0 0 10px 0";
+          recoveryTitle.style.fontWeight = "600";
+          recoveryTitle.textContent = "Send your filled requirement directly to the GPSPL project desk in one tap:";
+          recovery.appendChild(recoveryTitle);
+
+          const actionsRow = document.createElement("div");
+          actionsRow.style.display = "flex";
+          actionsRow.style.flexWrap = "wrap";
+          actionsRow.style.gap = "10px";
+
           const requirement = String(formData.get("requirement") || "AV equipment or integration").slice(0, 120);
           const contactContext = [
             ["Name", leadData.name], ["Phone", leadData.phone], ["Email", leadData.email]
@@ -264,29 +276,41 @@
           const message = [contactContext, projectContext, String(formData.get("message") || "").slice(0, 1500),
             "Enquiry page: " + window.location.origin + window.location.pathname
           ].filter(Boolean).join("\n\n");
+
+          const btnStyle = (bg) => `display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:8px;font-weight:700;font-size:0.9rem;text-decoration:none;color:#ffffff;background:${bg};`;
+
+          const whatsapp = document.createElement("a");
           whatsapp.href = "https://wa.me/918920830377?text=" + encodeURIComponent(
-            "Hello GPSPL, my website enquiry was not confirmed. Requirement: " + requirement +
-            (message ? "\n" + message : "")
+            "Hello GPSPL, I am submitting an enquiry for " + requirement +
+            (message ? "\n\n" + message : "")
           );
-          whatsapp.textContent = "Continue on WhatsApp";
+          whatsapp.textContent = "Send on WhatsApp Now";
           whatsapp.target = "_blank";
           whatsapp.rel = "noopener noreferrer";
-          recovery.appendChild(whatsapp);
+          whatsapp.style.cssText = btnStyle("#15803d");
+          actionsRow.appendChild(whatsapp);
+
           const call = document.createElement("a");
           call.href = "tel:+918920830377";
           call.textContent = "Call +91 89208 30377";
-          call.style.marginLeft = "16px";
-          recovery.appendChild(call);
+          call.style.cssText = btnStyle("#0f172a");
+          actionsRow.appendChild(call);
+
           const email = document.createElement("a");
           email.href = "mailto:global@gpspl.co.in?subject=" + encodeURIComponent("AV enquiry: " + requirement) +
-            "&body=" + encodeURIComponent("Hello GPSPL, my website enquiry was not confirmed.\n\n" + message);
-          email.textContent = "Open email draft";
-          email.style.marginLeft = "16px";
-          recovery.appendChild(email);
-          const sendNote = document.createElement("span");
-          sendNote.textContent = " WhatsApp and email open a draft; please press Send there to share your enquiry.";
-          recovery.appendChild(sendNote);
+            "&body=" + encodeURIComponent("Hello GPSPL,\n\n" + message);
+          email.textContent = "Email global@gpspl.co.in";
+          email.style.cssText = btnStyle("#d82d2d");
+          actionsRow.appendChild(email);
+
+          recovery.appendChild(actionsRow);
           box.appendChild(recovery);
+
+          // Auto-open pre-filled WhatsApp fallback if backend mail delivery failed (>=500 or network/timeout)
+          if (!error.statusCode || error.statusCode >= 500) {
+            try { window.open(whatsapp.href, "_blank", "noopener,noreferrer"); } catch (_) {}
+          }
+
           if (submitBtn) {
             submitBtn.disabled = false;
             if (submitBtn.tagName === "INPUT") submitBtn.value = "Submit Again";
