@@ -281,7 +281,7 @@
 
           const whatsapp = document.createElement("a");
           whatsapp.href = "https://wa.me/918920830377?text=" + encodeURIComponent(
-            "Hello GPSPL, I am submitting an enquiry for " + requirement +
+            "Hello GPSPL, my website enquiry was not confirmed. Requirement: " + requirement +
             (message ? "\n\n" + message : "")
           );
           whatsapp.textContent = "Send on WhatsApp Now";
@@ -304,6 +304,9 @@
           actionsRow.appendChild(email);
 
           recovery.appendChild(actionsRow);
+          const sendNote = document.createElement("p");
+          sendNote.textContent = "WhatsApp and email open a draft; please press Send there to share your enquiry. Opening a draft does not confirm delivery.";
+          recovery.appendChild(sendNote);
           box.appendChild(recovery);
 
           // Auto-open pre-filled WhatsApp fallback if backend mail delivery failed (>=500 or network/timeout)

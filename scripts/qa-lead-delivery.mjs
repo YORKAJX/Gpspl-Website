@@ -86,7 +86,8 @@ async function frontendCase(file, response) {
     assert.equal(button.disabled, false);
     assert.equal(status.className, 'form-submit-status is-error');
     assert.equal(recoveryNodes.length, 1);
-    const [whatsapp, call, email, sendNote] = recoveryNodes[0].children;
+    const [, actionsRow, sendNote] = recoveryNodes[0].children;
+    const [whatsapp, call, email] = actionsRow.children;
     assert.equal(new URL(whatsapp.href).hostname, 'wa.me');
     assert.ok(new URL(whatsapp.href).searchParams.get('text').includes('not confirmed'));
     assert.ok(new URL(whatsapp.href).searchParams.get('text').includes('Project city: Noida'));
