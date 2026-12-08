@@ -59,3 +59,23 @@ Global Peripheral Solution Pvt. Ltd. (GPSPL), established in 1997 and headquarte
   Digital signage is a content-delivery application that can use commercial LCD screens or LED walls. Direct-view LED walls use modular cabinets; LCD video walls use tiled panels. Screen size, pixel pitch, brightness, controller and operating hours should match the site and content.
 - **Does GPSPL supply both end-clients and B2B dealers/integrators?**
   Yes. GPSPL handles equipment requirements and turnkey AV projects for corporate and institutional end-clients, alongside supply enquiries from dealers and consultants. Confirm model, quantity, warranty and delivery requirements in the quotation.
+
+## 6. Sector & Vertical SITC Matrix (Small Single-Room to Complete Building Projects)
+- **Active LED Video Walls (P0.9 to P2.5 Indoor & IP65 Outdoor):** Boardrooms, newsrooms, auditoriums, hotel lobbies, command & control NOC rooms, retail facades. https://gpspl.co.in/active-led-wall-solutions | https://gpspl.co.in/active-led-wall-installation
+- **Digital Standees & Commercial Signage (43"–98"):** Retail stores, QSR menu boards, malls, gyms, hospitals, banks, hotel receptions with Samsung MagicINFO / LG SuperSign Cloud CMS. https://gpspl.co.in/digital-standee-supplier-india | https://gpspl.co.in/digital-signage-solutions
+- **Conference Rooms & Huddle Spaces:** Single room to 50-room enterprise tower rollouts with Logitech/Poly/Crestron video bars, Shure ceiling mics, ATEN switching, and LG/Samsung 4K displays. https://gpspl.co.in/conference-room-solutions
+- **Auditoriums, Movie Theatres & Town Halls (100–1,000+ Seats):** JBL line array sound, Crown amplifiers, BSS DSP, stage Active LED or high-lumen laser projection, and EASE acoustic modeling. https://gpspl.co.in/auditorium-av-solutions
+- **Gym, Fitness Studio & Retail Sound Systems:** JBL Control / CBT / subwoofer systems, multi-zone Crown amplifiers, commercial BGM & mic paging. https://gpspl.co.in/professional-audio-solutions
+- **Schools, Universities & Smart Classrooms:** LG CreateBoard TR3ER (65"/75"/86"), Samsung interactive panels, digital podiums, PTZ lecture capture. https://gpspl.co.in/smart-classroom-solutions | https://gpspl.co.in/lg-createboard-tr3er
+- **Religious Venues (Temples, Gurudwaras, Mosques, Churches):** Steerable JBL column arrays for marble/dome echo control, Shure wireless mics, outdoor IP65 live darshan LED walls. https://gpspl.co.in/religious-place-av-solutions
+- **Newsrooms & Broadcast Studios:** Curved fine-pitch Active LED studio backdrops, anchor confidence monitors, broadcast audio. https://gpspl.co.in/newsroom-broadcast-av-solutions
+- **Sector Portfolios:** [Corporate](https://gpspl.co.in/corporate-projects) | [Education](https://gpspl.co.in/education-projects) | [Government & PSU](https://gpspl.co.in/government-projects) | [Healthcare](https://gpspl.co.in/healthcare-projects)
+
+## 7. Ready-Stock Commercial Display & Interactive Models
+- **LG CreateBoard TR3ER (65" / 75" / 86" 4K Interactive Flat Panel):** https://gpspl.co.in/lg-createboard-tr3er
+- **Samsung QBC Series (43"–85" 16/7 Commercial 4K UHD Display):** https://gpspl.co.in/samsung-commercial-display-qbc
+- **Samsung QMC Series (43"–98" Ultra-Slim 24/7 Signage Display):** https://gpspl.co.in/samsung-commercial-display-qmc
+- **Samsung Business TV BEFX-H2:** https://gpspl.co.in/samsung-business-tv-befx-h2
+- **LG Commercial TV NU88C:** https://gpspl.co.in/lg-commercial-tv-nu88c
+- **LG Commercial TV UA831C:** https://gpspl.co.in/lg-commercial-tv-ua831c
+
