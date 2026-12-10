@@ -1,0 +1,39 @@
+# GPSPL — 45-Day Organic Growth Sprint Tracker
+
+- **Start Date (Day 1):** 2026-12-10
+- **End Date (Day 45):** 2027-01-23
+- **Baseline (2026-12-10 Audit & GSC Nov 9 – Dec 6, 2026):**
+  - Public HTML pages audited: `113` (`108` public in auditor; `148` in Screaming Frog incl. blogs/brands)
+  - Sitemap URLs: `145` (`0` missing)
+  - Average GEO Score: `91.9/100` | Average Conversion Score: `94.7/100`
+  - GSC 28-Day Baseline: `~186` clicks, `~15,271` impressions, avg position `~27.6` (growing from `~360` imp/day to `~750–865` imp/day)
+  - Reported monthly baseline enquiries: `~5/month`
+- **30-Day Target:** Move towards `10–15` genuine monthly enquiries (non-branded visibility & Page 1–2 CTR lift).
+- **45-Day Target:** Work towards `15–20` qualified private-client enquiries/month.
+- **Strict Rule:** Organic marketing only (₹0 paid ads). Never fabricate projects, stats, or leads.
+
+## Priority Commercial Pages (Section 4)
+| Page | URL | GSC Baseline | Status |
+| :--- | :--- | :--- | :--- |
+| AV System Integrator Delhi NCR | `/av-system-integrator-delhi-ncr` | 996 imp, pos 25.4 | Live, Schema + 24-link Hub |
+| Conference Room Solutions | `/conference-room-solutions` | 1,698 imp, pos 43.3 | Title/Desc + Hero CTAs updated |
+| Audio Visual Integration | `/audio-visual-integration` | 3,614 imp, pos 38.3 | Title/Desc + Hub updated |
+| Active LED Wall Solutions | `/active-led-wall-solutions` | 208 imp, pos 12.8 | Studio Hero + 3D + Title/Desc |
+| Digital Signage Solutions | `/digital-signage-solutions` | 393 imp, pos 23.9 | Studio Hero + 3D + Service Schema |
+| Video Wall Solutions | `/video-wall-solutions` | 190 imp, pos 27.2 | Studio Hero + 3D + Title/Desc |
+| Smart Classroom Solutions | `/smart-classroom-solutions` | 592 imp, pos 13.4 | Title/Desc tuned for digital classroom |
+| Unified Communication | `/unified-communication-collaboration` | 117 imp, pos 40.3 | Hub added; queued in backlog (`geo-unified-comm-aeo`) |
+| Control & Automation | `/control-automation` | — | Hub added; monitor & optimize |
+| Hotel & Hospitality AV | `/hotel-hospitality-av-solutions` | 91 imp, pos 25.6 | Title/Desc + Hero CTAs updated |
+| Healthcare Projects | `/healthcare-projects` | 36 imp, pos 27.1 | Service Schema + Hub; queued (`geo-healthcare-sitc-aeo`) |
+| Turnkey AV Projects | `/turnkey-av-projects-india` | 114 imp, pos 7.16 | Title/Desc tuned |
+| AV Technology Distribution | `/av-technology-distribution` | — | Hub added; monitor & optimize |
+| AV System Integrator Noida | `/av-system-integrator-noida` | 120 imp, pos 10.72 | Day 1 Meta Desc & CTR optimization |
+| AV System Integrator Bengaluru | `/av-system-integrator-bangalore` | 426 imp, pos 54.5 | Day 1 `geo-bangalore-city-aeo` FAQPage added |
+
+## Editorial Calendar (Every 3 Days — Cannibalization Checked)
+Existing 42 guides already cover Conference Room Setup, Boardroom Automation, Active LED vs LCD, Pixel Pitch, Commercial vs Consumer TV, Ceiling vs Table Mics, DSP/AEC, Hotel AV, Hospital AV, SITC Lifecycle, Control Room Video Walls, and Corporate Procurement Checklist.
+New articles will target **non-cannibalized high-intent gaps** (e.g., Digital Standee & Cloud CMS Retail ROI, Delhi NCR 4-Hour AV SLA & Preventive AMC Cost, Shopping Mall Atrium & QSR Menu Board Signage Architecture, School Auditorium vs Smart Classroom Acoustic Budgeting, Multi-Branch Retail AV Standardization).
+
+## Daily Execution Log Summary
+- **Day 1 (2026-12-10):** Repository/GSC/sitemap audit; created 45-day tracker & changelog; expanded `seo-engine/backlog.json` (+10 tasks); executed `geo-bangalore-city-aeo` on `/av-system-integrator-bangalore`; optimized `/av-system-integrator-noida` meta description (`<=160` chars); added Hero Call/WhatsApp/Mail CTAs to Conference Room, Pro Audio & Hospitality; scheduled daily 6:00 PM IST reporting cron.

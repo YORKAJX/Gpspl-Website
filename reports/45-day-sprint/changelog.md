@@ -1,0 +1,8 @@
+# GPSPL 45-Day Organic Growth Sprint — Dated Change Log
+
+## Day 1 — 2026-12-10
+- **Created:** `reports/45-day-sprint/tracker.md` and `reports/45-day-sprint/changelog.md`.
+- **Updated (`c7a8d05`):** Added prominent Hero Call (`+91 89208 30377`), WhatsApp, and Mail (`global@gpspl.co.in`) CTAs to `conference-room-solutions.html`, `professional-audio-solutions.html`, and `hotel-hospitality-av-solutions.html`.
+- **Updated (`74768e3`):** Added 10 AEO/GEO backlog tasks to `seo-engine/backlog.json` and executed `geo-bangalore-city-aeo` on `av-system-integrator-bangalore.html` (`FAQPage` JSON-LD + Q&A + `sitemap.xml` `lastmod`).
+- **Updated (Day 1 Technical/On-Page):** Audited all 42 existing blog slugs in `blog/` to prevent cannibalization; trimmed & CTR-optimized `av-system-integrator-noida.html` `<meta name="description">` (from 163 chars to <=160 chars with `+91 89208 30377`).
+- **Verified:** Screaming Frog (`148` pages, `0` errors), JSON-LD Schema (`0` issues), Conversion Flows (`60` pages, `88` forms, `0` issues), `npm run build`, `npm run check:js`, IndexNow (`HTTP 200`, `147` URLs).
