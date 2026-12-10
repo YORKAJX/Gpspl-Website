@@ -242,5 +242,20 @@
       ["Inspect and document receipt", "Check quantities, model labels, physical condition and included items against the order. Keep records needed for warranty and asset management. Where integration is included, distinguish goods receipt from operational acceptance. Test the agreed connections and user tasks before closing the project. For equipment-only supply, confirm who will install and configure the products so responsibility does not remain unresolved between procurement, IT and the supplier."]
     ],
     "checklist": ["Supply-only or integrated scope", "Exact models and compatibility", "Warranty and commercial evidence", "Site-level quantities and delivery schedule", "Goods receipt versus operational acceptance"]
+  },
+  {
+    "slug": "digital-standee-cloud-cms-retail-deployment-guide",
+    "title": "Digital Standee & Cloud CMS Guide for Retail, Gyms & Hotels",
+    "category": "Digital Signage",
+    "service": "digital-standee-supplier-india",
+    "description": "Plan 43-inch to 65-inch floor-standing digital standees: brightness, toughened glass, USB vs Cloud CMS scheduling, and multi-branch rollout in India.",
+    "sections": [
+      ["Where floor-standing digital standees outperform static banners", "Printed flex and acrylic standees require recurring print and logistics spend every time a menu, gym membership offer, or hotel event changes. A commercial 43-inch, 50-inch, 55-inch, or 65-inch floor-standing digital standee turns reception lobbies, retail entrances, food courts, and fitness studios into updateable promotional zones without wall drilling."],
+      ["Brightness, glass protection, and daily runtime ratings", "Indoor mall corridors and shaded lobbies typically perform well at 450 to 500 nits, while bright storefronts facing daylight windows require 700 nits or higher anti-glare panels so text remains legible. Look for 4mm toughened front glass, a rigid powder-coated metal chassis with lockable casters or floor-bolt base, and commercial 16/7 or 24/7 panel duty ratings rather than consumer television panels."],
+      ["USB auto-loop playback vs centralized Cloud CMS", "For a single showroom or clinic, plug-and-play USB auto-loop playback allows staff to update 1080x1920 vertical videos or posters in seconds. For 5 to 100+ retail branches, restaurants, or gym franchises, a Cloud Content Management System (CMS) over Wi-Fi, LAN, or 4G lets one marketing team schedule daypart menus, push regional offers, and verify screen uptime remotely from a central dashboard."],
+      ["Touch kiosks vs non-touch promotional totems", "Non-touch digital standees are built for continuous brand reels, wayfinding schedules, and offer loops at lower cost and zero maintenance. Capacitive touch standees add interactive directories, self-ordering, or product catalogs, and require scoping the interactive web or Android application, touch responsiveness, and cable security separately from the display hardware."],
+      ["What to share with GPSPL for a single or bulk quotation", "Share the required screen size (43, 50, 55, or 65 inch), touch or non-touch preference, quantity, indoor or semi-outdoor placement, USB or Cloud CMS workflow, and delivery city. GPSPL supports both single-unit commercial supply and pan-India multi-location rollouts from our Nehru Place engineering hub."]
+    ],
+    "checklist": ["Confirm 450-700 nits brightness for ambient light", "Verify 16/7 or 24/7 commercial panel duty cycle", "Choose USB auto-loop vs Cloud CMS licensing", "Prepare 9:16 portrait media (1080x1920 or 2160x3840)", "Confirm delivery, floor-mounting, and onsite warranty terms"]
   }
 ]

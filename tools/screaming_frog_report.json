@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_pages": 148,
+    "total_pages": 149,
     "broken_links_count": 0,
     "broken_images_count": 0,
     "redirect_links_count": 0,
@@ -320,7 +320,7 @@
       "h1s": [
         "AV Buying and Integration Guides"
       ],
-      "h2_count": 43,
+      "h2_count": 44,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -548,8 +548,8 @@
       "title": "AV Distributor & Equipment Supply Delhi NCR, India | GPSPL",
       "title_len": 58,
       "title_status": "OK",
-      "desc": "Buy commercial TVs, JBL audio, PTZ cameras and interactive panels for your business. Request model, quantity, availability and installation details from GPSPL.",
-      "desc_len": 159,
+      "desc": "Authorized B2B AV distributor in Delhi NCR & India. Commercial TVs, JBL audio, PTZ cameras & interactive panels. Single & bulk quote: +91 89208 30377.",
+      "desc_len": 150,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/av-technology-distribution",
       "canonical_status": "OK",
@@ -675,7 +675,7 @@
       "h1s": [
         "Digital Signage AV Planning Guides"
       ],
-      "h2_count": 5,
+      "h2_count": 6,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1344,6 +1344,35 @@
       ],
       "h2_count": 4,
       "h3_count": 4,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/digital-standee-cloud-cms-retail-deployment-guide.html": {
+      "rel_path": "blog/digital-standee-cloud-cms-retail-deployment-guide.html",
+      "title": "Digital Standee & Cloud CMS Guide for Retail, Gyms & | GPSPL",
+      "title_len": 60,
+      "title_status": "OK",
+      "desc": "Plan 43-inch to 65-inch floor-standing digital standees: brightness, toughened glass, USB vs Cloud CMS scheduling, and multi-branch rollout in India.",
+      "desc_len": 149,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/digital-standee-cloud-cms-retail-deployment-guide",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Digital Standee & Cloud CMS Guide for Retail, Gyms & Hotels"
+      ],
+      "h2_count": 11,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -2898,8 +2927,8 @@
       "title": "AV Control & Room Automation Delhi NCR, India | GPSPL",
       "title_len": 53,
       "title_status": "OK",
-      "desc": "Plan AV control for meeting rooms, auditoriums and hospitality spaces. Discuss touch panels, switching, user workflows and integration in Delhi NCR and India.",
-      "desc_len": 158,
+      "desc": "AV control & room automation in Delhi NCR & India. Crestron/AMX touch panels, matrix switching & boardroom workflows (1,500+ projects): +91 89208 30377.",
+      "desc_len": 152,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/control-automation",
       "canonical_status": "OK",
