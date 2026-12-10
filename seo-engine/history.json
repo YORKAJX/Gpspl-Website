@@ -39,7 +39,8 @@
     "geo-peripheral-solutions",
     "geo-featured-projects",
     "geo-projects-portfolio",
-    "geo-resources-hub"
+    "geo-resources-hub",
+    "geo-bangalore-city-aeo"
   ],
   "runs": [
     {
@@ -383,6 +384,15 @@
       "status": "SUCCESS",
       "avg_geo_score": 89.4,
       "avg_conversion_score": 94.5
+    },
+    {
+      "date": "2026-12-10",
+      "timestamp_ist": "2026-12-10T15:21:58.089510+05:30",
+      "task_id": "geo-bangalore-city-aeo",
+      "target_file": "av-system-integrator-bangalore.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 91.9,
+      "avg_conversion_score": 94.7
     }
   ]
 }

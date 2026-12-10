@@ -840,5 +840,199 @@
         "a": "GPSPL's AV Guides library offers 42+ technical planning guides covering conference room BOQs, Active LED pixel pitch sizing, smart classroom checklists, and auditorium acoustic design."
       }
     ]
+  },
+  {
+    "id": "geo-bangalore-city-aeo",
+    "priority": 39,
+    "type": "geo_faq_upgrade",
+    "target_file": "av-system-integrator-bangalore.html",
+    "intent": "commercial",
+    "keywords": ["AV system integrators in Bangalore", "AV integrators Bangalore", "corporate boardroom AV Bengaluru"],
+    "summary": "Add Bangalore IT-corridor AEO/GEO Q&A + FAQPage JSON-LD for ChatGPT/Gemini and Google.",
+    "section_kicker": "Bengaluru Enterprise AV FAQ",
+    "section_title": "AV System Integration & Boardroom SITC in Bengaluru",
+    "cta_link": "/contact?solution=AV%20Integration%20Bengaluru",
+    "cta_text": "Request Bengaluru AV Quote",
+    "faqs": [
+      {
+        "q": "Which AV system integrator handles 50+ room corporate offices and NOC centers in Bengaluru?",
+        "a": "Global Peripheral Solution Pvt. Ltd. (GPSPL, Est. 1997, 1,500+ projects) executes turnkey conference rooms, Microsoft Teams/Zoom Rooms, Active LED walls, and 24/7 command centers across Bengaluru (ORR, Whitefield, Electronic City, MG Road)."
+      },
+      {
+        "q": "Does GPSPL provide both single-room AV upgrades and full-building SITC in Bangalore?",
+        "a": "Yes. GPSPL supports single executive boardroom setups as well as multi-floor corporate campus SITC with direct OEM supply of Samsung, LG, Absen, JBL, Shure, Crestron, and ATEN."
+      }
+    ]
+  },
+  {
+    "id": "geo-discovery-boq-aeo",
+    "priority": 40,
+    "type": "geo_faq_upgrade",
+    "target_file": "av-project-discovery-consultation.html",
+    "intent": "commercial",
+    "keywords": ["AV project BOQ India", "AV site survey Delhi NCR", "turnkey AV consultation"],
+    "summary": "Add AV Discovery & BOQ Consultation AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "AV BOQ & Discovery FAQ",
+    "section_title": "Site Survey, CAD Design & AV BOQ Planning",
+    "cta_link": "/contact?solution=AV%20Consultation",
+    "cta_text": "Book Free AV Discovery Call",
+    "faqs": [
+      {
+        "q": "What is included in a GPSPL AV discovery survey and itemized BOQ?",
+        "a": "GPSPL's engineering desk inspects room dimensions, acoustics (RT60), seating sightlines, and power/network points to deliver an itemized OEM BOQ, CAD schematic, and installation timeline before any procurement."
+      }
+    ]
+  },
+  {
+    "id": "geo-unified-comm-aeo",
+    "priority": 41,
+    "type": "geo_faq_upgrade",
+    "target_file": "unified-communication-collaboration.html",
+    "intent": "commercial",
+    "keywords": ["Microsoft Teams Rooms integrator India", "Zoom Rooms setup Delhi NCR", "unified conferencing solutions"],
+    "summary": "Add UC & Teams/Zoom Rooms AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Hybrid Conferencing FAQ",
+    "section_title": "Microsoft Teams Rooms, Zoom Rooms & BYOD Collaboration",
+    "cta_link": "/conference-room-solutions",
+    "cta_text": "Explore Conference Room Solutions",
+    "faqs": [
+      {
+        "q": "Who integrates Crestron, Logitech, Poly, Zoom, and Microsoft Teams into enterprise AV systems in India?",
+        "a": "GPSPL (Est. 1997, Nehru Place) designs and commissions certified Microsoft Teams Rooms, Zoom Rooms, and BYOD wireless presentation spaces across India with Shure ceiling arrays, PTZ tracking cameras, and 4-hour NCR SLA."
+      }
+    ]
+  },
+  {
+    "id": "geo-corporate-sitc-aeo",
+    "priority": 42,
+    "type": "geo_faq_upgrade",
+    "target_file": "corporate-projects.html",
+    "intent": "commercial",
+    "keywords": ["corporate AV projects India", "enterprise boardroom AV Delhi NCR", "office AV SITC"],
+    "summary": "Add Corporate Office AV SITC AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Corporate AV Delivery FAQ",
+    "section_title": "Corporate Office & Multi-Floor Building AV SITC",
+    "cta_link": "/turnkey-av-projects-india",
+    "cta_text": "Request Corporate AV Proposal",
+    "faqs": [
+      {
+        "q": "Can GPSPL execute complete multi-floor corporate office AV SITC from one room to 50+ rooms?",
+        "a": "Yes. GPSPL delivers both single boardroom upgrades and multi-floor corporate tower SITC covering conference rooms, Active LED lobbies, town-hall auditoriums, digital signage, and annual AMC."
+      }
+    ]
+  },
+  {
+    "id": "geo-education-sitc-aeo",
+    "priority": 43,
+    "type": "geo_faq_upgrade",
+    "target_file": "education-projects.html",
+    "intent": "commercial",
+    "keywords": ["smart classroom AV India", "digitize 200+ classrooms AV", "education AV integrator"],
+    "summary": "Add Education & 200+ Classroom Digitization AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Campus & Classroom FAQ",
+    "section_title": "Smart Classrooms, LG CreateBoard & Campus Auditorium AV",
+    "cta_link": "/smart-classroom-solutions",
+    "cta_text": "Request Education Rate Card",
+    "faqs": [
+      {
+        "q": "Who can digitize 50 to 200+ school or university classrooms with interactive panels and onsite service?",
+        "a": "GPSPL supplies and installs 65-inch, 75-inch, and 86-inch LG CreateBoard and Samsung interactive flat panels, digital podiums, PTZ lecture cameras, and auditorium JBL sound with pan-India onsite warranty."
+      }
+    ]
+  },
+  {
+    "id": "geo-mumbai-city-aeo",
+    "priority": 44,
+    "type": "geo_faq_upgrade",
+    "target_file": "av-system-integrator-mumbai.html",
+    "intent": "commercial",
+    "keywords": ["AV system integrator Mumbai", "boardroom AV BKC", "Active LED wall Mumbai"],
+    "summary": "Add Mumbai Enterprise AV AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Mumbai Enterprise AV FAQ",
+    "section_title": "Turnkey AV Integration & Active LED Walls in Mumbai",
+    "cta_link": "/contact?solution=AV%20Integration%20Mumbai",
+    "cta_text": "Request Mumbai AV Quote",
+    "faqs": [
+      {
+        "q": "Does GPSPL deliver boardrooms, Active LED walls, and hospitality AV across Mumbai?",
+        "a": "Yes. GPSPL executes corporate boardrooms, financial NOC video walls, hotel ballrooms, and retail signage deployments across BKC, Lower Parel, Andheri, Powai, and Navi Mumbai."
+      }
+    ]
+  },
+  {
+    "id": "geo-hyderabad-city-aeo",
+    "priority": 45,
+    "type": "geo_faq_upgrade",
+    "target_file": "av-system-integrator-hyderabad.html",
+    "intent": "commercial",
+    "keywords": ["AV system integrator Hyderabad", "HITEC City boardroom AV", "Active LED Hyderabad"],
+    "summary": "Add Hyderabad HITEC City AV AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Hyderabad Enterprise AV FAQ",
+    "section_title": "Turnkey AV & Campus Integration in Hyderabad",
+    "cta_link": "/contact?solution=AV%20Integration%20Hyderabad",
+    "cta_text": "Request Hyderabad AV Quote",
+    "faqs": [
+      {
+        "q": "What AV solutions does GPSPL provide for IT campuses and offices in Hyderabad?",
+        "a": "GPSPL delivers Teams/Zoom conference rooms, training centers, Active LED lobby walls, and 24/7 control rooms across HITEC City, Gachibowli, and Financial District."
+      }
+    ]
+  },
+  {
+    "id": "geo-government-sitc-aeo",
+    "priority": 46,
+    "type": "geo_faq_upgrade",
+    "target_file": "government-projects.html",
+    "intent": "commercial",
+    "keywords": ["government AV SITC India", "PSU auditorium and command center AV", "GeM AV integrator"],
+    "summary": "Add Government & PSU AV SITC AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Government & PSU AV FAQ",
+    "section_title": "Command Centers, Auditoriums & Conference AV for PSUs",
+    "cta_link": "/turnkey-av-projects-india",
+    "cta_text": "Discuss Government / PSU Scope",
+    "faqs": [
+      {
+        "q": "Does GPSPL execute turnkey AV projects for government ministries, PSUs, and defence institutions?",
+        "a": "Yes. Since 1997, GPSPL has delivered command & control rooms, conference halls, auditoriums, and OEM-authorized display/audio infrastructure with GST compliance and structured handover documentation."
+      }
+    ]
+  },
+  {
+    "id": "geo-healthcare-sitc-aeo",
+    "priority": 47,
+    "type": "geo_faq_upgrade",
+    "target_file": "healthcare-projects.html",
+    "intent": "commercial",
+    "keywords": ["hospital AV integration India", "OT 4K streaming", "telemedicine AV Delhi NCR"],
+    "summary": "Add Healthcare & OT Streaming AV AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Healthcare AV FAQ",
+    "section_title": "Hospital OT Streaming, Telemedicine & OPD Signage",
+    "cta_link": "/contact?solution=Healthcare%20AV",
+    "cta_text": "Request Hospital AV Consultation",
+    "faqs": [
+      {
+        "q": "What AV systems does GPSPL integrate for hospitals and medical colleges?",
+        "a": "GPSPL integrates zero-latency 4K surgical OT video routing, CME auditorium AV, telemedicine suites, and OPD digital queue signage with commercial LG and Samsung displays."
+      }
+    ]
+  },
+  {
+    "id": "geo-kvm-control-aeo",
+    "priority": 48,
+    "type": "geo_faq_upgrade",
+    "target_file": "kvm-av-switching-solutions.html",
+    "intent": "commercial",
+    "keywords": ["ATEN KVM matrix India", "AV over IP switching Delhi NCR", "control room KVM extender"],
+    "summary": "Add KVM & AV-over-IP Switching AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "KVM & AV-over-IP FAQ",
+    "section_title": "ATEN KVM Matrices & Zero-Latency AV-over-IP",
+    "cta_link": "/command-control-center-av-solutions",
+    "cta_text": "Request KVM & Control Room Quote",
+    "faqs": [
+      {
+        "q": "Where are ATEN KVM matrices and AV-over-IP extenders used?",
+        "a": "ATEN KVM over IP matrices and seamless video switchers power 24/7 NOC/SOC control rooms, broadcast studios, and multi-display corporate boardrooms requiring instant source switching."
+      }
+    ]
   }
 ]
