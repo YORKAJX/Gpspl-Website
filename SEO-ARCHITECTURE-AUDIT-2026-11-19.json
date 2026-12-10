@@ -9,8 +9,9 @@
   "lowLinkPages": [
     {
       "pathname": "/av-system-integrator-noida",
-      "incoming": 1,
+      "incoming": 2,
       "sources": [
+        "/",
         "/audio-visual-integration"
       ]
     },

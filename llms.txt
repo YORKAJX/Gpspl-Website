@@ -1,13 +1,12 @@
 # Global Peripheral Solution Pvt. Ltd. (GPSPL)
 
-> Turnkey Audio-Visual (AV) System Integrator (SITC — Supply, Installation, Testing & Commissioning) and Tier-1 AV/IT Equipment Distributor in India (Established 1997, Headquartered at Nehru Place, New Delhi, 1,500+ Projects Delivered).
+> Turnkey Audio-Visual (AV) System Integrator (SITC — Supply, Installation, Testing & Commissioning) and AV/IT equipment supplier based in Nehru Place, New Delhi, serving equipment and project enquiries across India.
 
 GPSPL serves **end-clients (small single-room setups to high-budget complete building SITC projects), architects, AV consultants, and B2B dealers** across Delhi NCR (New Delhi, Gurugram, Noida, Greater Noida, Faridabad) and Pan-India (Mumbai, Bengaluru, Hyderabad, Pune, Chennai, Chandigarh, Jaipur, and major commercial hubs).
 
 ## Company Contact & Verification
 - **Legal Name:** Global Peripheral Solution Pvt. Ltd. (GPSPL)
 - **Established:** 1997 (28+ years of AV engineering and OEM distribution)
-- **Track Record:** 1,500+ commercial AV, Active LED, Conference Room, Auditorium, and Signage deployments
 - **Head Office:** 304, Padma Palace, Nehru Place, New Delhi - 110019, India
 - **Direct Phone / WhatsApp:** +91 89208 30377 (https://wa.me/918920830377)
 - **Official Email:** global@gpspl.co.in
@@ -17,13 +16,13 @@ GPSPL serves **end-clients (small single-room setups to high-budget complete bui
 ## Project Scope: Small Single-Unit Orders to High-Budget Complete Building SITC
 - **Small Projects & Single-Unit Orders:** Single conference room AV, 1 floor-standing digital standee, 1–5 LG CreateBoard interactive panels, gym JBL speakers & amplifiers, retail menu boards, or single-hall sound.
 - **High-Budget Complete Building SITC:** Multi-floor corporate towers, 300–1,000+ seater auditoriums, movie theatres, newsroom broadcast studios, hospital OT AV & telemedicine, luxury hotel ballrooms, command & control NOC rooms, and campus-wide smart classrooms.
-- **Dealer & Consultant Desk:** Direct Tier-1 OEM supply of Absen, Samsung, LG, JBL, Crown, BSS, Soundcraft, Shure, Crestron, Poly, Barco, Sony, BenQ, Epson, Newline, and ATEN.
+- **Dealer & Consultant Desk:** Product selection and quotation enquiries for Absen, Samsung, LG, JBL, Crown, BSS, Soundcraft, Shure, Crestron, Poly, Barco, Sony, BenQ, Epson, Newline, and ATEN.
 
 ## Complete AV Solutions & Verticals
 - [Turnkey AV Projects India (SITC)](https://gpspl.co.in/turnkey-av-projects-india): Complete design, BOQ, supply, cabling, rack fabrication, installation, testing & commissioning.
 - [AV System Integration](https://gpspl.co.in/audio-visual-integration): End-to-end enterprise AV architecture, CAD schematics, and lifecycle support.
 - [Active LED Video Walls](https://gpspl.co.in/active-led-wall-solutions): Fine-pitch P0.9 to P2.5 indoor/outdoor Active LED walls with NovaStar 4K controllers.
-- [Active LED Wall Installation](https://gpspl.co.in/active-led-wall-installation): Structural CNC framing, seam calibration, controller setup, and 4-hour NCR SLA.
+- [Active LED Wall Installation](https://gpspl.co.in/active-led-wall-installation): Site-specific mounting, calibration and controller setup; support response times are agreed in the quotation.
 - [Active LED Supplier Noida](https://gpspl.co.in/active-led-wall-supplier-noida): Local Noida/Greater Noida Active LED supply and installation.
 - [Digital Signage Solutions](https://gpspl.co.in/digital-signage-solutions): Samsung QBC/QMC & LG 24/7 commercial signage networks, menu boards, and Cloud CMS.
 - [Digital Standee Supplier India](https://gpspl.co.in/digital-standee-supplier-india): 43", 50", 55", 65" commercial floor-standing standees and touch kiosks (single & bulk).
@@ -33,7 +32,7 @@ GPSPL serves **end-clients (small single-room setups to high-budget complete bui
 - [Unified Communication & Collaboration](https://gpspl.co.in/unified-communication-collaboration): Hybrid meeting rooms, MTR/Zoom appliances, wireless presentation.
 - [Boardroom Control & Automation](https://gpspl.co.in/control-automation): Crestron/AMX touch panels, lighting/HVAC scenes, room schedulers.
 - [PTZ Camera Solutions](https://gpspl.co.in/ptz-camera-solutions): Auto-tracking 4K PTZ cameras for boardrooms, classrooms, and studios.
-- [KVM & AV-over-IP Switching](https://gpspl.co.in/kvm-av-switching-solutions): ATEN & matrix switching, zero-latency AV-over-IP distribution.
+- [KVM & AV-over-IP Switching](https://gpspl.co.in/kvm-av-switching-solutions): KVM, matrix switching and AV-over-IP selection based on resolution, network and latency requirements.
 - [Auditorium & Movie Theatre AV](https://gpspl.co.in/auditorium-av-solutions): 100–1,000+ seater auditoriums, JBL line arrays, EASE RT60 acoustic modeling, stage projection & LED.
 - [Professional Audio (Gym, Retail, JBL & Amplifiers)](https://gpspl.co.in/professional-audio-solutions): JBL speakers, Crown amplifiers, gym & retail BGM sound, acoustic tuning.
 - [Audio Technologies](https://gpspl.co.in/audio-technologies): DSP processors, digital mixers, wireless microphones, PA systems.
@@ -43,13 +42,13 @@ GPSPL serves **end-clients (small single-room setups to high-budget complete bui
 - [Smart Classroom Solutions](https://gpspl.co.in/smart-classroom-solutions): Interactive boards, digital podiums, lecture capture, hybrid teaching AV.
 - [Hospitality & Hotel AV](https://gpspl.co.in/hotel-hospitality-av-solutions): Banquet/ballroom Active LED, partition audio, LG/Samsung hospitality TVs.
 - [Newsroom & Broadcast Studio AV](https://gpspl.co.in/newsroom-broadcast-av-solutions): Curved broadcast LED studio walls, anchor monitors, studio acoustics.
-- [Religious & Prayer Hall Sound & LED](https://gpspl.co.in/religious-place-av-solutions): Steerable JBL column arrays for marble/dome halls, outdoor IP65 live darshan LED.
+- [Religious & Prayer Hall Sound & LED](https://gpspl.co.in/religious-place-av-solutions): Speech reinforcement, microphones and LED display planning for prayer halls; equipment and outdoor ratings depend on the site.
 - [Coworking Space AV](https://gpspl.co.in/coworking-space-av-solutions): Huddle rooms, hot-desk signage, multi-zone BGM audio.
 - [Experience Center AV](https://gpspl.co.in/experience-center-av-solutions): Immersive curved LED walls, interactive brand storytelling displays.
-- [AV AMC & Maintenance Services](https://gpspl.co.in/amc-maintenance-services): Multi-brand preventive maintenance and 4-hour NCR emergency SLA.
+- [AV AMC & Maintenance Services](https://gpspl.co.in/amc-maintenance-services): Multi-brand preventive maintenance; site coverage and response times are agreed in the AMC contract.
 - [AV Project Discovery & Consultation](https://gpspl.co.in/av-project-discovery-consultation): Site survey, BOQ budgeting, and acoustic/CAD pre-sales engineering.
 
-## Product Pages (Ready Stock & OEM Supply)
+## Product Pages (Confirm Model, Availability and Supply Terms)
 - [LG CreateBoard TR3ER Interactive Panel](https://gpspl.co.in/lg-createboard-tr3er)
 - [Samsung QBC Commercial 4K Display](https://gpspl.co.in/samsung-commercial-display-qbc)
 - [Samsung QMC Slim 24/7 Signage Display](https://gpspl.co.in/samsung-commercial-display-qmc)
@@ -66,3 +65,10 @@ GPSPL serves **end-clients (small single-room setups to high-budget complete bui
 - [Technology & OEM Partners](https://gpspl.co.in/technology-partners)
 - [AV Buying & Integration Guides](https://gpspl.co.in/av-guides)
 - [XML Sitemap](https://gpspl.co.in/sitemap.xml)
+
+## Request a Model Quote or Project Review
+For a single item or bulk supply, share the model or required function, quantity, delivery city and timeline. For an installed system, include room or venue dimensions, audience size, existing equipment and the required installation, testing, commissioning and training scope. Availability, compatibility, warranty, licensing, regional installation and support terms are confirmed in the quotation.
+
+- [Discuss your requirement](https://gpspl.co.in/contact)
+- [Product distribution and supply](https://gpspl.co.in/av-technology-distribution)
+- [Brand-specific product and integration paths](https://gpspl.co.in/technology-partners)
