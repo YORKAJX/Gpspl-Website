@@ -41,7 +41,8 @@
     "geo-projects-portfolio",
     "geo-resources-hub",
     "geo-bangalore-city-aeo",
-    "geo-discovery-boq-aeo"
+    "geo-discovery-boq-aeo",
+    "geo-unified-comm-aeo"
   ],
   "runs": [
     {
@@ -403,6 +404,15 @@
       "status": "SUCCESS",
       "avg_geo_score": 91.7,
       "avg_conversion_score": 94.7
+    },
+    {
+      "date": "2026-12-16",
+      "timestamp_ist": "2026-12-16T18:11:33.337983+05:30",
+      "task_id": "geo-unified-comm-aeo",
+      "target_file": "unified-communication-collaboration.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 91.6,
+      "avg_conversion_score": 94.8
     }
   ]
 }

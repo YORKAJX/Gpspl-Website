@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_pages": 149,
+    "total_pages": 150,
     "broken_links_count": 0,
     "broken_images_count": 0,
     "redirect_links_count": 0,
@@ -320,7 +320,7 @@
       "h1s": [
         "AV Buying and Integration Guides"
       ],
-      "h2_count": 44,
+      "h2_count": 45,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -820,7 +820,7 @@
       "h1s": [
         "Procurement and Buying Guides AV Planning Guides"
       ],
-      "h2_count": 5,
+      "h2_count": 6,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1314,6 +1314,35 @@
         "Corporate AV Planning in Delhi NCR: Rooms, Systems and Scope"
       ],
       "h2_count": 12,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/delhi-ncr-4-hour-av-sla-preventive-amc-cost-guide.html": {
+      "rel_path": "blog/delhi-ncr-4-hour-av-sla-preventive-amc-cost-guide.html",
+      "title": "Enterprise AV AMC & 4-Hour Onsite SLA Planning Guide | GPSPL",
+      "title_len": 60,
+      "title_status": "OK",
+      "desc": "How corporate IT and facilities teams in Delhi NCR structure multi-brand AV AMC contracts, preventive maintenance checklists, spare buffers, and 4-hour SLA response.",
+      "desc_len": 165,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/delhi-ncr-4-hour-av-sla-preventive-amc-cost-guide",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Enterprise AV AMC & 4-Hour Onsite SLA Planning Guide in Delhi NCR"
+      ],
+      "h2_count": 11,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -4316,7 +4345,7 @@
       "h1s": [
         "Teams, Zoom & BYOD Collaboration Planning"
       ],
-      "h2_count": 25,
+      "h2_count": 26,
       "h3_count": 60,
       "h1_status": "OK",
       "broken_internal_links": [],
