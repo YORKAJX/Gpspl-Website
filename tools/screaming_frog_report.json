@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_pages": 150,
+    "total_pages": 151,
     "broken_links_count": 0,
     "broken_images_count": 0,
     "redirect_links_count": 0,
@@ -8,7 +8,7 @@
     "robots_issues_count": 0,
     "title_issues_count": 0,
     "duplicate_titles_count": 0,
-    "desc_issues_count": 0,
+    "desc_issues_count": 1,
     "duplicate_descs_count": 0,
     "heading_issues_count": 0,
     "duplicate_h1_count": 0,
@@ -25,7 +25,12 @@
   "robots_issues": [],
   "title_issues": [],
   "duplicate_titles": {},
-  "desc_issues": [],
+  "desc_issues": [
+    [
+      "blog/mall-jewellery-retail-digital-signage-sound-sitc-guide.html",
+      "Meta description too long (167 chars)"
+    ]
+  ],
   "duplicate_descriptions": {},
   "heading_issues": [],
   "duplicate_h1s": {},
@@ -320,7 +325,7 @@
       "h1s": [
         "AV Buying and Integration Guides"
       ],
-      "h2_count": 45,
+      "h2_count": 46,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -675,7 +680,7 @@
       "h1s": [
         "Digital Signage AV Planning Guides"
       ],
-      "h2_count": 6,
+      "h2_count": 7,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1692,6 +1697,35 @@
       ],
       "h2_count": 8,
       "h3_count": 4,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/mall-jewellery-retail-digital-signage-sound-sitc-guide.html": {
+      "rel_path": "blog/mall-jewellery-retail-digital-signage-sound-sitc-guide.html",
+      "title": "Shopping Mall, Jewellery Store & Retail Chain AV SITC | GPSPL",
+      "title_len": 61,
+      "title_status": "OK",
+      "desc": "Plan turnkey retail AV SITC for shopping malls, jewellery showrooms, and big stores: high-brightness storefront LED, digital standees, Cloud CMS, and JBL PA/BGM audio.",
+      "desc_len": 167,
+      "desc_status": "TOO_LONG",
+      "canonical": "https://gpspl.co.in/blog/mall-jewellery-retail-digital-signage-sound-sitc-guide",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Shopping Mall, Jewellery Store & Retail Chain AV SITC Guide"
+      ],
+      "h2_count": 11,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -3176,7 +3210,7 @@
       "h1s": [
         "School, College & University AV Projects"
       ],
-      "h2_count": 8,
+      "h2_count": 9,
       "h3_count": 20,
       "h1_status": "OK",
       "broken_internal_links": [],

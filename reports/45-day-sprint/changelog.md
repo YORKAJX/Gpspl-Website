@@ -25,4 +25,7 @@
 - **Audited:** All 25 core AV vertical pages (`FAQPage`, `Service`/`Product`, `24-link hub`) and probed live `/.netlify/functions/submit-enquiry` endpoint (`503 resend_not_configured` confirmed).
 - **Executed (`geo-corporate-sitc-aeo`):** Added GEO Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-17`) to `corporate-projects.html`.
 - **Generated:** `reports/daily/2026-12-17.md` via `tools/daily_seo_engine.py`.
+- **Published (Blog #3):** `https://gpspl.co.in/blog/mall-jewellery-retail-digital-signage-sound-sitc-guide` via `data/editorial/new-guides.json` + `npm run build` + `sitemap.xml`.
+- **Updated (`llms.txt` & `llms-full.txt`):** Expanded AI GEO coverage for PA systems, huddle rooms, full office setup, jewellery showrooms, shopping malls, and big-store retail AV SITC.
+- **Executed (`geo-education-sitc-aeo`):** Added GEO Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-17`) to `education-projects.html`.
 - **Verified:** All 5 validation gates (`[PASS]`: Screaming Frog, JSON-LD Schema, Conversion Flows, `npm run build`, `npm run check:js`).

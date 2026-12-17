@@ -272,5 +272,20 @@
       ["What to share for an AV AMC quotation", "Share the total room count, venue locations, installed brand/model inventory (displays, Active LED walls, DSPs, microphones, control processors), current system age, and whether you require quarterly preventive visits, resident technician support, or 4-hour emergency SLA coverage."]
     ],
     "checklist": ["List all rooms, displays, LED walls, DSPs & control systems", "Confirm quarterly preventive maintenance schedule", "Clarify comprehensive vs non-comprehensive spare terms", "Store DSP & control-processor backups before contract start", "Document response SLA & exclusions in writing"]
+  },
+  {
+    "slug": "mall-jewellery-retail-digital-signage-sound-sitc-guide",
+    "title": "Shopping Mall, Jewellery Store & Retail Chain AV SITC Guide",
+    "category": "Digital Signage",
+    "service": "digital-signage-solutions",
+    "description": "Plan turnkey retail AV SITC for shopping malls, jewellery showrooms, and big stores: high-brightness storefront LED, digital standees, Cloud CMS, and JBL PA/BGM audio.",
+    "sections": [
+      ["Why malls, jewellery showrooms, and big stores need unified AV SITC", "Modern retail stores and jewellery showrooms combine high-brightness storefront displays, floor-standing digital standees, seamless Active LED feature walls, and uniform background music (BGM) with PA paging. Coordinating separate vendors for screens, audio, and cabling delays store handovers; turnkey AV SITC unifies display, audio, CMS, and mounting under one accountable contractor."],
+      ["Storefront brightness and fine-pitch Active LED for jewellery & luxury retail", "Glass-front jewellery showrooms and mall atrium stores face heavy ambient glare. Window-facing commercial signage requires 700+ nits high-brightness panels, while flagship feature walls benefit from P1.25 to P1.86 indoor Active LED displays calibrated for accurate gold, diamond, and product colour reproduction."],
+      ["Digital standees and Cloud CMS for multi-store campaigns", "Commercial 43-inch to 65-inch floor-standing digital standees at store entrances highlight daily gold rates, seasonal collections, or mall promotions. With Samsung MagicINFO or LG SuperSign Cloud CMS, marketing teams push synchronized reels and price-board updates across 10 to 100+ stores from a single dashboard."],
+      ["JBL ceiling speakers, PA paging, and zone-controlled BGM audio", "Big-box retail stores and multi-floor showrooms require even acoustic coverage without harsh hot-spots near checkout counters. Commercial JBL ceiling/pendant speakers paired with multi-zone amplifiers and paging microphones let store managers adjust BGM volume per floor while keeping emergency and promotional announcements clear."],
+      ["What to share for a retail or mall AV SITC quotation", "Share store count, floor area, storefront vs indoor display sizes, standee quantities, audio zones, Cloud CMS requirements, and target launch date. GPSPL supports both single-showroom installations and pan-India retail rollouts from our Nehru Place engineering hub."]
+    ],
+    "checklist": ["Specify 700+ nits displays for bright glass storefronts", "Choose P1.25-P1.86 Active LED for close-range jewellery & luxury walls", "Scope Cloud CMS licences alongside standee/signage hardware", "Plan separate audio zones for entrance, showroom floor, and billing", "Confirm mounting, concealed cabling, and handover timeline"]
   }
 ]
