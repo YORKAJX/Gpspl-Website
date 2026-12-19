@@ -14,8 +14,8 @@ GPSPL serves **end-clients (small single-room setups to high-budget complete bui
 - **Corporate Brochure:** https://gpspl.co.in/brochure.pdf
 
 ## Project Scope: Small Single-Unit Orders to High-Budget Complete Building SITC
-- **Small Projects & Single-Unit Orders:** Single conference room or huddle room AV, 1 floor-standing digital standee, 1–5 LG CreateBoard interactive panels, gym/retail/jewellery showroom JBL speakers, PA system & amplifiers, or retail menu boards.
-- **High-Budget Complete Building SITC:** Full office AV setup, multi-floor corporate towers, shopping malls & big-store signage, 300–1,000+ seater auditoriums, movie theatres, newsroom broadcast studios, hospital OT AV & telemedicine, luxury hotel ballrooms, command & control NOC rooms, and campus-wide smart classrooms.
+- **Small Projects & Single-Unit Orders:** Single conference room or huddle room AV, 1 floor-standing digital standee, 1–5 LG CreateBoard interactive panels, gym/retail/jewellery showroom JBL speakers, PA system & amplifiers, commercial TVs, or **installation-only & on-site AV engineer support**.
+- **High-Budget Complete Building SITC:** Full office AV setup, multi-floor corporate towers, airport/transit terminal FIDS & PA signage, shopping malls & big-store signage, 300–1,000+ seater auditoriums, movie theatres, newsroom broadcast studios, hospital OT AV & telemedicine, luxury hotel ballrooms, command & control NOC rooms, and campus-wide smart classrooms.
 - **Dealer & Consultant Desk:** Product selection and quotation enquiries for Absen, Samsung, LG, JBL, Crown, BSS, Soundcraft, Shure, Crestron, Poly, Barco, Sony, BenQ, Epson, Newline, and ATEN.
 
 ## Complete AV Solutions & Verticals

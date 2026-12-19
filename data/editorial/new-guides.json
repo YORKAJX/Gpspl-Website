@@ -287,5 +287,20 @@
       ["What to share for a retail or mall AV SITC quotation", "Share store count, floor area, storefront vs indoor display sizes, standee quantities, audio zones, Cloud CMS requirements, and target launch date. GPSPL supports both single-showroom installations and pan-India retail rollouts from our Nehru Place engineering hub."]
     ],
     "checklist": ["Specify 700+ nits displays for bright glass storefronts", "Choose P1.25-P1.86 Active LED for close-range jewellery & luxury walls", "Scope Cloud CMS licences alongside standee/signage hardware", "Plan separate audio zones for entrance, showroom floor, and billing", "Confirm mounting, concealed cabling, and handover timeline"]
+  },
+  {
+    "slug": "av-installation-only-engineer-vs-turnkey-sitc-india",
+    "title": "AV Installation-Only & Engineer Support vs Turnkey SITC in India",
+    "category": "AV Integration",
+    "service": "turnkey-av-projects-india",
+    "description": "When to book AV installation-only & on-site engineer support vs full turnkey SITC for Active LED, video walls, JBL sound systems, commercial TVs, conference rooms, and public venues.",
+    "sections": [
+      ["Installation-only and on-site AV engineer support for pre-purchased hardware", "Many corporate IT teams, retail chains, gyms, and AV dealers already hold hardware—such as Samsung/LG commercial TVs, interactive flat panels, Active LED cabinets, or JBL speakers—and need certified installation, mounting, cabling, DSP tuning, or a trained AV engineer on site. GPSPL scopes standalone installation and commissioning separately from hardware supply."],
+      ["Complete turnkey SITC from single rooms to large public venues", "When you need one accountable contractor for design, BOQ, OEM supply, structural framing, installation, testing, and commissioning (SITC), turnkey delivery eliminates vendor finger-pointing across conference rooms, gyms, retail showrooms, smart classrooms, auditoriums, and airport/transit public-address and FIDS display zones."],
+      ["What installation-only and commissioning services cover", "Standalone installation scope includes site readiness inspection, heavy-duty wall/ceiling/floor-stand mounting, concealed HDMI/Cat6/speaker cabling, NovaStar LED controller mapping, sound-system amplifier & DSP calibration, and user handover testing."],
+      ["Supporting airports, malls, corporate towers, and multi-site rollouts", "High-footfall environments—including airport terminals, shopping malls, multi-floor corporate offices, and hospitality venues—require strict night-shift installation windows, clean rack labelling, redundant signal paths, and rapid support SLAs."],
+      ["How to request an installation-only or turnkey SITC quote", "Tell GPSPL whether you need installation-only (with hardware model list and city) or complete turnkey SITC (with room count, screen sizes, and audio/video requirements). Direct enquiries are handled from our Nehru Place hub for Delhi NCR and Pan-India rollouts."]
+    ],
+    "checklist": ["Confirm whether hardware is already procured or part of SITC supply", "Share exact display/LED/speaker models and mounting wall details", "Verify electrical power, conduit, and ceiling-rigging readiness", "Schedule installation windows (daytime vs night-shift site access)", "Confirm post-installation testing, calibration, and AMC options"]
   }
 ]

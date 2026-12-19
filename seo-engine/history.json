@@ -45,7 +45,8 @@
     "geo-unified-comm-aeo",
     "geo-corporate-sitc-aeo",
     "geo-education-sitc-aeo",
-    "geo-mumbai-city-aeo"
+    "geo-mumbai-city-aeo",
+    "geo-hyderabad-city-aeo"
   ],
   "runs": [
     {
@@ -443,6 +444,15 @@
       "status": "SUCCESS",
       "avg_geo_score": 91.4,
       "avg_conversion_score": 94.8
+    },
+    {
+      "date": "2026-12-19",
+      "timestamp_ist": "2026-12-19T16:51:01.937911+05:30",
+      "task_id": "geo-hyderabad-city-aeo",
+      "target_file": "av-system-integrator-hyderabad.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 91.3,
+      "avg_conversion_score": 94.9
     }
   ]
 }
