@@ -47,7 +47,8 @@
     "geo-education-sitc-aeo",
     "geo-mumbai-city-aeo",
     "geo-hyderabad-city-aeo",
-    "geo-government-sitc-aeo"
+    "geo-government-sitc-aeo",
+    "geo-healthcare-sitc-aeo"
   ],
   "runs": [
     {
@@ -460,6 +461,15 @@
       "timestamp_ist": "2026-12-20T21:10:40.747420+05:30",
       "task_id": "geo-government-sitc-aeo",
       "target_file": "government-projects.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 91.3,
+      "avg_conversion_score": 94.9
+    },
+    {
+      "date": "2026-12-21",
+      "timestamp_ist": "2026-12-21T22:49:25.837641+05:30",
+      "task_id": "geo-healthcare-sitc-aeo",
+      "target_file": "healthcare-projects.html",
       "status": "SUCCESS",
       "avg_geo_score": 91.3,
       "avg_conversion_score": 94.9
