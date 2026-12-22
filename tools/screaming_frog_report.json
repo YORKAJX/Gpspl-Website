@@ -8,7 +8,7 @@
     "robots_issues_count": 0,
     "title_issues_count": 0,
     "duplicate_titles_count": 0,
-    "desc_issues_count": 2,
+    "desc_issues_count": 0,
     "duplicate_descs_count": 0,
     "heading_issues_count": 0,
     "duplicate_h1_count": 0,
@@ -25,16 +25,7 @@
   "robots_issues": [],
   "title_issues": [],
   "duplicate_titles": {},
-  "desc_issues": [
-    [
-      "blog/av-installation-only-engineer-vs-turnkey-sitc-india.html",
-      "Meta description too long (182 chars)"
-    ],
-    [
-      "blog/mall-jewellery-retail-digital-signage-sound-sitc-guide.html",
-      "Meta description too long (167 chars)"
-    ]
-  ],
+  "desc_issues": [],
   "duplicate_descriptions": {},
   "heading_issues": [],
   "duplicate_h1s": {},
@@ -1022,9 +1013,9 @@
       "title": "AV Installation-Only & Engineer Support vs Turnkey | GPSPL",
       "title_len": 58,
       "title_status": "OK",
-      "desc": "When to book AV installation-only & on-site engineer support vs full turnkey SITC for Active LED, video walls, JBL sound systems, commercial TVs, conference rooms, and public venues.",
-      "desc_len": 182,
-      "desc_status": "TOO_LONG",
+      "desc": "Compare AV installation-only & on-site engineer support vs turnkey SITC for Active LED, video walls, JBL sound, TVs, conference rooms & malls.",
+      "desc_len": 142,
+      "desc_status": "OK",
       "canonical": "https://gpspl.co.in/blog/av-installation-only-engineer-vs-turnkey-sitc-india",
       "canonical_status": "OK",
       "robots": "index, follow",
@@ -1747,9 +1738,9 @@
       "title": "Shopping Mall, Jewellery Store & Retail Chain AV SITC | GPSPL",
       "title_len": 61,
       "title_status": "OK",
-      "desc": "Plan turnkey retail AV SITC for shopping malls, jewellery showrooms, and big stores: high-brightness storefront LED, digital standees, Cloud CMS, and JBL PA/BGM audio.",
-      "desc_len": 167,
-      "desc_status": "TOO_LONG",
+      "desc": "Plan retail AV SITC for malls, jewellery stores & big chains: 700+ nits displays, Active LED, digital standees, Cloud CMS & JBL PA audio.",
+      "desc_len": 137,
+      "desc_status": "OK",
       "canonical": "https://gpspl.co.in/blog/mall-jewellery-retail-digital-signage-sound-sitc-guide",
       "canonical_status": "OK",
       "robots": "index, follow",

@@ -21,7 +21,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://gpspl.co.in/ptz-camera-solutions#service","name":"PTZ Camera Planning and AV Integration","serviceType":"PTZ camera supply and integration","url":"https://gpspl.co.in/ptz-camera-solutions","description":"PTZ camera planning and integration for conference rooms, classrooms, auditoriums, studios and control rooms.","provider":{"@type":"Organization","name":"Global Peripheral Solution Pvt. Ltd.","url":"https://gpspl.co.in/"},"areaServed":{"@type":"Country","name":"India"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which PTZ camera connection is suitable for a conference room?","acceptedAnswer":{"@type":"Answer","text":"USB is common for room PCs; HDMI, SDI or network video are considered when the camera must connect to room AV equipment, a switcher or a wider distribution workflow."}},{"@type":"Question","name":"Can PTZ cameras support lecture capture and auditorium streaming?","acceptedAnswer":{"@type":"Answer","text":"Yes. The appropriate camera, lens, control method, audio capture and streaming workflow depend on room size, stage distance, lighting and the intended platform."}}]}]}</script>
 <link rel="stylesheet" href="/css/cookie-consent.css">
 <link rel="stylesheet" href="/css/vertical-enquiry.css">
-<script src="/JS/form-validation.js" defer></script>
+<script src="/JS/form-validation.js?v=20261222-netlify-backup" defer></script>
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:image" content="https://gpspl.co.in/assests/images/hero/Vconf.webp">
     <meta name="twitter:image" content="https://gpspl.co.in/assests/images/hero/Vconf.webp">
@@ -43,19 +43,21 @@
    <a href="https://wa.me/918920830377?text=Hello%20GPSPL%2C%20I%20need%20PTZ%20camera%20supply%20or%20installation.%20Quantity%3A%20__.%20City%3A%20__.%20Room/use%3A%20__.%20Required%20date%3A%20__." class="btn-secondary">WhatsApp your requirement</a>
    <a href="mailto:global@gpspl.co.in?subject=PTZ%20camera%20enquiry">Email the project desk</a>
   </div>
-  <form name="ptz-camera-solutions-enquiry" action="/thank-you" method="POST" data-lead-form="ptz-camera-solutions" class="vertical-enquiry-form">
+  <form name="ptz-camera-solutions-enquiry" action="/thank-you" method="POST" data-lead-form="ptz-camera-solutions" class="vertical-enquiry-form" data-netlify="true" netlify-honeypot="bot-field">
+   <input type="hidden" name="submitted_at" value="">
+   <input type="hidden" name="form-name" value="ptz-camera-solutions-enquiry">
    <input type="hidden" name="requirement" value="PTZ camera supply and integration">
    <input type="hidden" name="page_url" value="">
    <input name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true" class="vertical-enquiry-honeypot">
    <label for="vertical-enquiry-name">Name<input id="vertical-enquiry-name" name="name" autocomplete="name" required maxlength="80"></label>
    <label for="vertical-enquiry-phone">Mobile number<input id="vertical-enquiry-phone" name="phone" type="tel" autocomplete="tel" required maxlength="20"></label>
    <label for="vertical-enquiry-email">Email (optional)<input id="vertical-enquiry-email" name="email" type="email" autocomplete="email" maxlength="120"></label>
+   <label class="vertical-enquiry-scope" for="scope-ptz-camera-solutions-enquiry">What do you need?<select id="scope-ptz-camera-solutions-enquiry" name="purchase_scope"><option value="">Select scope (Supply / Installation / Complete SITC)</option><option>Equipment supply only</option><option>Installation &amp; commissioning only (already have hardware)</option><option>Supply and installation</option><option>Complete turnkey SITC (design, supply, installation, testing &amp; commissioning)</option><option>Upgrade or AMC for an existing system</option><option>Need help choosing the scope</option></select></label>
    <label class="vertical-enquiry-scope" for="vertical-enquiry-message">Requirement<textarea id="vertical-enquiry-message" name="message" rows="3" required maxlength="2000" placeholder="Camera quantity, room size, USB/HDMI/SDI/IP connections, tracking needs and city"></textarea></label>
    <details class="vertical-enquiry-scope buyer-project-details"><summary>Add project details for a more relevant proposal (optional)</summary><div class="buyer-project-fields">
    <label for="buyer-company">Company / institution<input id="buyer-company" name="company" autocomplete="organization" maxlength="100"></label>
    <label for="buyer-city">Project city<input id="buyer-city" name="city" maxlength="100" autocomplete="address-level2"></label>
    <label for="buyer-role">I am enquiring as<select id="buyer-role" name="buyer_role"><option value="">Select if relevant</option><option>Buying for our own organisation / premises</option><option>Consultant / architect for a client</option><option>Dealer / reseller / system integrator</option><option>Other</option></select></label>
-   <label for="buyer-scope">What do you need? (optional)<select id="buyer-scope" name="purchase_scope"><option value="">Select if known</option><option>Equipment supply only</option><option>Supply and installation</option><option>Complete design, supply, installation, testing and commissioning</option><option>Upgrade an existing system</option><option>Need help choosing the scope</option></select></label>
    <label for="buyer-quantity">Quantity / rooms / sites (optional)<input id="buyer-quantity" name="quantity_scope" maxlength="100" placeholder="e.g. 1 display, 10 speakers, 2 rooms or 5 stores"></label>
    <label for="buyer-timeline">Expected timing<select id="buyer-timeline" name="timeline"><option value="">Select if known</option><option>Within 30 days</option><option>1–3 months</option><option>More than 3 months</option><option>Planning / timing undecided</option></select></label>
    </div></details>

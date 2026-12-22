@@ -600,7 +600,11 @@
                     </div>
 
                     <!-- Form Body -->
-                    <form id="contact-project-form" data-lead-form="contact_project" class="contact-form-enhanced" style="display: flex; flex-direction: column; gap: 18px;">
+                    <form id="contact-project-form" data-lead-form="contact_project" class="contact-form-enhanced" style="display: flex; flex-direction: column; gap: 18px;" name="contact-project-enquiry" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field">
+                        <input type="hidden" name="form-name" value="contact-project-enquiry">
+                        <input type="hidden" name="page_url" value="">
+                        <input type="hidden" name="submitted_at" value="">
+                        <input type="text" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none !important;">
                         
                         <!-- 1. Name & Company Row -->
                         <div class="form-row" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px;">
@@ -689,6 +693,13 @@
                                     <i class="fas fa-map-marker-alt" style="position: absolute; left: 14px; top: 15px; color: #94a3b8; font-size: 14px;"></i>
                                     <input id="project-location" type="text" name="location" placeholder="e.g. Delhi NCR, Noida, Gurgaon, Mumbai" required style="width: 100%; padding: 13px 16px 13px 40px; border: 1.5px solid #cbd5e1; border-radius: 10px; font-size: 0.94rem; outline: none; background: #ffffff; box-sizing: border-box; transition: all 0.2s ease;">
                                 </div>
+                            </div>
+
+                            <div class="form-group" style="display: flex; flex-direction: column; gap: 6px;">
+                                <label for="contact-purchase-scope" style="font-size: 0.86rem; font-weight: 700; color: #1e293b;">Project Scope (Supply / Installation / SITC)</label>
+                                <select id="contact-purchase-scope" name="purchase_scope" style="width: 100%; padding: 13px 16px; border: 1.5px solid #cbd5e1; border-radius: 10px; font-size: 0.94rem; outline: none; background: #ffffff; color: #0f172a; box-sizing: border-box;">
+                                    <option value="">Select scope (Supply / Installation / Complete SITC)</option><option>Equipment supply only</option><option>Installation &amp; commissioning only (already have hardware)</option><option>Supply and installation</option><option>Complete turnkey SITC (design, supply, installation, testing &amp; commissioning)</option><option>Upgrade or AMC for an existing system</option><option>Need help choosing the scope</option>
+                                </select>
                             </div>
 
                             <div class="form-group" style="display: flex; flex-direction: column; gap: 6px;">
@@ -791,7 +802,7 @@
     </a>
 </div>
     <script src="JS/main.js?v=20260909-boq-v1" defer></script>
-    <script src="JS/form-validation.js?v=20260928-lead-fix" defer></script>
+    <script src="JS/form-validation.js?v=20261222-netlify-backup" defer></script>
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {

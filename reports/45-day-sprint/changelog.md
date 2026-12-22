@@ -4,80 +4,52 @@
 - **Created:** `reports/45-day-sprint/tracker.md` and `reports/45-day-sprint/changelog.md`.
 - **Updated (`c7a8d05`):** Added prominent Hero Call (`+91 89208 30377`), WhatsApp, and Mail (`global@gpspl.co.in`) CTAs to `conference-room-solutions.html`, `professional-audio-solutions.html`, and `hotel-hospitality-av-solutions.html`.
 - **Updated (`74768e3`):** Added 10 AEO/GEO backlog tasks to `seo-engine/backlog.json` and executed `geo-bangalore-city-aeo` on `av-system-integrator-bangalore.html` (`FAQPage` JSON-LD + Q&A + `sitemap.xml` `lastmod`).
-- **Updated (Day 1 Technical/On-Page):** Audited all 42 existing blog slugs in `blog/` to prevent cannibalization; trimmed & CTR-optimized `av-system-integrator-noida.html` `<meta name="description">` (from 163 chars to <=160 chars with `+91 89208 30377`).
-- **Verified:** Screaming Frog (`148` pages, `0` errors), JSON-LD Schema (`0` issues), Conversion Flows (`60` pages, `88` forms, `0` issues), `npm run build`, `npm run check:js`, IndexNow (`HTTP 200`, `147` URLs).
+- **Updated (`1a5b65f`, `f33a5b3`):** Audited all 42 existing blog slugs; published Blog #1 (`/blog/digital-standee-cloud-cms-retail-deployment-guide`); optimized Noida, Control & Distribution meta descriptions; created `reports/45-day-sprint/linkedin-week1.md`.
+- **Verified:** All 5 validation gates (`[PASS]`), IndexNow (`HTTP 200`).
 
 ## Day 2 — 2026-12-11
 - **Executed (`geo-discovery-boq-aeo`):** Added GEO Q&A section, `FAQPage` JSON-LD, and `sitemap.xml` `lastmod` update (`2026-12-11`) to `av-project-discovery-consultation.html`.
-- **Updated (`av-project-discovery-consultation.html`):** Tuned `<title>` (`AV Project Discovery, Site Survey & BOQ Delhi NCR | GPSPL`) and `<meta name="description">` (`<=160` chars with `+91 89208 30377`).
-- **Updated (`unified-communication-collaboration.html`):** Tuned `<title>` (`Unified Communication, Teams & Zoom Rooms Delhi NCR | GPSPL`) and `<meta name="description">` (`<=160` chars with `+91 89208 30377`).
+- **Updated (`7d9498b`):** Tuned Titles & Meta Descriptions on `av-project-discovery-consultation.html` and `unified-communication-collaboration.html`.
 - **Generated:** `reports/daily/2026-12-11.md` via `tools/daily_seo_engine.py`.
-- **Verified:** All 5 validation gates (`[PASS]`: Screaming Frog, JSON-LD Schema, Conversion Flows, `npm run build`, `npm run check:js`).
 
-## Day 12 — 2026-12-21
-- **Executed (`geo-healthcare-sitc-aeo`):** Added Healthcare & OT Streaming AV Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-21`) to `healthcare-projects.html`.
-- **Generated:** `reports/daily/2026-12-21.md` via `tools/daily_seo_engine.py`.
-- **Scheduled:** Re-registered `0 18 * * *` (6:00 PM IST) daemon reporting trigger (`task-17927`, 33 remaining iterations).
-
-## Day 9 — 2026-12-18
-- **Executed (`geo-mumbai-city-aeo`):** Added GEO Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-18`) to `av-system-integrator-mumbai.html`.
-- **Created:** `reports/45-day-sprint/linkedin-week2.md` (2 organic LinkedIn posts repurposing Blog #2 & Blog #3 with UTM links).
-- **Generated:** `reports/daily/2026-12-18.md` via `tools/daily_seo_engine.py`.
-
-## Day 10 — 2026-12-19
-- **Published (Blog #4):** `https://gpspl.co.in/blog/av-installation-only-engineer-vs-turnkey-sitc-india` covering standalone AV installation-only & on-site engineer support vs complete turnkey SITC across conference rooms, Active LED, video walls, JBL sound, commercial TVs, gyms, retail, and airport/transit venues.
-- **Updated (`llms.txt`):** Expanded AI GEO positioning for installation-only engineer support and airport/transit terminal FIDS & PA signage.
-- **Executed (`geo-hyderabad-city-aeo`):** Added GEO Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-19`) to `av-system-integrator-hyderabad.html`.
-- **Generated:** `reports/daily/2026-12-19.md` via `tools/daily_seo_engine.py`.
-
-## Day 11 — 2026-12-20
-- **Executed (`geo-government-sitc-aeo`):** Added Government & PSU AV SITC Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-20`) to `government-projects.html`.
-- **Generated:** `reports/daily/2026-12-20.md` via `tools/daily_seo_engine.py`.
-- **Verified:** All 5 validation gates (`[PASS]`: Screaming Frog, JSON-LD Schema, Conversion Flows, `npm run build`, `npm run check:js`).
-
-## Day 12 — 2026-12-21
-- **Executed (`geo-healthcare-sitc-aeo`):** Added Healthcare & OT Streaming AV Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-21`) to `healthcare-projects.html`.
-- **Generated:** `reports/daily/2026-12-21.md` via `tools/daily_seo_engine.py`.
-- **Scheduled:** Re-registered `0 18 * * *` (6:00 PM IST) daemon reporting trigger (`task-17927`, 33 remaining iterations).
+## Days 3–6 — 2026-12-12 to 2026-12-15
+- No sprint commits executed on those dates; `origin/master` received `dc06fa5` (compliance cleanup of unsupported Google review counters).
 
 ## Day 7 — 2026-12-16 (Weekly Review Day)
-- **Synced:** Pulled `dc06fa5` from `origin/master` (removed unsupported Google review counters).
+- **Synced:** Pulled `dc06fa5` from `origin/master`.
 - **Published (Blog #2):** `https://gpspl.co.in/blog/delhi-ncr-4-hour-av-sla-preventive-amc-cost-guide` via `data/editorial/new-guides.json` + `npm run build` + `sitemap.xml`.
 - **Executed (`geo-unified-comm-aeo`):** Added GEO Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-16`) to `unified-communication-collaboration.html`.
 - **Created:** `reports/45-day-sprint/week-1-review.md` (Day 7 Weekly Performance Review).
-- **Scheduled:** Re-registered `0 18 * * *` (6:00 PM IST) daemon reporting trigger (`task-17791`, 38 remaining iterations).
 
 ## Day 8 — 2026-12-17
-- **Audited:** All 25 core AV vertical pages (`FAQPage`, `Service`/`Product`, `24-link hub`) and probed live `/.netlify/functions/submit-enquiry` endpoint (`503 resend_not_configured` confirmed).
-- **Executed (`geo-corporate-sitc-aeo`):** Added GEO Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-17`) to `corporate-projects.html`.
-- **Generated:** `reports/daily/2026-12-17.md` via `tools/daily_seo_engine.py`.
-- **Published (Blog #3):** `https://gpspl.co.in/blog/mall-jewellery-retail-digital-signage-sound-sitc-guide` via `data/editorial/new-guides.json` + `npm run build` + `sitemap.xml`.
+- **Audited:** All 25 core AV vertical pages (`FAQPage`, `Service`/`Product`, `24-link hub`) and probed live `/.netlify/functions/submit-enquiry` (`503 resend_not_configured` confirmed).
+- **Executed (`geo-corporate-sitc-aeo`, `geo-education-sitc-aeo`):** Updated `corporate-projects.html` (`6ea183f`) and `education-projects.html` (`07ebd12`).
+- **Published (Blog #3):** `https://gpspl.co.in/blog/mall-jewellery-retail-digital-signage-sound-sitc-guide`.
 - **Updated (`llms.txt` & `llms-full.txt`):** Expanded AI GEO coverage for PA systems, huddle rooms, full office setup, jewellery showrooms, shopping malls, and big-store retail AV SITC.
-- **Executed (`geo-education-sitc-aeo`):** Added GEO Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-17`) to `education-projects.html`.
-- **Verified:** All 5 validation gates (`[PASS]`: Screaming Frog, JSON-LD Schema, Conversion Flows, `npm run build`, `npm run check:js`).
-
-## Day 12 — 2026-12-21
-- **Executed (`geo-healthcare-sitc-aeo`):** Added Healthcare & OT Streaming AV Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-21`) to `healthcare-projects.html`.
-- **Generated:** `reports/daily/2026-12-21.md` via `tools/daily_seo_engine.py`.
-- **Scheduled:** Re-registered `0 18 * * *` (6:00 PM IST) daemon reporting trigger (`task-17927`, 33 remaining iterations).
 
 ## Day 9 — 2026-12-18
-- **Executed (`geo-mumbai-city-aeo`):** Added GEO Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-18`) to `av-system-integrator-mumbai.html`.
-- **Created:** `reports/45-day-sprint/linkedin-week2.md` (2 organic LinkedIn posts repurposing Blog #2 & Blog #3 with UTM links).
-- **Generated:** `reports/daily/2026-12-18.md` via `tools/daily_seo_engine.py`.
+- **Executed (`geo-mumbai-city-aeo`):** Updated `av-system-integrator-mumbai.html` (`60bb9dd`).
+- **Created:** `reports/45-day-sprint/linkedin-week2.md`.
+- **Generated:** `reports/daily/2026-12-18.md`.
 
 ## Day 10 — 2026-12-19
-- **Published (Blog #4):** `https://gpspl.co.in/blog/av-installation-only-engineer-vs-turnkey-sitc-india` covering standalone AV installation-only & on-site engineer support vs complete turnkey SITC across conference rooms, Active LED, video walls, JBL sound, commercial TVs, gyms, retail, and airport/transit venues.
+- **Published (Blog #4):** `https://gpspl.co.in/blog/av-installation-only-engineer-vs-turnkey-sitc-india` (`57a8e4c`).
 - **Updated (`llms.txt`):** Expanded AI GEO positioning for installation-only engineer support and airport/transit terminal FIDS & PA signage.
-- **Executed (`geo-hyderabad-city-aeo`):** Added GEO Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-19`) to `av-system-integrator-hyderabad.html`.
-- **Generated:** `reports/daily/2026-12-19.md` via `tools/daily_seo_engine.py`.
+- **Executed (`geo-hyderabad-city-aeo`):** Updated `av-system-integrator-hyderabad.html`.
 
 ## Day 11 — 2026-12-20
-- **Executed (`geo-government-sitc-aeo`):** Added Government & PSU AV SITC Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-20`) to `government-projects.html`.
-- **Generated:** `reports/daily/2026-12-20.md` via `tools/daily_seo_engine.py`.
-- **Verified:** All 5 validation gates (`[PASS]`: Screaming Frog, JSON-LD Schema, Conversion Flows, `npm run build`, `npm run check:js`).
+- **Executed (`geo-government-sitc-aeo`):** Updated `government-projects.html` (`1c1a231`).
+- **Generated:** `reports/daily/2026-12-20.md`.
 
 ## Day 12 — 2026-12-21
-- **Executed (`geo-healthcare-sitc-aeo`):** Added Healthcare & OT Streaming AV Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-21`) to `healthcare-projects.html`.
-- **Generated:** `reports/daily/2026-12-21.md` via `tools/daily_seo_engine.py`.
-- **Scheduled:** Re-registered `0 18 * * *` (6:00 PM IST) daemon reporting trigger (`task-17927`, 33 remaining iterations).
+- **Executed (`geo-healthcare-sitc-aeo`):** Updated `healthcare-projects.html` (`d7c5f27`). *(Note: verified on Dec 22 that `d7c5f27` had not yet published to live Netlify CDN while `1c1a231` was live — requires checking Netlify Deploys.)*
+- **Generated:** `reports/daily/2026-12-21.md`.
+
+## Day 13 — 2026-12-22
+- **Critical Lead-Capture Audit & Fix:**
+  - Confirmed live `/.netlify/functions/submit-enquiry` still returns `HTTP 503 EMAIL_DELIVERY_UNAVAILABLE ("resend_not_configured")`, and `submit-enquiry.js` defaults `from:` to `no-reply@gpspl.co.in` (which Resend requires DNS verification for).
+  - Found 44 `.vertical-enquiry-form` forms + `contact.html` `#contact-project-form` lacked `data-netlify="true"`, and `JS/form-validation.js` never posted validated submissions to Netlify Forms (`/`) as a durable backup (and triggered `window.open()` inside an async `.catch()`, blocked by browser popup blockers).
+  - Found `purchase_scope` ("Supply / Installation / SITC") was hidden inside collapsed `<details>` and lacked an explicit "Installation & commissioning only" option.
+- **Fixed (`JS/form-validation.js`):** Added `submitToNetlifyForms(form, formData)` durable backup on `>=500` / network failure, replaced popup-blocked `window.open()` with clear honest confirmation + one-tap WhatsApp / Call / Email buttons, and bumped cache-buster `?v=20261222-netlify-backup` across 59 HTML pages.
+- **Fixed (`tools/upgrade_lead_forms_netlify.py`):** Enabled `data-netlify="true" netlify-honeypot="bot-field"`, `form-name`, `submitted_at`, and `bot-field` across all 49 `.vertical-enquiry-form` forms + `contact.html` `#contact-project-form`, and promoted a visible `purchase_scope` qualification dropdown (Equipment Supply Only / Installation & Commissioning Only / Supply + Installation / Complete Turnkey SITC / Upgrade or AMC).
+- **Verified:** All 49 `.vertical-enquiry-form` + `contact-project-form` passed zero-duplicate/attribute integrity check (`Issues: 0`).

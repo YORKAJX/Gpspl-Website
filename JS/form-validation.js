@@ -143,6 +143,37 @@
     } catch (e) {}
   }
 
+  async function submitToNetlifyForms(form, formData) {
+    if (!form.hasAttribute("data-netlify")) return false;
+    const formName = form.getAttribute("name");
+    if (!formName) return false;
+    const payload = new URLSearchParams();
+    payload.set("form-name", formName);
+    const grouped = new Map();
+    for (const [k, v] of formData.entries()) {
+      if (k === "form-name" || k === "form_time_token" || k === "cf-turnstile-response") continue;
+      if (k === "bot-field" && !String(v || "").trim()) continue;
+      const val = String(v ?? "").trim();
+      if (!val) continue;
+      if (!grouped.has(k)) grouped.set(k, []);
+      grouped.get(k).push(val);
+    }
+    for (const [k, vals] of grouped.entries()) {
+      payload.set(k, vals.join(", "));
+    }
+    const attr = typeof window.gpsplLeadAttribution === "function" ? (window.gpsplLeadAttribution() || {}) : {};
+    if (attr.landing_page && !payload.has("landing_page")) payload.set("landing_page", String(attr.landing_page).slice(0, 180));
+    if (attr.source && !payload.has("utm_source")) payload.set("utm_source", String(attr.source).slice(0, 120));
+    if (attr.medium && !payload.has("utm_medium")) payload.set("utm_medium", String(attr.medium).slice(0, 120));
+    const netlifyResp = await fetch("/", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: payload.toString(),
+      signal: AbortSignal.timeout(10000)
+    });
+    return netlifyResp.ok;
+  }
+
   function initFormValidation() {
     document.querySelectorAll("form").forEach((form) => {
       // Skip custom-handled forms (Room configurator proposal, Distribution desk, BOQ engine, Fast quote)
@@ -249,19 +280,28 @@
           if (action.origin === window.location.origin && /\/thank-you(?:\.html)?\/?$/.test(action.pathname)) {
             window.location.assign(action.href);
           }
-        }).catch(error => {
+        }).catch(async error => {
           submissionPending = false;
           clearTimeout(timeout);
-          box.className = "form-submit-status is-error";
-          box.textContent = error.name === "AbortError"
-            ? "Delivery is taking longer than expected. Send directly on WhatsApp or call +91 89208 30377."
-            : error.message;
+
+          // Durable backup: capture valid enquiries in Netlify Forms when Resend email delivery is unavailable
+          let netlifySaved = false;
+          if (!error.statusCode || error.statusCode >= 500) {
+            try {
+              netlifySaved = await submitToNetlifyForms(form, formData);
+            } catch (_) {
+              netlifySaved = false;
+            }
+          }
+
           const recovery = document.createElement("div");
           recovery.style.marginTop = "12px";
           const recoveryTitle = document.createElement("p");
           recoveryTitle.style.margin = "0 0 10px 0";
           recoveryTitle.style.fontWeight = "600";
-          recoveryTitle.textContent = "Send your filled requirement directly to the GPSPL project desk in one tap:";
+          recoveryTitle.textContent = netlifySaved
+            ? "For fastest callback from our engineering desk, you can also send this directly:"
+            : "Send your filled requirement directly to the GPSPL project desk in one tap:";
           recovery.appendChild(recoveryTitle);
 
           const actionsRow = document.createElement("div");
@@ -281,8 +321,10 @@
 
           const whatsapp = document.createElement("a");
           whatsapp.href = "https://wa.me/918920830377?text=" + encodeURIComponent(
-            "Hello GPSPL, my website enquiry was not confirmed. Requirement: " + requirement +
-            (message ? "\n\n" + message : "")
+            (netlifySaved
+              ? "Hello GPSPL, I just submitted an enquiry on gpspl.co.in. Requirement: "
+              : "Hello GPSPL, my website enquiry was not confirmed. Requirement: ") +
+            requirement + (message ? "\n\n" + message : "")
           );
           whatsapp.textContent = "Send on WhatsApp Now";
           whatsapp.target = "_blank";
@@ -305,21 +347,38 @@
 
           recovery.appendChild(actionsRow);
           const sendNote = document.createElement("p");
-          sendNote.textContent = "WhatsApp and email open a draft; please press Send there to share your enquiry. Opening a draft does not confirm delivery.";
+          sendNote.style.margin = "8px 0 0 0";
+          sendNote.style.fontSize = "0.86rem";
+          sendNote.textContent = netlifySaved
+            ? "Note: Your form details are saved in the GPSPL enquiry queue. WhatsApp and email open a draft; press Send there only if you want an instant ping."
+            : "WhatsApp and email open a draft; please press Send there to share your enquiry. Opening a draft does not confirm delivery.";
           recovery.appendChild(sendNote);
-          box.appendChild(recovery);
 
-          // Auto-open pre-filled WhatsApp fallback if backend mail delivery failed (>=500 or network/timeout)
-          if (!error.statusCode || error.statusCode >= 500) {
-            try { window.open(whatsapp.href, "_blank", "noopener,noreferrer"); } catch (_) {}
+          if (netlifySaved) {
+            box.className = "form-submit-status is-success";
+            box.textContent = "Enquiry saved for the GPSPL project desk (email alert pending server configuration).";
+            box.appendChild(recovery);
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              if (submitBtn.tagName === "INPUT") submitBtn.value = "Submit Another Enquiry";
+              else submitBtn.textContent = "Submit Another Enquiry";
+            }
+            document.dispatchEvent(new CustomEvent("gpspl:lead-form-backup-saved", {
+              detail: { form_name: label, delivery_channel: "netlify_forms_backup" }
+            }));
+          } else {
+            box.className = "form-submit-status is-error";
+            box.textContent = error.name === "AbortError"
+              ? "Delivery is taking longer than expected. Send directly on WhatsApp or call +91 89208 30377."
+              : error.message;
+            box.appendChild(recovery);
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              if (submitBtn.tagName === "INPUT") submitBtn.value = "Submit Again";
+              else submitBtn.textContent = submitBtn.dataset.submitLabel || "Retry Enquiry";
+            }
+            document.dispatchEvent(new CustomEvent("gpspl:lead-form-error", { detail: { form_name: label, error_message: error.message } }));
           }
-
-          if (submitBtn) {
-            submitBtn.disabled = false;
-            if (submitBtn.tagName === "INPUT") submitBtn.value = "Submit Again";
-            else submitBtn.textContent = submitBtn.dataset.submitLabel || "Retry Enquiry";
-          }
-          document.dispatchEvent(new CustomEvent("gpspl:lead-form-error", { detail: { form_name: label, error_message: error.message } }));
         });
       });
     });

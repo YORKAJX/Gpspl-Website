@@ -718,19 +718,21 @@
    <a href="https://wa.me/918920830377?text=Hello%20GPSPL%2C%20I%20need%20a%20quotation%20for%20Samsung%20QMC%20Series%2024/7%20Commercial%20Display%20%28QM43C%20to%20QM85C%29.%20City%3A%20__.%20Quantity%20or%20project%20size%3A%20__.%20Required%20date%3A%20__." class="btn-secondary">WhatsApp your requirement</a>
    <a href="mailto:global@gpspl.co.in?subject=Samsung%20QMC%20Series%2024/7%20Commercial%20Display%20%28QM43C%20to%20QM85C%29%20enquiry">Email the project desk</a>
   </div>
-  <form name="samsung-commercial-display-qmc-enquiry" action="/thank-you" method="POST" data-lead-form="samsung-commercial-display-qmc" class="vertical-enquiry-form">
+  <form name="samsung-commercial-display-qmc-enquiry" action="/thank-you" method="POST" data-lead-form="samsung-commercial-display-qmc" class="vertical-enquiry-form" data-netlify="true" netlify-honeypot="bot-field">
+   <input type="hidden" name="submitted_at" value="">
+   <input type="hidden" name="form-name" value="samsung-commercial-display-qmc-enquiry">
    <input type="hidden" name="requirement" value="Samsung QMC Series 24/7 Commercial Display (QM43C to QM85C)">
    <input type="hidden" name="page_url" value="">
    <input name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true" class="vertical-enquiry-honeypot">
    <label for="vertical-enquiry-name">Name<input id="vertical-enquiry-name" name="name" autocomplete="name" required maxlength="80"></label>
    <label for="vertical-enquiry-phone">Mobile number<input id="vertical-enquiry-phone" name="phone" type="tel" autocomplete="tel" required maxlength="20"></label>
    <label for="vertical-enquiry-email">Email (optional)<input id="vertical-enquiry-email" name="email" type="email" autocomplete="email" maxlength="120"></label>
+   <label class="vertical-enquiry-scope" for="scope-samsung-commercial-display-qmc-enquiry">What do you need?<select id="scope-samsung-commercial-display-qmc-enquiry" name="purchase_scope"><option value="">Select scope (Supply / Installation / Complete SITC)</option><option>Equipment supply only</option><option>Installation &amp; commissioning only (already have hardware)</option><option>Supply and installation</option><option>Complete turnkey SITC (design, supply, installation, testing &amp; commissioning)</option><option>Upgrade or AMC for an existing system</option><option>Need help choosing the scope</option></select></label>
    <label class="vertical-enquiry-scope" for="vertical-enquiry-message">Requirement<textarea id="vertical-enquiry-message" name="message" rows="3" required maxlength="2000" placeholder="Display model, size, quantity, delivery city and installation requirement"></textarea></label>
    <details class="vertical-enquiry-scope buyer-project-details"><summary>Add project details for a more relevant proposal (optional)</summary><div class="buyer-project-fields">
    <label for="qualification-company">Company / institution<input id="qualification-company" name="company" autocomplete="organization" maxlength="100"></label>
    <label for="qualification-city">Project city<input id="qualification-city" name="city" maxlength="100" autocomplete="address-level2"></label>
    <label for="qualification-role">I am enquiring as<select id="qualification-role" name="buyer_role"><option value="">Select if relevant</option><option>Buying for our own organisation / premises</option><option>Consultant / architect for a client</option><option>Dealer / reseller / system integrator</option><option>Other</option></select></label>
-   <label for="qualification-scope">What do you need? (optional)<select id="qualification-scope" name="purchase_scope"><option value="">Select if known</option><option>Equipment supply only</option><option>Supply and installation</option><option>Complete design, supply, installation, testing and commissioning</option><option>Upgrade an existing system</option><option>Need help choosing the scope</option></select></label>
    <label for="qualification-quantity">Quantity / rooms / sites (optional)<input id="qualification-quantity" name="quantity_scope" maxlength="100" placeholder="e.g. 1 display, 10 speakers, 2 rooms or 5 stores"></label>
    <label for="qualification-timeline">Expected timing<select id="qualification-timeline" name="timeline"><option value="">Select if known</option><option>Within 30 days</option><option>1–3 months</option><option>More than 3 months</option><option>Planning / timing undecided</option></select></label>
    </div></details>
@@ -876,7 +878,7 @@
     </a>
 </nav>
 
-<script src="/JS/form-validation.js" defer></script>    <!-- ====== COOKIE CONSENT BANNER ====== -->
+<script src="/JS/form-validation.js?v=20261222-netlify-backup" defer></script>    <!-- ====== COOKIE CONSENT BANNER ====== -->
     <div id="gpspl-cookie-banner" class="gpspl-cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent notice" style="display:none;">
         <div class="gpspl-cookie-inner">
             <div class="gpspl-cookie-left">

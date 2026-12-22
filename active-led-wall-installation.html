@@ -1019,13 +1019,16 @@
    <a href="https://wa.me/918920830377?text=Hello%20GPSPL%2C%20I%20need%20a%20quotation%20for%20Active%20LED%20Wall%20Installation%20%26%20Commissioning.%20City%3A%20__.%20Quantity%20or%20project%20size%3A%20__.%20Required%20date%3A%20__." class="btn-secondary">WhatsApp your requirement</a>
    <a href="mailto:global@gpspl.co.in?subject=Active%20LED%20Wall%20Installation%20%26%20Commissioning%20enquiry">Email the project desk</a>
   </div>
-  <form name="active-led-wall-installation-enquiry" action="/thank-you" method="POST" data-lead-form="active-led-wall-installation" class="vertical-enquiry-form">
+  <form name="active-led-wall-installation-enquiry" action="/thank-you" method="POST" data-lead-form="active-led-wall-installation" class="vertical-enquiry-form" data-netlify="true" netlify-honeypot="bot-field">
+   <input type="hidden" name="submitted_at" value="">
+   <input type="hidden" name="form-name" value="active-led-wall-installation-enquiry">
    <input type="hidden" name="requirement" value="Active LED">
    <input type="hidden" name="page_url" value="">
    <input name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true" class="vertical-enquiry-honeypot">
    <label for="vertical-enquiry-name">Name<input id="vertical-enquiry-name" name="name" autocomplete="name" required maxlength="80"></label>
    <label for="vertical-enquiry-phone">Mobile number<input id="vertical-enquiry-phone" name="phone" type="tel" autocomplete="tel" required maxlength="20"></label>
    <label for="vertical-enquiry-email">Email (optional)<input id="vertical-enquiry-email" name="email" type="email" autocomplete="email" maxlength="120"></label>
+   <label class="vertical-enquiry-scope" for="scope-active-led-wall-installation-enquiry">What do you need?<select id="scope-active-led-wall-installation-enquiry" name="purchase_scope"><option value="">Select scope (Supply / Installation / Complete SITC)</option><option>Equipment supply only</option><option>Installation &amp; commissioning only (already have hardware)</option><option>Supply and installation</option><option>Complete turnkey SITC (design, supply, installation, testing &amp; commissioning)</option><option>Upgrade or AMC for an existing system</option><option>Need help choosing the scope</option></select></label>
    <label class="vertical-enquiry-scope" for="vertical-enquiry-message">Requirement<textarea id="vertical-enquiry-message" name="message" rows="3" required maxlength="2000" placeholder="Wall width and height, viewing distance, indoor/outdoor use and city"></textarea></label>
    <p class="vertical-enquiry-scope">By submitting, you agree to GPSPL contacting you about this enquiry. <a href="/privacy-policy">Privacy policy</a></p>
    <button type="submit" class="btn-primary" data-submit-label="Request quotation">Request quotation</button>
@@ -1530,5 +1533,5 @@
         </a>
     </div>
 
-<script src="/JS/form-validation.js" defer></script><script src="/JS/analytics.js" defer></script></body>
+<script src="/JS/form-validation.js?v=20261222-netlify-backup" defer></script><script src="/JS/analytics.js" defer></script></body>
 </html>
