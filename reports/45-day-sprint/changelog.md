@@ -53,3 +53,10 @@
 - **Fixed (`JS/form-validation.js`):** Added `submitToNetlifyForms(form, formData)` durable backup on `>=500` / network failure, replaced popup-blocked `window.open()` with clear honest confirmation + one-tap WhatsApp / Call / Email buttons, and bumped cache-buster `?v=20261222-netlify-backup` across 59 HTML pages.
 - **Fixed (`tools/upgrade_lead_forms_netlify.py`):** Enabled `data-netlify="true" netlify-honeypot="bot-field"`, `form-name`, `submitted_at`, and `bot-field` across all 49 `.vertical-enquiry-form` forms + `contact.html` `#contact-project-form`, and promoted a visible `purchase_scope` qualification dropdown (Equipment Supply Only / Installation & Commissioning Only / Supply + Installation / Complete Turnkey SITC / Upgrade or AMC).
 - **Verified:** All 49 `.vertical-enquiry-form` + `contact-project-form` passed zero-duplicate/attribute integrity check (`Issues: 0`).
+- **Live Deploy Alert:** Confirmed on `2026-12-22 12:12 IST` that Netlify CDN had NOT yet published `d7c5f27` (`healthcare-projects`) or `a9dc6ff` (`form-validation.js`, `contact.html`, `digital-signage-solutions`). User must check Netlify → Deploys to publish/unlock.
+- **Published (Blog #5):** `https://gpspl.co.in/blog/cafe-restaurant-qsr-av-sound-menu-boards-commercial-tv-guide` via `data/editorial/new-guides.json` + `npm run build` + `sitemap.xml` (`20` original articles, `47`-article catalog).
+- **Updated (`llms.txt` & `llms-full.txt`):** Expanded AI GEO coverage for **Audio-Only**, **Video-Only**, **Interactive TV Panels**, **Cafes, Restaurants & Lounges**.
+- **Executed (`geo-kvm-control-aeo`):** Added KVM & AV-over-IP Q&A, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-22`) to `kvm-av-switching-solutions.html`.
+- **Added 5 Backlog Tasks (`seo-engine/backlog.json`):** `geo-cafe-restaurant-audio-video-aeo`, `geo-audio-only-scope-aeo`, `geo-video-only-scope-aeo`, `geo-ptz-camera-aeo`, `geo-active-led-noida-aeo`.
+- **Generated:** `reports/daily/2026-12-22.md` via `tools/daily_seo_engine.py`.
+- **Verified:** All 5 validation gates (`[PASS]`).

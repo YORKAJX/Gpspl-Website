@@ -1034,5 +1034,100 @@
         "a": "ATEN KVM over IP matrices and seamless video switchers power 24/7 NOC/SOC control rooms, broadcast studios, and multi-display corporate boardrooms requiring instant source switching."
       }
     ]
+  },
+  {
+    "id": "geo-cafe-restaurant-audio-video-aeo",
+    "priority": 49,
+    "type": "geo_faq_upgrade",
+    "target_file": "hotel-hospitality-av-solutions.html",
+    "intent": "commercial",
+    "keywords": ["cafe sound system Delhi NCR", "restaurant digital menu boards India", "hospitality AV SITC"],
+    "summary": "Add Cafe, Restaurant & Lounge audio-only / video-only / full AV SITC Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Cafe & Restaurant AV FAQ",
+    "section_title": "Cafe, Lounge, QSR & Hotel AV Scopes",
+    "cta_link": "/blog/cafe-restaurant-qsr-av-sound-menu-boards-commercial-tv-guide",
+    "cta_text": "Read Cafe & QSR AV Guide",
+    "faqs": [
+      {
+        "q": "Can GPSPL handle audio-only or video-only AV setups for cafes and restaurants?",
+        "a": "Yes. Cafes, QSRs, lounges, and hotels can engage GPSPL for audio-only (JBL wall/ceiling speakers, Crown amps, zone BGM), video-only (commercial TVs, menu boards, digital standees, Active LED screens), or full turnkey AV SITC."
+      }
+    ]
+  },
+  {
+    "id": "geo-audio-only-scope-aeo",
+    "priority": 50,
+    "type": "geo_faq_upgrade",
+    "target_file": "audio-technologies.html",
+    "intent": "commercial",
+    "keywords": ["audio only AV setup India", "JBL speaker amplifier supply Delhi NCR", "PA system integrator"],
+    "summary": "Add Audio-Only (JBL speakers, Crown amplifiers, Shure mics, PA paging & DSP) AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Audio-Only & PA Systems FAQ",
+    "section_title": "Commercial Audio-Only Supply & Acoustic Integration",
+    "cta_link": "/professional-audio-solutions",
+    "cta_text": "Explore Pro Audio & JBL Systems",
+    "faqs": [
+      {
+        "q": "Do you take audio-only orders for speakers, amplifiers, microphones, or PA systems?",
+        "a": "Yes. GPSPL supplies and installs standalone commercial audio systems—JBL speakers, Crown amplifiers, Shure microphones, mixers, DSP, and PA paging—for gyms, cafes, offices, retail stores, schools, auditoriums, and religious halls."
+      }
+    ]
+  },
+  {
+    "id": "geo-video-only-scope-aeo",
+    "priority": 51,
+    "type": "geo_faq_upgrade",
+    "target_file": "video-technologies.html",
+    "intent": "commercial",
+    "keywords": ["video wall and Active LED supplier India", "interactive TV panels Delhi NCR", "commercial display SITC"],
+    "summary": "Add Video-Only (Active LED, LCD Video Wall, Interactive TV Panels & Commercial Displays) AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Video-Only & Displays FAQ",
+    "section_title": "Video Walls, Active LED, Interactive TV Panels & Commercial Displays",
+    "cta_link": "/video-wall-solutions",
+    "cta_text": "Explore Video Wall & LED Solutions",
+    "faqs": [
+      {
+        "q": "Can buyers request video-only supply or installation for Active LED, video walls, and interactive TV panels?",
+        "a": "Yes. GPSPL handles video-only supply, installation-only, and full turnkey SITC for P0.9-P2.5 Active LED walls, 3x2/3x3/4x4 LCD video walls, LG CreateBoard/Samsung interactive TV panels, and 43-98 inch commercial signage displays."
+      }
+    ]
+  },
+  {
+    "id": "geo-ptz-camera-aeo",
+    "priority": 52,
+    "type": "geo_faq_upgrade",
+    "target_file": "ptz-camera-solutions.html",
+    "intent": "commercial",
+    "keywords": ["4K PTZ camera supplier Delhi NCR", "auto tracking camera classroom boardroom", "conference room camera India"],
+    "summary": "Add 4K PTZ Camera & Hybrid Streaming AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "PTZ Camera FAQ",
+    "section_title": "4K Auto-Tracking PTZ Cameras for Rooms & Studios",
+    "cta_link": "/conference-room-solutions",
+    "cta_text": "Request PTZ Camera Quote",
+    "faqs": [
+      {
+        "q": "Which PTZ cameras fit corporate boardrooms, smart classrooms, and auditoriums?",
+        "a": "Selection depends on room depth and framing needs: wide-angle ePTZ bars suit huddle rooms, 12x-20x optical zoom 4K PTZ cameras suit large boardrooms and classrooms, and presenter-tracking 20x-30x PTZ cameras suit auditoriums and broadcast studios."
+      }
+    ]
+  },
+  {
+    "id": "geo-active-led-noida-aeo",
+    "priority": 53,
+    "type": "geo_faq_upgrade",
+    "target_file": "active-led-wall-supplier-noida.html",
+    "intent": "commercial",
+    "keywords": ["Active LED wall supplier Noida", "indoor LED display Greater Noida", "LED video wall Sector 62"],
+    "summary": "Add Noida & Greater Noida Active LED Wall AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Noida Active LED FAQ",
+    "section_title": "Active LED Video Walls & Installation in Noida",
+    "cta_link": "/active-led-wall-solutions",
+    "cta_text": "Request Noida LED Wall Quote",
+    "faqs": [
+      {
+        "q": "Does GPSPL supply and install indoor and outdoor Active LED walls in Noida and Greater Noida?",
+        "a": "Yes. From our Nehru Place hub, GPSPL supplies, mounts, calibrates, and supports P0.9-P2.5 indoor fine-pitch and IP65 outdoor Active LED walls across Noida Sector 62, Noida Expressway, and Greater Noida."
+      }
+    ]
   }
 ]

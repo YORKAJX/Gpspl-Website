@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_pages": 152,
+    "total_pages": 153,
     "broken_links_count": 0,
     "broken_images_count": 0,
     "redirect_links_count": 0,
@@ -320,7 +320,7 @@
       "h1s": [
         "AV Buying and Integration Guides"
       ],
-      "h2_count": 47,
+      "h2_count": 48,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -762,7 +762,7 @@
       "h1s": [
         "Hospitality AV Planning Guides"
       ],
-      "h2_count": 3,
+      "h2_count": 4,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1141,6 +1141,35 @@
       ],
       "h2_count": 7,
       "h3_count": 4,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/cafe-restaurant-qsr-av-sound-menu-boards-commercial-tv-guide.html": {
+      "rel_path": "blog/cafe-restaurant-qsr-av-sound-menu-boards-commercial-tv-guide.html",
+      "title": "Cafe, Restaurant & QSR AV Guide: Sound, Menu Boards & | GPSPL",
+      "title_len": 61,
+      "title_status": "OK",
+      "desc": "Plan cafe, restaurant & QSR AV in India: audio-only JBL speakers, video-only digital menu boards & commercial TVs, or full turnkey AV SITC.",
+      "desc_len": 139,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/cafe-restaurant-qsr-av-sound-menu-boards-commercial-tv-guide",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Cafe, Restaurant & QSR AV Guide: Sound, Menu Boards & TVs"
+      ],
+      "h2_count": 11,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -3568,7 +3597,7 @@
       "h1s": [
         "KVM & AV Switching Solutions"
       ],
-      "h2_count": 13,
+      "h2_count": 14,
       "h3_count": 18,
       "h1_status": "OK",
       "broken_internal_links": [],

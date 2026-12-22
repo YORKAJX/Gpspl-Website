@@ -302,5 +302,20 @@
       ["How to request an installation-only or turnkey SITC quote", "Tell GPSPL whether you need installation-only (with hardware model list and city) or complete turnkey SITC (with room count, screen sizes, and audio/video requirements). Direct enquiries are handled from our Nehru Place hub for Delhi NCR and Pan-India rollouts."]
     ],
     "checklist": ["Confirm whether hardware is already procured or part of SITC supply", "Share exact display/LED/speaker models and mounting wall details", "Verify electrical power, conduit, and ceiling-rigging readiness", "Schedule installation windows (daytime vs night-shift site access)", "Confirm post-installation testing, calibration, and AMC options"]
+  },
+  {
+    "slug": "cafe-restaurant-qsr-av-sound-menu-boards-commercial-tv-guide",
+    "title": "Cafe, Restaurant & QSR AV Guide: Sound, Menu Boards & TVs",
+    "category": "Hospitality",
+    "service": "hotel-hospitality-av-solutions",
+    "description": "Plan cafe, restaurant & QSR AV in India: audio-only JBL speakers, video-only digital menu boards & commercial TVs, or full turnkey AV SITC.",
+    "sections": [
+      ["Audio-only, video-only, or full turnkey AV for cafes and restaurants", "Every food and beverage outlet has a different opening scope. Smaller cafes may start with an audio-only setup (ceiling/wall speakers, amplifier, and Bluetooth/BGM source). QSR counters often request video-only scope (synchronized digital menu boards, floor standees, and Cloud CMS). Flagship lounges and multi-floor restaurants typically combine both plus outdoor displays under a single turnkey AV SITC scope."],
+      ["Commercial TVs and digital menu boards vs consumer televisions", "Cafes and QSRs running 12 to 18 hours a day near warm kitchen exhaust and bright window glare need commercial 16/7 or 24/7 displays (Samsung QBC/QMC, BEFX-H2, or LG commercial signage) with anti-glare panels, landscape/portrait mounting support, and built-in media players rather than domestic televisions."],
+      ["Speaker placement and multi-zone audio for dining comfort", "Uniform background music keeps conversation comfortable near tables while preventing harsh volume directly under speakers. Compact JBL Control wall-mount or ceiling speakers paired with multi-zone amplifiers let staff keep higher energy near bar or outdoor seating and softer levels inside family dining zones."],
+      ["Digital standees and Active LED screens for lounges and sports cafes", "Entrance 43-inch to 55-inch digital standees promote daily combos and live events via USB or Cloud CMS, while sports cafes and high-ceiling lounges use bezel-free Active LED video walls calibrated for bright ambient lighting and live match broadcasts."],
+      ["What to send GPSPL for a cafe or restaurant AV quote", "Tell us whether you need audio-only, video-only, installation-only, or full turnkey AV SITC, along with seating capacity, ceiling height, indoor/outdoor zones, display count/sizes, menu-board orientation, and city."]
+    ],
+    "checklist": ["Confirm scope: audio-only, video-only, installation-only, or full SITC", "Match display brightness (350-700 nits) to window glare", "Separate audio zones for indoor dining, bar, and outdoor patio", "Choose USB auto-loop vs Cloud CMS for daily menu updates", "Confirm concealed cabling and mounting readiness before opening"]
   }
 ]
