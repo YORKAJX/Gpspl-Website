@@ -50,7 +50,9 @@
     "geo-government-sitc-aeo",
     "geo-healthcare-sitc-aeo",
     "geo-kvm-control-aeo",
-    "geo-cafe-restaurant-audio-video-aeo"
+    "geo-cafe-restaurant-audio-video-aeo",
+    "geo-audio-only-scope-aeo",
+    "geo-video-only-scope-aeo"
   ],
   "runs": [
     {
@@ -493,6 +495,24 @@
       "status": "SUCCESS",
       "avg_geo_score": 91.2,
       "avg_conversion_score": 94.9
+    },
+    {
+      "date": "2026-12-24",
+      "timestamp_ist": "2026-12-24T10:12:14.658619+05:30",
+      "task_id": "geo-audio-only-scope-aeo",
+      "target_file": "audio-technologies.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 91.0,
+      "avg_conversion_score": 95.0
+    },
+    {
+      "date": "2026-12-24",
+      "timestamp_ist": "2026-12-24T10:12:35.414980+05:30",
+      "task_id": "geo-video-only-scope-aeo",
+      "target_file": "video-technologies.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 91.0,
+      "avg_conversion_score": 95.0
     }
   ]
 }

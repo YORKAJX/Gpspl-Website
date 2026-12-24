@@ -317,5 +317,20 @@
       ["What to send GPSPL for a cafe or restaurant AV quote", "Tell us whether you need audio-only, video-only, installation-only, or full turnkey AV SITC, along with seating capacity, ceiling height, indoor/outdoor zones, display count/sizes, menu-board orientation, and city."]
     ],
     "checklist": ["Confirm scope: audio-only, video-only, installation-only, or full SITC", "Match display brightness (350-700 nits) to window glare", "Separate audio zones for indoor dining, bar, and outdoor patio", "Choose USB auto-loop vs Cloud CMS for daily menu updates", "Confirm concealed cabling and mounting readiness before opening"]
+  },
+  {
+    "slug": "coworking-managed-office-av-standardization-guide",
+    "title": "Coworking & Managed Office AV Standardization Guide for India",
+    "category": "Corporate AV",
+    "service": "coworking-space-av-solutions",
+    "description": "Standardize coworking & managed office AV across Delhi NCR & India: huddle pods, Teams/Zoom rooms, room schedulers, signage & JBL BGM audio.",
+    "sections": [
+      ["Why managed offices need standardized AV room templates", "Coworking operators and managed office fit-out teams hand over dozens of 4-seat huddle pods, 8-to-12-seat meeting rooms, and town-hall event lounges on tight schedules. Defining 3 repeatable AV templates—small BYOD pod, mid-size Teams/Zoom room, and divisible event zone—cuts procurement delays, simplifies spares, and reduces daily IT support tickets."],
+      ["Huddle pods and BYOD rooms built for zero-training guests", "Rotating tenants connect different Windows and Mac laptops every hour. Standardizing commercial 43-inch to 65-inch displays (Samsung QBC/BEFX-H2 or LG commercial signage) with single-cable USB-C/HDMI video bars keeps setup intuitive without fragile dongles or tangled tabletop wiring."],
+      ["Reception digital standees, room schedulers, and corridor signage", "Floor-standing 43-inch to 55-inch digital standees welcome visitors and rotate community announcements via Cloud CMS, while outside-the-door meeting-room booking panels display real-time availability synced with Outlook or Google Workspace."],
+      ["Multi-zone background music and acoustic comfort in open lounges", "Open coworking cafes, reception zones, and phone booths require balanced ambient audio that never leaks into glass-walled conference rooms. Commercial JBL ceiling/pendant speakers with multi-zone amplifiers allow operators to run separate volume levels for lounge, cafe, and event hours."],
+      ["What to share for a coworking or commercial fit-out AV quote", "Share seat counts per room type, total floor count, whether you need supply-only, installation-only, or full turnkey SITC, branding/signage locations, and target handover date. GPSPL supports fit-out teams across Delhi NCR (Gurugram, Noida, New Delhi) and major Indian metros."]
+    ],
+    "checklist": ["Define 3 standard room templates (4-seat pod, 8-12 seat room, event zone)", "Use single-cable BYOD connectivity for rotating member laptops", "Separate cafe/lounge BGM audio zones from enclosed meeting rooms", "Add Cloud CMS signage/standees for reception & event promos", "Scope spares, labelling, and 4-hour NCR SLA before tenant move-in"]
   }
 ]

@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_pages": 153,
+    "total_pages": 154,
     "broken_links_count": 0,
     "broken_images_count": 0,
     "redirect_links_count": 0,
@@ -221,8 +221,8 @@
       "title": "Pro Audio Equipment Supply: Speakers, Microphones & DSP | GPSPL",
       "title_len": 63,
       "title_status": "OK",
-      "desc": "Enquire about speakers, microphones, amplifiers and DSP equipment. Share models, quantities and compatibility requirements for Delhi NCR or Pan-India supply.",
-      "desc_len": 157,
+      "desc": "Audio-only supply & SITC: JBL speakers, Crown amplifiers, Shure mics, DSP & PA systems for gyms, cafes, offices & venues. Call +91 89208 30377.",
+      "desc_len": 143,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/audio-technologies",
       "canonical_status": "OK",
@@ -231,7 +231,7 @@
       "h1s": [
         "Professional Audio Equipment Supply & Compatibility"
       ],
-      "h2_count": 11,
+      "h2_count": 12,
       "h3_count": 18,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -320,7 +320,7 @@
       "h1s": [
         "AV Buying and Integration Guides"
       ],
-      "h2_count": 48,
+      "h2_count": 49,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -646,7 +646,7 @@
       "h1s": [
         "Corporate AV AV Planning Guides"
       ],
-      "h2_count": 7,
+      "h2_count": 8,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1372,6 +1372,35 @@
         "Corporate AV Planning in Delhi NCR: Rooms, Systems and Scope"
       ],
       "h2_count": 12,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/coworking-managed-office-av-standardization-guide.html": {
+      "rel_path": "blog/coworking-managed-office-av-standardization-guide.html",
+      "title": "Coworking & Managed Office AV Standardization Guide | GPSPL",
+      "title_len": 59,
+      "title_status": "OK",
+      "desc": "Standardize coworking & managed office AV across Delhi NCR & India: huddle pods, Teams/Zoom rooms, room schedulers, signage & JBL BGM audio.",
+      "desc_len": 140,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/coworking-managed-office-av-standardization-guide",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Coworking & Managed Office AV Standardization Guide for India"
+      ],
+      "h2_count": 11,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -3104,8 +3133,8 @@
       "title": "Coworking & Commercial Office AV Solutions | GPSPL",
       "title_len": 50,
       "title_status": "OK",
-      "desc": "Turnkey commercial office fitout and coworking AV solutions in Delhi NCR. Meeting pods, interactive boardrooms, and digital signage. Contact GPSPL today.",
-      "desc_len": 153,
+      "desc": "Turnkey coworking & managed office AV SITC in Delhi NCR & India: meeting pods, boardrooms, signage & BGM sound systems. Call +91 89208 30377.",
+      "desc_len": 141,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/coworking-space-av-solutions",
       "canonical_status": "OK",
@@ -4480,11 +4509,11 @@
     },
     "video-technologies.html": {
       "rel_path": "video-technologies.html",
-      "title": "PTZ Cameras & Video Conferencing Tech India | GPSPL",
-      "title_len": 51,
+      "title": "Video Walls, Active LED & Commercial Displays | GPSPL",
+      "title_len": 53,
       "title_status": "OK",
-      "desc": "PTZ camera supply for conference rooms, lecture capture, auditoriums, and studios across India. Request a direct OEM wholesale quote from GPSPL engineers.",
-      "desc_len": 154,
+      "desc": "Video-only & turnkey SITC supply for Active LED walls, LCD video walls, interactive TV panels & projectors in Delhi NCR & India: +91 89208 30377.",
+      "desc_len": 145,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/video-technologies",
       "canonical_status": "OK",
@@ -4493,7 +4522,7 @@
       "h1s": [
         "PTZ Cameras & Video Conferencing Solutions"
       ],
-      "h2_count": 12,
+      "h2_count": 13,
       "h3_count": 25,
       "h1_status": "OK",
       "broken_internal_links": [],
