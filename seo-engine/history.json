@@ -49,7 +49,8 @@
     "geo-hyderabad-city-aeo",
     "geo-government-sitc-aeo",
     "geo-healthcare-sitc-aeo",
-    "geo-kvm-control-aeo"
+    "geo-kvm-control-aeo",
+    "geo-cafe-restaurant-audio-video-aeo"
   ],
   "runs": [
     {
@@ -480,6 +481,15 @@
       "timestamp_ist": "2026-12-22T12:13:19.940417+05:30",
       "task_id": "geo-kvm-control-aeo",
       "target_file": "kvm-av-switching-solutions.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 91.2,
+      "avg_conversion_score": 94.9
+    },
+    {
+      "date": "2026-12-24",
+      "timestamp_ist": "2026-12-24T09:13:07.267918+05:30",
+      "task_id": "geo-cafe-restaurant-audio-video-aeo",
+      "target_file": "hotel-hospitality-av-solutions.html",
       "status": "SUCCESS",
       "avg_geo_score": 91.2,
       "avg_conversion_score": 94.9
