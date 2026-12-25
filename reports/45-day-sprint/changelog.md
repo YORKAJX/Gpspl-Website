@@ -73,3 +73,9 @@
 - **Updated Meta Descriptions:** Optimized `audio-technologies.html` (Audio-Only JBL/Crown/Shure/PA) and `coworking-space-av-solutions.html` (`+91 89208 30377`).
 - **Executed (`geo-audio-only-scope-aeo`, `geo-video-only-scope-aeo`):** Added `FAQPage` JSON-LD + Q&A + CTA bars to `audio-technologies.html` and `video-technologies.html`.
 - **Verified:** All 5 validation gates (`[PASS]`).
+
+## Day 16 — 2026-12-25
+- **Executed (`geo-ptz-camera-aeo`):** Added 4K PTZ camera sizing & tracking Q&A section, `FAQPage` JSON-LD, Call/WhatsApp CTA bar, and `sitemap.xml` `lastmod` (`2026-12-25`) to `ptz-camera-solutions.html`.
+- **Audited Root `FAQPage` Coverage:** Verified 100% of commercial/solution/city/product pages carry `FAQPage` schema; only 13 utility/company/legal files (`404`, `av-guides`, `brand-detail`, `careers`, `contact`, `directors-message`, `downloads`, `milestones`, `our-vision`, `privacy-policy`, `team`, `terms-disclaimer`, `thank-you`) omit it intentionally.
+- **Generated:** `reports/daily/2026-12-25.md` via `tools/daily_seo_engine.py`.
+- **Verified:** All 5 validation gates (`[PASS]`).

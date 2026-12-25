@@ -52,7 +52,8 @@
     "geo-kvm-control-aeo",
     "geo-cafe-restaurant-audio-video-aeo",
     "geo-audio-only-scope-aeo",
-    "geo-video-only-scope-aeo"
+    "geo-video-only-scope-aeo",
+    "geo-ptz-camera-aeo"
   ],
   "runs": [
     {
@@ -510,6 +511,15 @@
       "timestamp_ist": "2026-12-24T10:12:35.414980+05:30",
       "task_id": "geo-video-only-scope-aeo",
       "target_file": "video-technologies.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 91.0,
+      "avg_conversion_score": 95.0
+    },
+    {
+      "date": "2026-12-25",
+      "timestamp_ist": "2026-12-25T18:05:24.363694+05:30",
+      "task_id": "geo-ptz-camera-aeo",
+      "target_file": "ptz-camera-solutions.html",
       "status": "SUCCESS",
       "avg_geo_score": 91.0,
       "avg_conversion_score": 95.0
