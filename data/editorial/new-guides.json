@@ -332,5 +332,20 @@
       ["What to share for a coworking or commercial fit-out AV quote", "Share seat counts per room type, total floor count, whether you need supply-only, installation-only, or full turnkey SITC, branding/signage locations, and target handover date. GPSPL supports fit-out teams across Delhi NCR (Gurugram, Noida, New Delhi) and major Indian metros."]
     ],
     "checklist": ["Define 3 standard room templates (4-seat pod, 8-12 seat room, event zone)", "Use single-cable BYOD connectivity for rotating member laptops", "Separate cafe/lounge BGM audio zones from enclosed meeting rooms", "Add Cloud CMS signage/standees for reception & event promos", "Scope spares, labelling, and 4-hour NCR SLA before tenant move-in"]
+  },
+  {
+    "slug": "banquet-hall-wedding-venue-led-wall-sound-system-guide",
+    "title": "Banquet Hall & Wedding Venue Active LED & Sound System Guide",
+    "category": "Hospitality",
+    "service": "hotel-hospitality-av-solutions",
+    "description": "Plan turnkey banquet hall & wedding venue AV in Delhi NCR & India: P1.8-P2.5 Active LED walls, JBL line arrays, partition audio & wireless mics.",
+    "sections": [
+      ["Why banquet halls need permanent Active LED instead of repeated rentals", "Frequent corporate conferences, weddings, and social functions drain budgets on rented stage backdrops and temporary cabling. Installing a permanent fine-pitch P1.86 to P2.5 indoor Active LED wall with CNC steel framing, front-service magnetic modules, and NovaStar 4K processing gives banquet owners instant stage readiness and zero setup delays between bookings."],
+      ["Managing chandelier glare and viewing distance inside ballrooms", "Grand banquet halls combine bright crystal chandeliers with both close front-row tables and 60-to-120-foot rear seating. Selecting 800+ nits calibrated indoor LED brightness and matching pixel pitch to the closest audience row keeps corporate slide text sharp without washing out stage photography."],
+      ["Partitionable ballroom audio matrices and even JBL speaker coverage", "Many Delhi NCR hotels and banquet venues divide one large hall into two or three smaller event spaces using acoustic partitions. Pairing JBL line arrays or distributed ceiling/column speakers with a BSS Soundweb DSP matrix and Crown amplifiers lets staff switch between combined-hall and independent-zone audio in one tap."],
+      ["Reliable wireless microphones and simple operator presets", "Wedding emcees, corporate speakers, and live performers move across wide stages. Professional Shure wireless microphone kits with proper antenna distribution, plus locked wall-panel presets for Speech, Background Music, and Event Mode, prevent feedback squeals when non-technical staff run daily events."],
+      ["What to share with GPSPL for a banquet AV SITC quotation", "Share hall dimensions, ceiling height, partition count, desired LED stage size, audience capacity, audio-only vs video-only vs full turnkey SITC scope, and venue city. GPSPL serves Delhi NCR and Pan-India venues from our Nehru Place engineering hub."]
+    ],
+    "checklist": ["Size Active LED pitch (P1.86-P2.5) to nearest front-row seating", "Confirm 800+ nits calibrated brightness against ballroom lighting", "Plan DSP zoning presets for combined vs partitioned hall layouts", "Include wireless mic antenna distribution and backup spare kits", "Scope dedicated power, ventilation, and post-handover AMC support"]
   }
 ]

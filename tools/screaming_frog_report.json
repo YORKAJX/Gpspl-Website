@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_pages": 154,
+    "total_pages": 155,
     "broken_links_count": 0,
     "broken_images_count": 0,
     "redirect_links_count": 0,
@@ -171,7 +171,7 @@
       "h1s": [
         "Active LED Video Wall Supplier & Installation in Noida"
       ],
-      "h2_count": 4,
+      "h2_count": 5,
       "h3_count": 9,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -320,7 +320,7 @@
       "h1s": [
         "AV Buying and Integration Guides"
       ],
-      "h2_count": 49,
+      "h2_count": 50,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -762,7 +762,7 @@
       "h1s": [
         "Hospitality AV Planning Guides"
       ],
-      "h2_count": 4,
+      "h2_count": 5,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1082,6 +1082,35 @@
         "AV Project Lifecycle: From Brief and Design to Commissioning"
       ],
       "h2_count": 13,
+      "h3_count": 5,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/banquet-hall-wedding-venue-led-wall-sound-system-guide.html": {
+      "rel_path": "blog/banquet-hall-wedding-venue-led-wall-sound-system-guide.html",
+      "title": "Banquet Hall & Wedding Venue Active LED & Sound System | GPSPL",
+      "title_len": 62,
+      "title_status": "OK",
+      "desc": "Plan turnkey banquet hall & wedding venue AV in Delhi NCR & India: P1.8-P2.5 Active LED walls, JBL line arrays, partition audio & wireless mics.",
+      "desc_len": 144,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/banquet-hall-wedding-venue-led-wall-sound-system-guide",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Banquet Hall & Wedding Venue Active LED & Sound System Guide"
+      ],
+      "h2_count": 11,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],

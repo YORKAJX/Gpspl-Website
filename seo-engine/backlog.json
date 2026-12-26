@@ -1129,5 +1129,100 @@
         "a": "Yes. From our Nehru Place hub, GPSPL supplies, mounts, calibrates, and supports P0.9-P2.5 indoor fine-pitch and IP65 outdoor Active LED walls across Noida Sector 62, Noida Expressway, and Greater Noida."
       }
     ]
+  },
+  {
+    "id": "geo-experience-center-aeo",
+    "priority": 54,
+    "type": "geo_faq_upgrade",
+    "target_file": "experience-center-av-solutions.html",
+    "intent": "commercial",
+    "keywords": ["experience center AV solutions India", "corporate briefing center LED wall", "interactive showroom AV"],
+    "summary": "Add Experience Center & Corporate Lobby Interactive AV Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Experience Center AV FAQ",
+    "section_title": "Immersive Brand Experience Centers & Corporate Lobbies",
+    "cta_link": "/active-led-wall-solutions",
+    "cta_text": "Plan an Experience Center BOQ",
+    "faqs": [
+      {
+        "q": "What AV technologies are used in corporate experience centers and flagship lobbies?",
+        "a": "Experience centers commonly combine curved or seamless P0.9-P1.86 Active LED walls, interactive touch displays, multi-zone directional audio, lighting scenes, and centralized Crestron/AMX show control for guided client tours."
+      }
+    ]
+  },
+  {
+    "id": "geo-newsroom-broadcast-aeo",
+    "priority": 55,
+    "type": "geo_faq_upgrade",
+    "target_file": "newsroom-broadcast-av-solutions.html",
+    "intent": "commercial",
+    "keywords": ["newsroom LED video wall India", "broadcast studio curved Active LED", "studio AV integration Delhi NCR"],
+    "summary": "Add Newsroom & Broadcast Studio Curved LED AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Broadcast Studio AV FAQ",
+    "section_title": "Fine-Pitch Curved LED Walls for Newsrooms & Studios",
+    "cta_link": "/active-led-wall-solutions",
+    "cta_text": "Request Broadcast LED Quote",
+    "faqs": [
+      {
+        "q": "Why do newsrooms require 3840Hz+ refresh-rate fine-pitch Active LED walls?",
+        "a": "Broadcast cameras capture flicker and moire bands on low-refresh displays. Studio Active LED walls use 3840Hz-7680Hz refresh rates, P0.9-P1.5 fine pitch, accurate color calibration, and front-service magnetic cabinets for uninterrupted live TV."
+      }
+    ]
+  },
+  {
+    "id": "geo-command-noc-aeo",
+    "priority": 56,
+    "type": "geo_faq_upgrade",
+    "target_file": "command-control-center-av-solutions.html",
+    "intent": "commercial",
+    "keywords": ["command control center video wall India", "24/7 NOC SOC AV integrator Delhi NCR", "CCTV monitoring wall"],
+    "summary": "Add 24/7 Command & Control Center NOC/SOC AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Command & Control NOC FAQ",
+    "section_title": "24/7 Mission-Critical Control Room Video Walls & KVM",
+    "cta_link": "/video-wall-solutions",
+    "cta_text": "Request NOC Control Room Quote",
+    "faqs": [
+      {
+        "q": "What should be included in a 24/7 NOC or CCTV command center AV design?",
+        "a": "A reliable command room combines 24/7-rated LCD video walls or fine-pitch Active LED, redundant video-wall controllers, ATEN KVM-over-IP operator matrices, online UPS power conditioning, and rapid-response AMC support."
+      }
+    ]
+  },
+  {
+    "id": "geo-coworking-fitout-aeo",
+    "priority": 57,
+    "type": "geo_faq_upgrade",
+    "target_file": "coworking-space-av-solutions.html",
+    "intent": "commercial",
+    "keywords": ["coworking space AV solutions Delhi NCR", "managed office meeting room setup", "huddle pod AV India"],
+    "summary": "Add Coworking & Managed Office AV Standardization AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Coworking & Fit-Out AV FAQ",
+    "section_title": "Standardized AV Packages for Coworking & Managed Offices",
+    "cta_link": "/blog/coworking-managed-office-av-standardization-guide",
+    "cta_text": "Read Coworking AV Guide",
+    "faqs": [
+      {
+        "q": "Can GPSPL standardize AV across multiple coworking pods, boardrooms, and lounge zones?",
+        "a": "Yes. GPSPL provides repeatable BOQ templates for 4-seat BYOD huddle pods, 8-12 seat Teams/Zoom rooms, room schedulers, Cloud CMS reception standees, and multi-zone JBL lounge BGM across Delhi NCR and Pan-India."
+      }
+    ]
+  },
+  {
+    "id": "geo-religious-marble-echo-aeo",
+    "priority": 58,
+    "type": "geo_faq_upgrade",
+    "target_file": "religious-place-av-solutions.html",
+    "intent": "commercial",
+    "keywords": ["temple sound system echo fix Delhi", "gurudwara JBL column speaker", "live darshan LED wall"],
+    "summary": "Add Religious Hall Echo Control & Live Darshan LED AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Prayer Hall Acoustic FAQ",
+    "section_title": "Echo-Free Sound & Live Darshan LED for Religious Venues",
+    "cta_link": "/professional-audio-solutions",
+    "cta_text": "Book Prayer Hall Acoustic Check",
+    "faqs": [
+      {
+        "q": "How do you stop echo in marble temples, gurudwaras, churches, and mosques?",
+        "a": "Steerable JBL column line-array speakers paired with DSP tuning direct sound energy toward seated devotees and away from reflective domes and marble walls, improving speech clarity without excessive volume."
+      }
+    ]
   }
 ]
