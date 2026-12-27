@@ -364,5 +364,96 @@
     "tags": [
       "Procurement and Buying Guides"
     ]
+  },
+  {
+    "slug": "digital-standee-cloud-cms-retail-deployment-guide",
+    "title": "Digital Standee & Cloud CMS Guide for Retail, Gyms & Hotels",
+    "excerpt": "Plan 43-inch to 65-inch floor-standing digital standees: brightness, toughened glass, USB vs Cloud CMS scheduling, and multi-branch rollout in India.",
+    "category": "Digital Signage",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "Digital Signage"
+    ]
+  },
+  {
+    "slug": "delhi-ncr-4-hour-av-sla-preventive-amc-cost-guide",
+    "title": "Enterprise AV AMC & 4-Hour Onsite SLA Planning Guide in Delhi NCR",
+    "excerpt": "How corporate IT and facilities teams in Delhi NCR structure multi-brand AV AMC contracts, preventive maintenance checklists, spare buffers, and 4-hour SLA response.",
+    "category": "Procurement and Buying Guides",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "Procurement and Buying Guides"
+    ]
+  },
+  {
+    "slug": "mall-jewellery-retail-digital-signage-sound-sitc-guide",
+    "title": "Shopping Mall, Jewellery Store & Retail Chain AV SITC Guide",
+    "excerpt": "Plan retail AV SITC for malls, jewellery stores & big chains: 700+ nits displays, Active LED, digital standees, Cloud CMS & JBL PA audio.",
+    "category": "Digital Signage",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "Digital Signage"
+    ]
+  },
+  {
+    "slug": "av-installation-only-engineer-vs-turnkey-sitc-india",
+    "title": "AV Installation-Only & Engineer Support vs Turnkey SITC in India",
+    "excerpt": "Compare AV installation-only & on-site engineer support vs turnkey SITC for Active LED, video walls, JBL sound, TVs, conference rooms & malls.",
+    "category": "AV Integration",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "1 min read",
+    "tags": [
+      "AV Integration"
+    ]
+  },
+  {
+    "slug": "cafe-restaurant-qsr-av-sound-menu-boards-commercial-tv-guide",
+    "title": "Cafe, Restaurant & QSR AV Guide: Sound, Menu Boards & TVs",
+    "excerpt": "Plan cafe, restaurant & QSR AV in India: audio-only JBL speakers, video-only digital menu boards & commercial TVs, or full turnkey AV SITC.",
+    "category": "Hospitality",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "Hospitality"
+    ]
+  },
+  {
+    "slug": "coworking-managed-office-av-standardization-guide",
+    "title": "Coworking & Managed Office AV Standardization Guide for India",
+    "excerpt": "Standardize coworking & managed office AV across Delhi NCR & India: huddle pods, Teams/Zoom rooms, room schedulers, signage & JBL BGM audio.",
+    "category": "Corporate AV",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "1 min read",
+    "tags": [
+      "Corporate AV"
+    ]
+  },
+  {
+    "slug": "banquet-hall-wedding-venue-led-wall-sound-system-guide",
+    "title": "Banquet Hall & Wedding Venue Active LED & Sound System Guide",
+    "excerpt": "Plan turnkey banquet hall & wedding venue AV in Delhi NCR & India: P1.8-P2.5 Active LED walls, JBL line arrays, partition audio & wireless mics.",
+    "category": "Hospitality",
+    "categoryColor": "#b93822",
+    "date": "2026-12-04",
+    "author": "GPSPL Editorial Team",
+    "readTime": "2 min read",
+    "tags": [
+      "Hospitality"
+    ]
   }
 ]
