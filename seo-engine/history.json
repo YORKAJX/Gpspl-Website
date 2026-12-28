@@ -55,7 +55,8 @@
     "geo-video-only-scope-aeo",
     "geo-ptz-camera-aeo",
     "geo-active-led-noida-aeo",
-    "geo-experience-center-aeo"
+    "geo-experience-center-aeo",
+    "geo-newsroom-broadcast-aeo"
   ],
   "runs": [
     {
@@ -540,6 +541,15 @@
       "timestamp_ist": "2026-12-27T09:52:46.051619+05:30",
       "task_id": "geo-experience-center-aeo",
       "target_file": "experience-center-av-solutions.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 90.9,
+      "avg_conversion_score": 95.0
+    },
+    {
+      "date": "2026-12-28",
+      "timestamp_ist": "2026-12-28T09:13:28.609463+05:30",
+      "task_id": "geo-newsroom-broadcast-aeo",
+      "target_file": "newsroom-broadcast-av-solutions.html",
       "status": "SUCCESS",
       "avg_geo_score": 90.9,
       "avg_conversion_score": 95.0
