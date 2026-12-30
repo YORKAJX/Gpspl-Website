@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_pages": 155,
+    "total_pages": 158,
     "broken_links_count": 0,
     "broken_images_count": 0,
     "redirect_links_count": 0,
@@ -216,6 +216,35 @@
       ],
       "schema_valid": true
     },
+    "amusement-theme-park-av-solutions.html": {
+      "rel_path": "amusement-theme-park-av-solutions.html",
+      "title": "Amusement & Theme Park AV, LED & Sound India | GPSPL",
+      "title_len": 52,
+      "title_status": "OK",
+      "desc": "Turnkey AV for amusement parks, theme parks, water parks & FECs in India: IP65 outdoor Active LED, zoned PA sound, wayfinding signage & SITC. Estd. 1997.",
+      "desc_len": 153,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/amusement-theme-park-av-solutions",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "Amusement & Theme Park AV. Built for crowds, sun & weather."
+      ],
+      "h2_count": 5,
+      "h3_count": 7,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
     "audio-technologies.html": {
       "rel_path": "audio-technologies.html",
       "title": "Pro Audio Equipment Supply: Speakers, Microphones & DSP | GPSPL",
@@ -320,7 +349,7 @@
       "h1s": [
         "AV Buying and Integration Guides"
       ],
-      "h2_count": 50,
+      "h2_count": 51,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -646,7 +675,7 @@
       "h1s": [
         "Corporate AV AV Planning Guides"
       ],
-      "h2_count": 8,
+      "h2_count": 9,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -2214,6 +2243,35 @@
       ],
       "h2_count": 9,
       "h3_count": 11,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/turnkey-office-fitout-av-coordination-guide-architects.html": {
+      "rel_path": "blog/turnkey-office-fitout-av-coordination-guide-architects.html",
+      "title": "Turnkey Office Fit-Out AV Coordination Guide for | GPSPL",
+      "title_len": 56,
+      "title_status": "OK",
+      "desc": "Coordinate AV with MEP, false ceiling, lighting & interiors during Delhi NCR office fit-outs: conduits, Active LED load, DSP & handover checklist.",
+      "desc_len": 146,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/turnkey-office-fitout-av-coordination-guide-architects",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Turnkey Office Fit-Out AV Coordination Guide for Architects & D&B"
+      ],
+      "h2_count": 12,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -3835,7 +3893,7 @@
       "robots": "index, follow, max-image-preview:large",
       "robots_status": "OK",
       "h1s": [
-        "Distributing Trusted Technology. Engineering Intelligent Spaces."
+        "Connecting the World Through Innovative Technology."
       ],
       "h2_count": 8,
       "h3_count": 22,
@@ -3878,6 +3936,35 @@
       "schema_types": [
         "Unknown",
         "FAQPage"
+      ],
+      "schema_valid": true
+    },
+    "pmc-architect-av-partner-india.html": {
+      "rel_path": "pmc-architect-av-partner-india.html",
+      "title": "PMC, Architect & Fit-Out AV Partner India | GPSPL",
+      "title_len": 49,
+      "title_status": "OK",
+      "desc": "AV integration partner for PMCs, architects, MEP consultants & D&B firms in India. Tender BOQ, CAD coordination, OEM supply, installation & turnkey SITC.",
+      "desc_len": 153,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/pmc-architect-av-partner-india",
+      "canonical_status": "OK",
+      "robots": "index, follow, max-image-preview:large",
+      "robots_status": "OK",
+      "h1s": [
+        "One Accountable AV Partner for PMCs, Architects & D&B Teams."
+      ],
+      "h2_count": 5,
+      "h3_count": 7,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
       ],
       "schema_valid": true
     },

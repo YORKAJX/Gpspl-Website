@@ -119,3 +119,9 @@
 - **Created:** `reports/45-day-sprint/week-3-review.md` and `reports/45-day-sprint/linkedin-week4.md` (2 organic LinkedIn posts repurposing Blog #7 & Blog #8 with UTM links).
 - **Generated:** `reports/daily/2026-12-30.md` via `tools/daily_seo_engine.py`.
 - **Verified:** All 5 validation gates (`[PASS]`). Flagged `843a93e` and `0fa5c0a` still unpublished on Netlify CDN at `11:48 IST`.
+- **Day 21 Mid-Day Expansion (`our-vision.html` + 2 Flagship Studio Pages):**
+  - Updated `our-vision.html` with Sir's requested Vision (`"Connecting the World Through Innovative Technology."`), Sir's original GPSPL statement (`"Taking Global to the global stage."`), Pan-India Mission, and links to Amusement Parks & PMCs/Architects. Flagged web originality check: phrase is generic across many tech firms (not owned by one AV competitor), whereas `"Taking Global to the global stage."` is original GPSPL branding.
+  - Created `amusement-theme-park-av-solutions.html` (Studio Hero + real GPSPL LED stage photo + 3D multi-zone SVG diagram + `Service`/`BreadcrumbList`/`FAQPage` schemas + Netlify form + 12-link hub).
+  - Created `pmc-architect-av-partner-india.html` (Studio Hero + real GPSPL corporate boardroom photo + 3D coordination workflow SVG diagram + `Service`/`BreadcrumbList`/`FAQPage` schemas + Netlify form + 12-link hub).
+  - Linked both new pages in `index.html` (`#gpspl-home-sector-city-directory`), `sitemap.xml` (`lastmod 2026-12-30`), `llms.txt`, and `llms-full.txt`. Left `digital-standee-supplier-india.html` and `digital-signage-solutions.html` untouched.
+  - Verified all 5 validation gates (`[PASS]`): `158` public pages, `0` broken links/images/titles/metas/H1/schemas, `62` pages / `90` forms `0` issues.
