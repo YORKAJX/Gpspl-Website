@@ -56,7 +56,8 @@
     "geo-ptz-camera-aeo",
     "geo-active-led-noida-aeo",
     "geo-experience-center-aeo",
-    "geo-newsroom-broadcast-aeo"
+    "geo-newsroom-broadcast-aeo",
+    "geo-command-noc-aeo"
   ],
   "runs": [
     {
@@ -552,6 +553,15 @@
       "target_file": "newsroom-broadcast-av-solutions.html",
       "status": "SUCCESS",
       "avg_geo_score": 90.9,
+      "avg_conversion_score": 95.0
+    },
+    {
+      "date": "2026-12-30",
+      "timestamp_ist": "2026-12-30T11:49:58.109374+05:30",
+      "task_id": "geo-command-noc-aeo",
+      "target_file": "command-control-center-av-solutions.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 90.7,
       "avg_conversion_score": 95.0
     }
   ]

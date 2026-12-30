@@ -106,3 +106,16 @@
 - **Generated:** `reports/daily/2026-12-28.md` via `tools/daily_seo_engine.py`.
 - **Verified:** All 5 validation gates (`[PASS]`).
 - **Sellbird Check:** Local dashboard `HTTP 200` (`http://127.0.0.1:5555/`); DB unchanged (`companies=84`, `prospects=84`, `campaigns=82`, `approved=5`, `pending_review=14`, `sent=14`, `cancelled=49`, `conversations=0`).
+- **18:04 IST Live Check:** Confirmed `843a93e` and `0fa5c0a` still pending Netlify publish (`experience-center-av-solutions`, `newsroom-broadcast-av-solutions`, `llms.txt`, `llms-full.txt` serve `843dd61`); action needed in Netlify → Deploys (check `Auto Publishing Locked`). Audited 49-article `catalog.json` for non-cannibalized Blog #8 topic options ahead of Day 20 (`2026-12-29`).
+- **19:55 IST Sellbird Send:** Sent 5 manually approved emails (`info@pcjeweller.com`, `info@groverjewells.com`, `tanishqcare@titan.co.in`, `info@anytimefitness.in`, `business@galebal.com`) via Rediffmail Pro (`global@gpspl.co.in`, CC `karan@gpspl.co.in`, internal notes stripped, opt-out line appended, IMAP `Sent` synced; `sent=19`). User later approved `info@ansainteriors.com` (`approved=1`, `pending_review=13`).
+
+## Day 20 — 2026-12-29
+- No sprint commit executed (host offline/inactive; Blog #8 carried to Day 21).
+
+## Day 21 — 2026-12-30 (Week 3 Review Day)
+- **Restarted Daemons:** Re-registered daily 6:00 PM IST cron (`task-18319`, `MaxIterations=25`) and restarted local Sellbird dashboard (`task-18320`, verified `HTTP 200` on `http://127.0.0.1:5555/`).
+- **Published (Blog #8, 8/15):** `https://gpspl.co.in/blog/turnkey-office-fitout-av-coordination-guide-architects` via `data/editorial/new-guides.json` + `npm run build` + `sitemap.xml` (`121` HTML pages, `116` public).
+- **Executed (`geo-command-noc-aeo`):** Added 24/7 Command & Control Center NOC/SOC AEO/GEO Q&A section, `FAQPage` JSON-LD, and `sitemap.xml` `lastmod` update to `command-control-center-av-solutions.html`.
+- **Created:** `reports/45-day-sprint/week-3-review.md` and `reports/45-day-sprint/linkedin-week4.md` (2 organic LinkedIn posts repurposing Blog #7 & Blog #8 with UTM links).
+- **Generated:** `reports/daily/2026-12-30.md` via `tools/daily_seo_engine.py`.
+- **Verified:** All 5 validation gates (`[PASS]`). Flagged `843a93e` and `0fa5c0a` still unpublished on Netlify CDN at `11:48 IST`.
