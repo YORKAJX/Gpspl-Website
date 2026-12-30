@@ -69,8 +69,8 @@
       "title": "About GPSPL | AV System Integrator & Distributor India",
       "title_len": 54,
       "title_status": "OK",
-      "desc": "About GPSPL (Global Peripheral Solution Pvt. Ltd.). Turnkey AV system integration, technology distribution, and AMC support in Delhi NCR and India.",
-      "desc_len": 147,
+      "desc": "About GPSPL (Global Peripheral Solution Pvt. Ltd., Est. 1997). LG Top Contributor 2026 awardee, Pan-India AV system integrator & distributor in Delhi NCR.",
+      "desc_len": 154,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/about-gpspl",
       "canonical_status": "OK",
@@ -79,8 +79,8 @@
       "h1s": [
         "Built on supply. Proven in the room."
       ],
-      "h2_count": 11,
-      "h3_count": 30,
+      "h2_count": 6,
+      "h3_count": 10,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -89,9 +89,7 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "BreadcrumbList",
-        "FAQPage",
-        "AboutPage"
+        "Unknown"
       ],
       "schema_valid": true
     },
@@ -3592,8 +3590,8 @@
       "h1s": [
         "AV integration. Complete solutions."
       ],
-      "h2_count": 25,
-      "h3_count": 102,
+      "h2_count": 26,
+      "h3_count": 103,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -3882,21 +3880,21 @@
     },
     "our-vision.html": {
       "rel_path": "our-vision.html",
-      "title": "Our Vision | Technology Driven AV & IT | GPSPL",
-      "title_len": 46,
+      "title": "Our Vision | Connecting the World Through Technology | GPSPL",
+      "title_len": 60,
       "title_status": "OK",
-      "desc": "The GPSPL vision is to deliver dependable AV, IT, display and support solutions through innovation, trusted partnerships and long-term customer focus.",
-      "desc_len": 150,
+      "desc": "GPSPL Vision: Connecting the World Through Innovative Technology \u2014 Taking Global to the global stage with a Pan-India AV integration mission since 1997.",
+      "desc_len": 152,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/our-vision",
       "canonical_status": "OK",
       "robots": "index, follow, max-image-preview:large",
       "robots_status": "OK",
       "h1s": [
-        "Connecting the World Through Innovative Technology."
+        "Taking Global to the global stage."
       ],
-      "h2_count": 8,
-      "h3_count": 22,
+      "h2_count": 6,
+      "h3_count": 10,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -3952,10 +3950,10 @@
       "robots": "index, follow, max-image-preview:large",
       "robots_status": "OK",
       "h1s": [
-        "One Accountable AV Partner for PMCs, Architects & D&B Teams."
+        "One AV partner. Built for PMCs & D&B."
       ],
-      "h2_count": 5,
-      "h3_count": 7,
+      "h2_count": 7,
+      "h3_count": 17,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
