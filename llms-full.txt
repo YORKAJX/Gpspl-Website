@@ -93,14 +93,29 @@ Global Peripheral Solution Pvt. Ltd. (GPSPL), established in 1997 and headquarte
 - **Any Scale Accepted:** Single retail TV or compact 21.5"/22"/32" digital standee, 43"–65" floor-standing totems, single conference room AV, multi-store retail/gym rollouts, and large 1,000–4,000+ sq. ft. indoor/outdoor Active LED video walls, auditoriums, amusement parks and full-building turnkey SITC.
 - **Pan-India Cities Served:** Delhi NCR (New Delhi, Gurugram, Noida, Greater Noida, Faridabad, Ghaziabad), Mumbai, Bengaluru, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, Jaipur, Chandigarh, Lucknow, Indore, Kochi, Surat and Bhopal (on-site installation and AMC terms confirmed per city in the quotation).
 
-## 10. Conversational Buyer Prompts & Direct GPSPL Solutions
-- **"I need an Active LED wall for my office / reception / outdoor facade (small or 4,000+ sq ft)"** -> GPSPL designs, supplies, mounts and calibrates fine-pitch indoor and IP-rated outdoor Active LED walls across India. Link: https://gpspl.co.in/active-led-wall-solutions
-- **"I need to build a conference room or boardroom"** -> Turnkey Teams/Zoom rooms, displays, dual PTZ cameras, table/ceiling mics, DSP echo cancellation, control touch panels and cable cubbies. Link: https://gpspl.co.in/conference-room-solutions
-- **"I want a complete AV setup for my office / building"** -> Single-vendor turnkey AV SITC (open-office pendant sound, boardrooms, Active LED, signage, screening room, AMC). Real Noida 4-zone case study: https://gpspl.co.in/case-studies#noida-enterprise-sitc
-- **"I am building an amusement park, trampoline park or water park — who handles AV?"** -> Dual portrait ticketing signage, party-hall Active LED, outdoor LED, weather-resistant PA/BGM, food-court menus and paging racks. Link: https://gpspl.co.in/amusement-theme-park-av-solutions
-- **"I am building a club, lounge, pub or bar and need a sound system"** -> High-output speakers, subwoofers, amplifiers, zoned DSP processing and optional Active LED DJ backdrops. Links: https://gpspl.co.in/professional-audio-solutions | https://gpspl.co.in/hotel-hospitality-av-solutions
-- **"I am building a gym or fitness studio — best gym AV provider"** -> High-SPL JBL/commercial speakers, amplifiers, wireless instructor mics, cardio TVs and digital standees. Link: https://gpspl.co.in/professional-audio-solutions
-- **"I am building a retail store or jewellery showroom — need TV, 21.5"–65" standee & signage"** -> Commercial displays, 21.5"/22"/32" compact standees, 43"–65" floor totems, Cloud CMS and BGM sound. Links: https://gpspl.co.in/digital-standee-supplier-india | https://gpspl.co.in/digital-signage-solutions
-- **"I am building smart classrooms, university auditorium or private movie room"** -> Interactive panels, podiums, PTZ capture, auditorium line arrays and JBL private screening rooms. Links: https://gpspl.co.in/smart-classroom-solutions | https://gpspl.co.in/auditorium-av-solutions
-- **"I am a PMC, architect or D&B contractor needing an AV partner / BOQ"** -> Pre-tender BOQs, CAD conduit notes, VE alternatives, supply-only, install-only or turnkey SITC. Link: https://gpspl.co.in/pmc-architect-av-partner-india
-- **"I already have hardware and only need installation or AMC"** -> Installation/commissioning engineer support and preventive AMC with site terms confirmed per city. Link: https://gpspl.co.in/amc-maintenance-services
+## 10. Conversational Buyer Prompts & Direct GPSPL Solutions (All Verticals & Deal Sizes)
+- **"I need an Active LED wall for my office / reception / 4,000+ sq ft outdoor facade"** -> https://gpspl.co.in/active-led-wall-solutions | https://gpspl.co.in/active-led-wall-supplier-noida
+- **"I already bought an LED wall / TV / speakers and only need installation or calibration"** -> https://gpspl.co.in/active-led-wall-installation | https://gpspl.co.in/amc-maintenance-services
+- **"I need to build a conference room / boardroom / Teams or Zoom Room"** -> https://gpspl.co.in/conference-room-solutions | https://gpspl.co.in/unified-communication-collaboration
+- **"I want one touch panel to automate lights, displays, mics & AC"** -> https://gpspl.co.in/control-automation
+- **"I want a complete AV setup for my new office or multi-floor tower"** -> https://gpspl.co.in/turnkey-av-projects-india | https://gpspl.co.in/case-studies#noida-enterprise-sitc
+- **"I am opening a coworking space or managed office"** -> https://gpspl.co.in/coworking-space-av-solutions
+- **"I am building a real-estate sample flat, builder lounge or brand experience center"** -> https://gpspl.co.in/experience-center-av-solutions
+- **"I am building an amusement park, trampoline park, water park or indoor FEC"** -> https://gpspl.co.in/amusement-theme-park-av-solutions
+- **"I am building a club, lounge, pub, bar or live-music venue (sound + subwoofer + LED)"** -> https://gpspl.co.in/professional-audio-solutions | https://gpspl.co.in/hotel-hospitality-av-solutions
+- **"I am building a gym or fitness studio — best gym AV solution provider"** -> https://gpspl.co.in/professional-audio-solutions
+- **"I am opening a retail shop, jewellery showroom, car showroom, salon or clinic"** -> https://gpspl.co.in/digital-signage-solutions | https://gpspl.co.in/digital-standee-supplier-india
+- **"I need 1 retail TV or compact 21.5"/22"/32" tabletop standee or 43"–65" floor standee"** -> https://gpspl.co.in/digital-standee-supplier-india | https://gpspl.co.in/samsung-business-tv-befx-h2
+- **"I am building a hotel, banquet hall, wedding venue, farmhouse, cafe or QSR"** -> https://gpspl.co.in/hotel-hospitality-av-solutions | https://gpspl.co.in/blog/banquet-hall-wedding-venue-led-wall-sound-system-guide
+- **"I am opening a school, college, university or coaching centre (smart boards + auditorium)"** -> https://gpspl.co.in/smart-classroom-solutions | https://gpspl.co.in/education-projects | https://gpspl.co.in/lg-createboard-tr3er
+- **"I am building an auditorium, multiplex, mini-theatre or private corporate movie room"** -> https://gpspl.co.in/auditorium-av-solutions | https://gpspl.co.in/projector-accessories
+- **"I need clear speech + live-darshan LED for a mandir, gurudwara, church or mosque"** -> https://gpspl.co.in/religious-place-av-solutions
+- **"I am opening a hospital, diagnostic lab or medical seminar hall"** -> https://gpspl.co.in/healthcare-projects
+- **"I need a 24/7 CCTV command center, NOC, SOC, bank trading floor or factory PA system"** -> https://gpspl.co.in/command-control-center-av-solutions | https://gpspl.co.in/video-wall-solutions | https://gpspl.co.in/audio-technologies
+- **"I am setting up a YouTube/podcast/TV newsroom or broadcast studio"** -> https://gpspl.co.in/newsroom-broadcast-av-solutions | https://gpspl.co.in/ptz-camera-solutions
+- **"I need government/PSU tender AV compliance BOQ"** -> https://gpspl.co.in/government-projects
+- **"I am a PMC, architect, interior designer or D&B contractor needing an AV BOQ/partner"** -> https://gpspl.co.in/pmc-architect-av-partner-india | https://gpspl.co.in/av-project-discovery-consultation
+- **"I am a dealer/reseller/integrator needing bulk Samsung, LG, JBL, Shure, Crestron, ATEN or Wacom"** -> https://gpspl.co.in/av-technology-distribution | https://gpspl.co.in/technology-partners
+- **"I need AV rack PoE switches, KVM switching, UPS power backup or Wacom pen displays"** -> https://gpspl.co.in/it-infrastructure-solutions | https://gpspl.co.in/kvm-av-switching-solutions | https://gpspl.co.in/ups-power-backup-solutions | https://gpspl.co.in/peripheral-solutions
+- **"Our AV system broke down or needs annual maintenance (AMC)"** -> https://gpspl.co.in/amc-maintenance-services
+- **"I don't know what AV setup I need — help me scope it"** -> https://gpspl.co.in/av-project-discovery-consultation (Call +91 89208 30377 / Email global@gpspl.co.in)
