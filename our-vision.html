@@ -64,7 +64,7 @@
   .vs-step h3 { margin: 6px 0 4px; font-size: 1rem; color: #161817; font-weight: 800; }
   .vs-award-strip { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 28px; align-items: center; background: #ffffff; border: 1px solid #e3ded6; border-radius: 14px; padding: 22px; }
   @media (max-width: 720px) { .vs-award-strip { grid-template-columns: 1fr; } }
-  .vs-award-strip img { width: 100%; height: auto; aspect-ratio: 1194 / 1317; object-fit: cover; object-position: center 15%; border-radius: 10px; display: block; }
+  .vs-award-strip img { width: 100%; height: auto !important; max-height: 360px; aspect-ratio: 1194 / 1317; object-fit: contain; background: #110d0b; border-radius: 10px; display: block; }
   .vs-card-side { background: #161817; border: 1px solid #353a37; border-radius: 12px; padding: 24px; color: #fff; display: grid; gap: 16px; }
   .vs-side-tag { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.14em; color: #d96538; text-transform: uppercase; }
   .vs-side-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; border-top: 1px solid #353a37; padding-top: 16px; }
