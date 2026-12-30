@@ -119,7 +119,8 @@
       "og_status": "OK",
       "schema_types": [
         "Unknown",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -180,7 +181,8 @@
       "og_status": "OK",
       "schema_types": [
         "Unknown",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -299,7 +301,8 @@
       "og_status": "OK",
       "schema_types": [
         "Unknown",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -387,7 +390,8 @@
       "og_status": "OK",
       "schema_types": [
         "Service",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -396,8 +400,8 @@
       "title": "AV System Integrator Bangalore | Boardrooms & LED | GPSPL",
       "title_len": 57,
       "title_status": "OK",
-      "desc": "Leading AV system integrator in Bangalore. Turnkey boardrooms, fine-pitch active LED walls, and auditorium audio for tech campuses. Request an OEM quote from GPSPL.",
-      "desc_len": 164,
+      "desc": "AV system integrator in Bengaluru for boardrooms, Active LED walls & auditorium sound. Supply, install & turnkey SITC by GPSPL. Call +91 89208 30377.",
+      "desc_len": 149,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/av-system-integrator-bangalore",
       "canonical_status": "OK",
@@ -417,7 +421,8 @@
       "og_status": "OK",
       "schema_types": [
         "Unknown",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -477,7 +482,8 @@
       "og_status": "OK",
       "schema_types": [
         "Unknown",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -486,8 +492,8 @@
       "title": "AV System Integrator Hyderabad | Active LED & AV | GPSPL",
       "title_len": 56,
       "title_status": "OK",
-      "desc": "Top AV system integrator in Hyderabad. Turnkey boardroom AV, active LED walls, and conference systems for HITEC City enterprises. Contact GPSPL for direct OEM BOQ.",
-      "desc_len": 163,
+      "desc": "AV system integrator in Hyderabad & HITEC City: boardrooms, Active LED walls & pro audio SITC from GPSPL (Est. 1997). Call +91 89208 30377.",
+      "desc_len": 139,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/av-system-integrator-hyderabad",
       "canonical_status": "OK",
@@ -507,7 +513,8 @@
       "og_status": "OK",
       "schema_types": [
         "Unknown",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -516,8 +523,8 @@
       "title": "AV System Integrator Mumbai | Active LED & AV | GPSPL",
       "title_len": 53,
       "title_status": "OK",
-      "desc": "Premier AV system integrator in Mumbai. Turnkey corporate boardrooms, active LED walls, and studio setups for BKC enterprises. Contact GPSPL for wholesale pricing.",
-      "desc_len": 163,
+      "desc": "AV system integrator in Mumbai & BKC: corporate boardrooms, Active LED walls & studio AV SITC from GPSPL (Est. 1997). Call +91 89208 30377.",
+      "desc_len": 139,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/av-system-integrator-mumbai",
       "canonical_status": "OK",
@@ -537,7 +544,8 @@
       "og_status": "OK",
       "schema_types": [
         "Unknown",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -566,7 +574,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -596,7 +605,8 @@
       "og_status": "OK",
       "schema_types": [
         "Service",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -3119,7 +3129,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -3239,7 +3250,8 @@
       "og_status": "OK",
       "schema_types": [
         "Service",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -3300,7 +3312,8 @@
       "og_status": "OK",
       "schema_types": [
         "Service",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -3853,8 +3866,8 @@
       "title": "Newsroom & Broadcast Studio AV Integration | GPSPL",
       "title_len": 50,
       "title_status": "OK",
-      "desc": "Plan newsroom displays, studio audio, cameras, lighting and control-room AV with GPSPL. Share your production workflow for a scoped supply and integration quotation.",
-      "desc_len": 165,
+      "desc": "Newsroom & broadcast studio AV integration in India: curved Active LED walls, cameras, audio & control rooms from GPSPL. Call +91 89208 30377.",
+      "desc_len": 142,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/newsroom-broadcast-av-solutions",
       "canonical_status": "OK",
@@ -3874,7 +3887,8 @@
       "og_status": "OK",
       "schema_types": [
         "Service",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -3912,8 +3926,8 @@
       "title": "Creative & Business Peripherals Delhi NCR | GPSPL",
       "title_len": 49,
       "title_status": "OK",
-      "desc": "Discuss creative displays, input devices and business peripherals for studios, education and offices. Request model-specific supply pricing in Delhi NCR and India.",
-      "desc_len": 163,
+      "desc": "Wacom creative displays, input devices & business peripherals for studios, education & offices. Supply & bulk quotes from GPSPL.",
+      "desc_len": 128,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/peripheral-solutions",
       "canonical_status": "OK",
@@ -4141,7 +4155,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -4171,7 +4186,8 @@
       "og_status": "OK",
       "schema_types": [
         "Service",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -4318,7 +4334,8 @@
       "og_status": "OK",
       "schema_types": [
         "Product",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -4348,7 +4365,8 @@
       "og_status": "OK",
       "schema_types": [
         "Product",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -4379,7 +4397,8 @@
       "schema_types": [
         "WebPage",
         "FAQPage",
-        "Service"
+        "Service",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -4556,7 +4575,8 @@
       "lazy_hero_count": 0,
       "og_status": "OK",
       "schema_types": [
-        "Unknown"
+        "Unknown",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     },
@@ -4595,8 +4615,8 @@
       "title": "UPS & Power Backup Supply Delhi NCR, India | GPSPL",
       "title_len": 50,
       "title_status": "OK",
-      "desc": "Discuss UPS capacity, runtime and power backup for AV, IT and control rooms. Share your load, site and quantity for supply or installation in Delhi NCR and India.",
-      "desc_len": 162,
+      "desc": "Commercial UPS & power backup sizing for AV racks, boardrooms & control rooms in Delhi NCR & India. Request a quote from GPSPL.",
+      "desc_len": 127,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/ups-power-backup-solutions",
       "canonical_status": "OK",
@@ -4677,7 +4697,8 @@
       "og_status": "OK",
       "schema_types": [
         "Unknown",
-        "FAQPage"
+        "FAQPage",
+        "BreadcrumbList"
       ],
       "schema_valid": true
     }
