@@ -68,6 +68,7 @@ GPSPL serves **end-clients (small single-room setups to high-budget complete bui
 - [AV System Integrator Delhi NCR](https://gpspl.co.in/av-system-integrator-delhi-ncr) | [Gurugram](https://gpspl.co.in/av-system-integrator-gurgaon) | [Noida](https://gpspl.co.in/av-system-integrator-noida) | [Mumbai](https://gpspl.co.in/av-system-integrator-mumbai) | [Bengaluru](https://gpspl.co.in/av-system-integrator-bangalore) | [Hyderabad](https://gpspl.co.in/av-system-integrator-hyderabad)
 
 ## Detailed Knowledge & Discovery
+- [Noida Complete Office Multi-Brand AV SITC Case Study](https://gpspl.co.in/case-studies#noida-enterprise-sitc): Real 4-zone Noida corporate installation combining open-office pendant ceiling sound, U-shaped boardroom VC/PTZ/table mics, indoor Active LED wall with JBL speakers & subwoofer, and private corporate movie room.
 - [Full Knowledge Base (llms-full.txt)](https://gpspl.co.in/llms-full.txt)
 - [Technology & OEM Partners](https://gpspl.co.in/technology-partners)
 - [AV Buying & Integration Guides](https://gpspl.co.in/av-guides)
