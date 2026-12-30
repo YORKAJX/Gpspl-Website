@@ -20,11 +20,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=20260925-fix2">
 <link rel="stylesheet" href="css/home-hero-fix.css?v=20260930-v7">
-<link rel="stylesheet" href="css/studio-experience.css?v=20260930-v7">
+<link rel="stylesheet" href="css/studio-experience.css?v=20261230-mobile-footer">
 <link rel="stylesheet" href="css/vertical-enquiry.css?v=20261110-2">
 <link rel="stylesheet" href="css/cookie-consent.css?v=20260925-fix2">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 <style>
+  html, body { overflow-x: clip; }
   body { background: #faf8f5; color: #191b1a; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
   .ap-btn-mail { background: #ffffff; color: #161817; border: 1.5px solid #e3ded6; padding: 12px 18px; border-radius: 6px; font-weight: 700; font-size: 0.88rem; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: border-color 0.2s ease; }
   .ap-btn-mail:hover { border-color: #d96538; color: #d96538; }
@@ -34,11 +35,12 @@
   .ap-btn-call:hover { background: #d96538; border-color: #d96538; }
   .ap-btn-call i { color: #d96538; }
   .ap-btn-call:hover i { color: #ffffff; }
-  .ap-stage-img { width: 100%; height: 240px; object-fit: cover; object-position: center; display: block; border-radius: 8px; }
-  .ap-waveform-badge { display: inline-flex; align-items: center; gap: 8px; border: 1px solid #424744; border-radius: 6px; padding: 5px 10px; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; color: #e3ded6; }
-  .ap-readout-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 18px; padding: 14px 0 6px; border-top: 1px solid #353a37; }
+  .studio-signal-board .signal-board-top { gap: 12px !important; flex-wrap: nowrap !important; align-items: flex-start !important; }
+  .studio-signal-board .signal-top-left { display: flex !important; flex-direction: column !important; align-items: flex-start !important; gap: 4px !important; min-width: 0 !important; }
+  .ap-waveform-badge { display: inline-flex; align-items: center; gap: 8px; border: 1px solid #424744; border-radius: 6px; padding: 5px 10px; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; color: #e3ded6; white-space: nowrap; flex-shrink: 0; }
+  .ap-readout-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 18px; padding: 14px 0 4px; border-top: 1px solid #353a37; }
   .ap-readout-spec span { display: block; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #9ea3a0; margin-bottom: 3px; }
-  .ap-readout-spec strong { display: block; font-size: 0.84rem; font-weight: 700; color: #ffffff; line-height: 1.35; }
+  .ap-readout-spec strong { display: block; font-size: 0.84rem; font-weight: 700; color: #ffffff; line-height: 1.35; min-height: 2.7em; }
   .ap-card-actions { display: grid; grid-template-columns: 1.35fr 1fr; gap: 10px; padding: 4px 0 0; }
   @media (max-width: 480px) { .ap-card-actions { grid-template-columns: 1fr; } }
   .ap-card-btn-orange { background: #d96538; color: #ffffff; text-align: center; padding: 12px 14px; border-radius: 6px; font-weight: 800; font-size: 0.86rem; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
@@ -103,6 +105,27 @@
   .vertical-enquiry-actions .btn-primary, .vertical-enquiry-form button[type="submit"] { background: #d96538 !important; border-color: #d96538 !important; color: #ffffff !important; border-radius: 6px !important; }
   .vertical-enquiry-actions .btn-primary:hover, .vertical-enquiry-form button[type="submit"]:hover { background: #c25327 !important; border-color: #c25327 !important; }
   .vertical-enquiry-actions .btn-secondary { background: #161817 !important; border-color: #161817 !important; color: #ffffff !important; border-radius: 6px !important; }
+  .vertical-enquiry-form input:focus, .vertical-enquiry-form textarea:focus, .vertical-enquiry-form select:focus { outline: 2px solid #d96538 !important; border-color: #d96538 !important; }
+  /* Clean legal links & non-overlapping floating controls */
+  footer#contact .copyright-section a, footer#contact .footer-legal a { white-space: nowrap !important; }
+  footer#contact .footer-legal, footer#contact .copyright-links { display: flex !important; flex-wrap: wrap !important; justify-content: center !important; gap: 6px 14px !important; }
+  .gpspl-cookie-banner { bottom: 86px !important; left: 16px !important; right: 16px !important; max-width: 440px !important; border-left: 4px solid #d96538 !important; background: rgba(22, 24, 23, 0.97) !important; border-top-color: rgba(217, 101, 56, 0.35) !important; z-index: 999998 !important; }
+  .studio-hero-section { padding-bottom: 56px !important; }
+  @media (max-width: 768px) {
+    .studio-hero-grid { width: min(calc(100% - 28px), 1340px) !important; grid-template-columns: minmax(0, 1fr) !important; gap: 28px !important; }
+    .studio-signal-board { padding: 16px !important; border-radius: 12px !important; }
+    .studio-signal-board .signal-tabs { display: flex !important; flex-wrap: wrap !important; gap: 6px !important; }
+    .studio-signal-board .signal-tab-btn { flex: 1 1 30% !important; min-width: 82px !important; padding: 8px 6px !important; font-size: 0.74rem !important; }
+    .studio-actions-row { gap: 10px !important; }
+    .floating-contact-cluster { bottom: 72px !important; right: 14px !important; }
+    .floating-whatsapp { height: 46px !important; padding: 0 14px !important; font-size: 0.82rem !important; }
+    footer#contact .copyright-section { padding-bottom: 132px !important; }
+  }
+  @media (max-width: 480px) {
+    .ap-btn-call, .btn-studio-primary, .btn-studio-wa-fast, .ap-btn-mail { width: 100%; justify-content: center; box-sizing: border-box; }
+    .btn-studio-explore { padding: 6px 2px !important; }
+    .ap-quick-bar { padding: 14px 16px; }
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -453,7 +476,7 @@
       pill: "Portrait Signage • Recharge Plans • CMS",
       kicker: "RECEPTION & TICKETING",
       title: "Dual Pricing & Combo Signage Walls",
-      s1: '43"–55" Portrait Commercial Panels',
+      s1: '43"–55" Commercial Panels',
       s2: "USB Auto-Loop / Cloud CMS",
       s3: "Ticket Desks, Entry, Food Courts",
       s4: "Supply, Install or Full SITC"
@@ -477,7 +500,7 @@
       pill: "High-SPL PA • DSP Matrix • Paging Mic",
       kicker: "TRAMPOLINE & PLAY ARENA",
       title: "High-Wall Arena Sound & Paging",
-      s1: "Wall-Mounted Commercial Speakers",
+      s1: "Wall-Mount PA Speakers",
       s2: "Independent Zone Volume & DSP",
       s3: "Jump Courts, Foam Pits & Queues",
       s4: "Priority Safety Announcements"
@@ -499,7 +522,7 @@
       pill: "Calibrated Colour • Wide Viewing Angle",
       kicker: "LIVE EVENT BACKDROP",
       title: "Bright, Even LED Under Venue Lights",
-      s1: "3840Hz+ Camera-Friendly Refresh",
+      s1: "3840Hz+ Camera-Safe Refresh",
       s2: "Dedicated Steel Structure & UPS",
       s3: "Live Shows & Group Photography",
       s4: "AMC & Local Service Support"

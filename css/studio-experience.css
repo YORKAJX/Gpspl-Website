@@ -4173,6 +4173,23 @@ body:not(.gpspl-classic-mode) .contact-wrapper {
     align-items: start;
 }
 
+body:not(.gpspl-classic-mode) .contact-wrapper > * {
+    min-width: 0;
+    max-width: 100%;
+}
+
+@media (max-width: 900px) {
+    body:not(.gpspl-classic-mode) .contact-wrapper {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 32px !important;
+    }
+    body:not(.gpspl-classic-mode) .contact-form-box {
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+    }
+}
+
 body:not(.gpspl-classic-mode) .contact-info-box .section-title-left h2 {
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-size: clamp(2rem, 3.2vw, 2.75rem);
