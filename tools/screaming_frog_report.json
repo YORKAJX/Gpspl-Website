@@ -221,18 +221,18 @@
       "title": "Amusement & Theme Park AV, LED & Sound India | GPSPL",
       "title_len": 52,
       "title_status": "OK",
-      "desc": "Turnkey AV for amusement parks, theme parks, water parks & FECs in India: IP65 outdoor Active LED, zoned PA sound, wayfinding signage & SITC. Estd. 1997.",
-      "desc_len": 153,
+      "desc": "Turnkey AV for amusement parks, theme parks, water parks & FECs in India: outdoor & indoor Active LED, zoned PA sound, ticketing signage & SITC.",
+      "desc_len": 144,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/amusement-theme-park-av-solutions",
       "canonical_status": "OK",
       "robots": "index, follow, max-image-preview:large",
       "robots_status": "OK",
       "h1s": [
-        "Amusement & Theme Park AV. Built for crowds, sun & weather."
+        "Amusement park AV. Built for real venues."
       ],
-      "h2_count": 5,
-      "h3_count": 7,
+      "h2_count": 7,
+      "h3_count": 16,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
