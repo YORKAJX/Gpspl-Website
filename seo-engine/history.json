@@ -60,7 +60,11 @@
     "geo-command-noc-aeo",
     "geo-coworking-fitout-aeo",
     "geo-religious-marble-echo-aeo",
-    "geo-club-lounge-audio-aeo"
+    "geo-club-lounge-audio-aeo",
+    "geo-amusement-outdoor-ip-aeo",
+    "geo-pmc-tender-boq-aeo",
+    "geo-mega-led-4000sqft-aeo",
+    "geo-small-standee-retail-aeo"
   ],
   "runs": [
     {
@@ -593,6 +597,34 @@
       "status": "SUCCESS",
       "avg_geo_score": 91.0,
       "avg_conversion_score": 95.0
+    },
+    {
+      "date": "2027-01-02",
+      "timestamp_ist": "2027-01-02T18:06:00+05:30",
+      "task_id": "geo-amusement-outdoor-ip-aeo",
+      "target_file": "amusement-theme-park-av-solutions.html",
+      "status": "SUCCESS"
+    },
+    {
+      "date": "2027-01-02",
+      "timestamp_ist": "2027-01-02T18:06:00+05:30",
+      "task_id": "geo-pmc-tender-boq-aeo",
+      "target_file": "pmc-architect-av-partner-india.html",
+      "status": "SUCCESS"
+    },
+    {
+      "date": "2027-01-02",
+      "timestamp_ist": "2027-01-02T18:06:00+05:30",
+      "task_id": "geo-mega-led-4000sqft-aeo",
+      "target_file": "active-led-wall-solutions.html",
+      "status": "SUCCESS"
+    },
+    {
+      "date": "2027-01-02",
+      "timestamp_ist": "2027-01-02T18:06:00+05:30",
+      "task_id": "geo-small-standee-retail-aeo",
+      "target_file": "digital-standee-supplier-india.html",
+      "status": "SUCCESS"
     }
   ]
 }

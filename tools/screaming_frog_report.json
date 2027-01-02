@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_pages": 158,
+    "total_pages": 159,
     "broken_links_count": 0,
     "broken_images_count": 0,
     "redirect_links_count": 0,
@@ -139,7 +139,7 @@
       "h1s": [
         "Active LED Video Walls in Delhi NCR. Engineered for zero downtime."
       ],
-      "h2_count": 27,
+      "h2_count": 28,
       "h3_count": 41,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -350,7 +350,7 @@
       "h1s": [
         "AV Buying and Integration Guides"
       ],
-      "h2_count": 51,
+      "h2_count": 52,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -625,7 +625,7 @@
       "h1s": [
         "AV Integration AV Planning Guides"
       ],
-      "h2_count": 4,
+      "h2_count": 5,
       "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
@@ -1004,6 +1004,35 @@
       ],
       "h2_count": 9,
       "h3_count": 4,
+      "h1_status": "OK",
+      "broken_internal_links": [],
+      "redirect_links": [],
+      "missing_alt_count": 0,
+      "missing_dim_count": 0,
+      "lazy_hero_count": 0,
+      "og_status": "OK",
+      "schema_types": [
+        "Unknown"
+      ],
+      "schema_valid": true
+    },
+    "blog/amusement-trampoline-park-av-led-ticketing-signage-guide.html": {
+      "rel_path": "blog/amusement-trampoline-park-av-led-ticketing-signage-guide.html",
+      "title": "Amusement Park, Trampoline Park & FEC AV, LED & | GPSPL",
+      "title_len": 55,
+      "title_status": "OK",
+      "desc": "Plan amusement park, trampoline park, water park & FEC AV in India: ticketing signage, party-hall Active LED, arena PA audio & AMC checklist.",
+      "desc_len": 141,
+      "desc_status": "OK",
+      "canonical": "https://gpspl.co.in/blog/amusement-trampoline-park-av-led-ticketing-signage-guide",
+      "canonical_status": "OK",
+      "robots": "index, follow",
+      "robots_status": "OK",
+      "h1s": [
+        "Amusement Park, Trampoline Park & FEC AV, LED & Signage Guide"
+      ],
+      "h2_count": 12,
+      "h3_count": 5,
       "h1_status": "OK",
       "broken_internal_links": [],
       "redirect_links": [],
@@ -3653,8 +3682,8 @@
       "title": "Interactive Flat Panels & 4K Smart Boards India | GPSPL",
       "title_len": 55,
       "title_status": "OK",
-      "desc": "Authorized interactive flat panel supplier in Delhi NCR & India. 65\"-98\" 4K smart boards (LG CreateBoard, Samsung WAC) with installation: +91 89208 30377.",
-      "desc_len": 154,
+      "desc": "65\"-98\" 4K interactive flat panels & smart boards (LG CreateBoard, Samsung WAC) with installation across Delhi NCR & India. Call +91 89208 30377.",
+      "desc_len": 145,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/interactive-display-solutions",
       "canonical_status": "OK",
@@ -4407,8 +4436,8 @@
       "title": "Digital & Smart Classroom AV Solutions India (SITC) | GPSPL",
       "title_len": 59,
       "title_status": "OK",
-      "desc": "Digital classroom AV solution & smart classroom SITC for schools & colleges. 65\"/75\"/86\" LG CreateBoard, cameras, audio & onsite AMC coverage: +91 89208 30377.",
-      "desc_len": 159,
+      "desc": "Digital & smart classroom AV SITC for schools & colleges in India. 65\"/75\"/86\" LG CreateBoard, cameras, audio & AMC. Call +91 89208 30377.",
+      "desc_len": 138,
       "desc_status": "OK",
       "canonical": "https://gpspl.co.in/smart-classroom-solutions",
       "canonical_status": "OK",
