@@ -59,7 +59,8 @@
     "geo-newsroom-broadcast-aeo",
     "geo-command-noc-aeo",
     "geo-coworking-fitout-aeo",
-    "geo-religious-marble-echo-aeo"
+    "geo-religious-marble-echo-aeo",
+    "geo-club-lounge-audio-aeo"
   ],
   "runs": [
     {
@@ -582,6 +583,15 @@
       "target_file": "religious-place-av-solutions.html",
       "status": "SUCCESS",
       "avg_geo_score": 91.1,
+      "avg_conversion_score": 95.0
+    },
+    {
+      "date": "2027-01-02",
+      "timestamp_ist": "2027-01-02T10:16:49.575354+05:30",
+      "task_id": "geo-club-lounge-audio-aeo",
+      "target_file": "professional-audio-solutions.html",
+      "status": "SUCCESS",
+      "avg_geo_score": 91.0,
       "avg_conversion_score": 95.0
     }
   ]

@@ -5,7 +5,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "control-automation.html",
     "intent": "commercial",
-    "keywords": ["boardroom automation", "AV control systems", "how do room scheduling systems work"],
+    "keywords": [
+      "boardroom automation",
+      "AV control systems",
+      "how do room scheduling systems work"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD answering how room scheduling systems and Crestron/AMX boardroom automation work, plus internal links to Conference Room Solutions and Contact.",
     "section_kicker": "Buyer Engineering Q&A",
     "section_title": "Boardroom Automation & Room Scheduling Questions Answered",
@@ -32,7 +36,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "digital-signage-solutions.html",
     "intent": "commercial",
-    "keywords": ["digital signage solutions", "Samsung professional displays", "difference between digital signage and LED video walls"],
+    "keywords": [
+      "digital signage solutions",
+      "Samsung professional displays",
+      "difference between digital signage and LED video walls"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD comparing commercial digital signage displays vs Active LED video walls, plus CMS & Samsung/LG commercial display guidance.",
     "section_kicker": "Display Selection Guide",
     "section_title": "Digital Signage & Commercial Display Buyer Questions",
@@ -59,7 +67,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "active-led-wall-solutions.html",
     "intent": "commercial",
-    "keywords": ["active LED video wall India", "LED video wall with controller", "fine pitch LED display Delhi NCR"],
+    "keywords": [
+      "active LED video wall India",
+      "LED video wall with controller",
+      "fine pitch LED display Delhi NCR"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD covering pixel pitch selection, NovaStar 4K controller redundancy, and site readiness requirements.",
     "section_kicker": "Active LED Engineering FAQ",
     "section_title": "Active LED Video Wall & Controller Questions Answered",
@@ -86,7 +98,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "audio-visual-integration.html",
     "intent": "commercial",
-    "keywords": ["AV integration company Delhi NCR", "corporate boardroom AV project", "turnkey AV system integrator"],
+    "keywords": [
+      "AV integration company Delhi NCR",
+      "corporate boardroom AV project",
+      "turnkey AV system integrator"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD answering how to evaluate a corporate AV system integrator and what turnkey project delivery includes.",
     "section_kicker": "Turnkey Integration FAQ",
     "section_title": "Corporate AV Integration Questions Answered",
@@ -113,7 +129,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "amc-maintenance-services.html",
     "intent": "commercial",
-    "keywords": ["AV AMC services Delhi NCR", "audio visual annual maintenance contract", "4-hour AV SLA"],
+    "keywords": [
+      "AV AMC services Delhi NCR",
+      "audio visual annual maintenance contract",
+      "4-hour AV SLA"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD explaining multi-brand AV AMC coverage, preventive maintenance, and 4-hour NCR SLA.",
     "section_kicker": "AMC & SLA Insights",
     "section_title": "Enterprise AV AMC & Maintenance Questions Answered",
@@ -140,7 +160,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "religious-place-av-solutions.html",
     "intent": "commercial",
-    "keywords": ["religious institution AV systems", "temple sound system acoustic tuning", "worship hall LED screen"],
+    "keywords": [
+      "religious institution AV systems",
+      "temple sound system acoustic tuning",
+      "worship hall LED screen"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD addressing reverberation control, column array speakers, and outdoor/indoor LED displays for temples and worship halls.",
     "section_kicker": "Worship & Assembly AV FAQ",
     "section_title": "Religious Institution AV & Acoustic Questions Answered",
@@ -167,7 +191,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "healthcare-projects.html",
     "intent": "commercial",
-    "keywords": ["healthcare AV integration", "hospital OT video streaming", "telemedicine AV India"],
+    "keywords": [
+      "healthcare AV integration",
+      "hospital OT video streaming",
+      "telemedicine AV India"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD covering low-latency OT video routing, CME auditoriums, and OPD digital signage.",
     "section_kicker": "Healthcare AV FAQ",
     "section_title": "Hospital & Healthcare AV Integration Questions Answered",
@@ -190,7 +218,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "faq.html",
     "intent": "informational",
-    "keywords": ["GPSPL FAQ", "AV system integrator questions", "conference room AV cost factors"],
+    "keywords": [
+      "GPSPL FAQ",
+      "AV system integrator questions",
+      "conference room AV cost factors"
+    ],
     "summary": "Add FAQPage JSON-LD structured data to faq.html covering the core buyer questions for AI search and Google rich results.",
     "section_kicker": "Verified Buyer Answers",
     "section_title": "Key Enterprise AV Questions at a Glance",
@@ -217,7 +249,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "smart-classroom-solutions.html",
     "intent": "commercial",
-    "keywords": ["smart classroom solutions India", "interactive flat panel display", "classroom AV solutions Delhi NCR"],
+    "keywords": [
+      "smart classroom solutions India",
+      "interactive flat panel display",
+      "classroom AV solutions Delhi NCR"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD covering IFPD sizing (65/75/86 inch), Google EDLA panels, digital podiums, and 4-hour campus SLA.",
     "section_kicker": "Education AV Buyer FAQ",
     "section_title": "Smart Classroom & Interactive Display Questions Answered",
@@ -240,7 +276,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "professional-audio-solutions.html",
     "intent": "commercial",
-    "keywords": ["professional audio systems India", "auditorium sound system", "line array speaker installation Delhi NCR"],
+    "keywords": [
+      "professional audio systems India",
+      "auditorium sound system",
+      "line array speaker installation Delhi NCR"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD covering line array engineering, RT60 acoustic treatment, and Dante DSP tuning.",
     "section_kicker": "Pro Audio Engineering FAQ",
     "section_title": "Professional Sound & Auditorium Audio Questions Answered",
@@ -263,7 +303,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "unified-communication-collaboration.html",
     "intent": "commercial",
-    "keywords": ["video conferencing solutions", "Microsoft Teams Rooms India", "Zoom Rooms integrator Delhi NCR"],
+    "keywords": [
+      "video conferencing solutions",
+      "Microsoft Teams Rooms India",
+      "Zoom Rooms integrator Delhi NCR"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD covering Microsoft Teams Rooms vs Zoom Rooms vs BYOD and ceiling microphone acoustics.",
     "section_kicker": "Unified Communications FAQ",
     "section_title": "Video Conferencing & Hybrid Collaboration Questions Answered",
@@ -286,7 +330,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "corporate-projects.html",
     "intent": "commercial",
-    "keywords": ["corporate AV projects Delhi NCR", "office boardroom AV fitout", "enterprise AV integrator"],
+    "keywords": [
+      "corporate AV projects Delhi NCR",
+      "office boardroom AV fitout",
+      "enterprise AV integrator"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD for corporate office AV fitouts, multi-room standardization, and SLA support.",
     "section_kicker": "Enterprise Fitout FAQ",
     "section_title": "Corporate Office AV Project Questions Answered",
@@ -309,7 +357,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "education-projects.html",
     "intent": "commercial",
-    "keywords": ["university AV projects", "campus smart classroom rollout", "college auditorium AV"],
+    "keywords": [
+      "university AV projects",
+      "campus smart classroom rollout",
+      "college auditorium AV"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD for university and K-12 campus-wide AV deployments.",
     "section_kicker": "Campus Infrastructure FAQ",
     "section_title": "University & School AV Project Questions Answered",
@@ -332,7 +384,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "government-projects.html",
     "intent": "commercial",
-    "keywords": ["government AV integration", "PSU command center video wall", "GeM AV system integrator"],
+    "keywords": [
+      "government AV integration",
+      "PSU command center video wall",
+      "GeM AV system integrator"
+    ],
     "summary": "Add GEO Q&A section and FAQPage JSON-LD for PSU command centers, ministry conference halls, and compliant OEM procurement.",
     "section_kicker": "Public Sector & PSU FAQ",
     "section_title": "Government & PSU AV Procurement Questions Answered",
@@ -355,7 +411,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "index.html",
     "intent": "commercial",
-    "keywords": ["AV system integrator Delhi NCR", "audio visual solutions India", "authorized AV distributor Nehru Place"],
+    "keywords": [
+      "AV system integrator Delhi NCR",
+      "audio visual solutions India",
+      "authorized AV distributor Nehru Place"
+    ],
     "summary": "Add homepage GEO Q&A and FAQPage JSON-LD covering end-client turnkey integration, B2B dealer wholesale supply, authorized OEMs, and Delhi NCR 4-hour SLA.",
     "section_kicker": "Enterprise & Dealer FAQ",
     "section_title": "Why End-Clients, Dealers & Consultants Choose GPSPL",
@@ -382,7 +442,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "technology-partners.html",
     "intent": "commercial",
-    "keywords": ["authorized AV distributor India", "Samsung LG commercial display dealer", "Crestron Shure JBL wholesale supplier"],
+    "keywords": [
+      "authorized AV distributor India",
+      "Samsung LG commercial display dealer",
+      "Crestron Shure JBL wholesale supplier"
+    ],
     "summary": "Add Dealer & OEM Distribution FAQ + FAQPage JSON-LD for B2B dealers, consultants, and corporate procurement teams.",
     "section_kicker": "OEM Distribution & Dealer Desk",
     "section_title": "Authorized Brand Distribution & Dealer Sourcing FAQ",
@@ -405,7 +469,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "interactive-display-solutions.html",
     "intent": "commercial",
-    "keywords": ["interactive flat panel display India", "LG CreateBoard supplier", "Samsung WAC interactive display"],
+    "keywords": [
+      "interactive flat panel display India",
+      "LG CreateBoard supplier",
+      "Samsung WAC interactive display"
+    ],
     "summary": "Add Interactive Flat Panel GEO Q&A + FAQPage JSON-LD for 65/75/86 inch 4K touch displays.",
     "section_kicker": "Interactive Display FAQ",
     "section_title": "4K Interactive Flat Panel (IFPD) Buyer Questions",
@@ -428,7 +496,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "video-wall-solutions.html",
     "intent": "commercial",
-    "keywords": ["video wall solutions India", "LCD video wall vs LED video wall", "narrow bezel video wall"],
+    "keywords": [
+      "video wall solutions India",
+      "LCD video wall vs LED video wall",
+      "narrow bezel video wall"
+    ],
     "summary": "Add Video Wall GEO Q&A + FAQPage JSON-LD comparing ultra-narrow-bezel LCD video walls vs Active LED.",
     "section_kicker": "Video Wall Architecture FAQ",
     "section_title": "Commercial Video Wall Buyer Questions Answered",
@@ -451,7 +523,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "digital-standee-supplier-india.html",
     "intent": "commercial",
-    "keywords": ["digital standee supplier India", "floor standing digital kiosk", "commercial signage standee Delhi"],
+    "keywords": [
+      "digital standee supplier India",
+      "floor standing digital kiosk",
+      "commercial signage standee Delhi"
+    ],
     "summary": "Add Digital Standee & Kiosk GEO Q&A + FAQPage JSON-LD for retail, hospital, hotel, and corporate lobbies.",
     "section_kicker": "Digital Standee FAQ",
     "section_title": "Commercial Digital Standee & Kiosk Questions",
@@ -474,7 +550,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "active-led-wall-installation.html",
     "intent": "commercial",
-    "keywords": ["active LED wall installation Delhi NCR", "LED video wall commissioning", "NovaStar calibration"],
+    "keywords": [
+      "active LED wall installation Delhi NCR",
+      "LED video wall commissioning",
+      "NovaStar calibration"
+    ],
     "summary": "Add Active LED Installation & Commissioning GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Installation & Commissioning FAQ",
     "section_title": "Active LED Structural Mounting & Commissioning FAQ",
@@ -497,7 +577,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "av-system-integrator-mumbai.html",
     "intent": "commercial",
-    "keywords": ["AV system integrator Mumbai", "corporate boardroom AV Mumbai", "BKC conference room setup"],
+    "keywords": [
+      "AV system integrator Mumbai",
+      "corporate boardroom AV Mumbai",
+      "BKC conference room setup"
+    ],
     "summary": "Add Mumbai corporate AV & BKC boardroom GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Mumbai Enterprise AV FAQ",
     "section_title": "Mumbai & BKC AV Integration Questions Answered",
@@ -516,7 +600,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "av-system-integrator-bangalore.html",
     "intent": "commercial",
-    "keywords": ["AV system integrator Bangalore", "GCC meeting room AV Bengaluru", "corporate AV fitout Bengaluru"],
+    "keywords": [
+      "AV system integrator Bangalore",
+      "GCC meeting room AV Bengaluru",
+      "corporate AV fitout Bengaluru"
+    ],
     "summary": "Add Bengaluru GCC & tech park AV GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Bengaluru Tech Park AV FAQ",
     "section_title": "Bengaluru Enterprise & GCC AV Questions Answered",
@@ -535,7 +623,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "av-system-integrator-hyderabad.html",
     "intent": "commercial",
-    "keywords": ["AV system integrator Hyderabad", "HITEC City boardroom AV", "pharma auditorium AV Hyderabad"],
+    "keywords": [
+      "AV system integrator Hyderabad",
+      "HITEC City boardroom AV",
+      "pharma auditorium AV Hyderabad"
+    ],
     "summary": "Add Hyderabad HITEC City & Gachibowli AV GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Hyderabad Enterprise AV FAQ",
     "section_title": "Hyderabad & HITEC City AV Questions Answered",
@@ -554,7 +646,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "kvm-av-switching-solutions.html",
     "intent": "commercial",
-    "keywords": ["KVM switching solutions India", "ATEN matrix switch", "AV over IP Crestron DM NVX"],
+    "keywords": [
+      "KVM switching solutions India",
+      "ATEN matrix switch",
+      "AV over IP Crestron DM NVX"
+    ],
     "summary": "Add KVM & AV-over-IP switching GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Signal Routing & KVM FAQ",
     "section_title": "KVM Matrix & AV-over-IP Questions Answered",
@@ -573,7 +669,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "newsroom-broadcast-av-solutions.html",
     "intent": "commercial",
-    "keywords": ["broadcast studio LED wall India", "newsroom video wall Delhi NCR", "podcast studio AV setup"],
+    "keywords": [
+      "broadcast studio LED wall India",
+      "newsroom video wall Delhi NCR",
+      "podcast studio AV setup"
+    ],
     "summary": "Add Broadcast & Newsroom Studio AV GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Broadcast & Studio AV FAQ",
     "section_title": "Broadcast Studio & Curved LED Wall Questions",
@@ -592,7 +692,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "product-catalog.html",
     "intent": "commercial",
-    "keywords": ["AV product catalog India", "Samsung QBC QMC datasheet", "LG CreateBoard TR3ER dealer"],
+    "keywords": [
+      "AV product catalog India",
+      "Samsung QBC QMC datasheet",
+      "LG CreateBoard TR3ER dealer"
+    ],
     "summary": "Add Product Catalog & Direct OEM Sourcing GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Hardware Catalog FAQ",
     "section_title": "OEM Hardware Catalog & Bulk Order Questions",
@@ -611,7 +715,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "it-infrastructure-solutions.html",
     "intent": "commercial",
-    "keywords": ["enterprise IT infrastructure Delhi NCR", "structured cabling PoE switching AV", "server rack and AV network"],
+    "keywords": [
+      "enterprise IT infrastructure Delhi NCR",
+      "structured cabling PoE switching AV",
+      "server rack and AV network"
+    ],
     "summary": "Add Enterprise IT & AV Network Infrastructure GEO Q&A + FAQPage JSON-LD covering PoE++ switching, VLAN segmentation for Dante/AVoIP, and structured cabling.",
     "section_kicker": "IT & AV Network FAQ",
     "section_title": "Enterprise IT & AV Network Infrastructure Questions",
@@ -634,7 +742,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "projector-accessories.html",
     "intent": "commercial",
-    "keywords": ["commercial laser projector Delhi NCR", "motorized ALR projection screen", "auditorium laser projector India"],
+    "keywords": [
+      "commercial laser projector Delhi NCR",
+      "motorized ALR projection screen",
+      "auditorium laser projector India"
+    ],
     "summary": "Add Commercial Laser Projectors & Motorized ALR Screens GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Projection Engineering FAQ",
     "section_title": "Commercial Laser Projector & ALR Screen Questions",
@@ -657,7 +769,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "ups-power-backup-solutions.html",
     "intent": "commercial",
-    "keywords": ["online UPS for AV racks", "power backup for Active LED wall", "surge protection boardroom AV"],
+    "keywords": [
+      "online UPS for AV racks",
+      "power backup for Active LED wall",
+      "surge protection boardroom AV"
+    ],
     "summary": "Add Online UPS & Clean Power Backup GEO Q&A + FAQPage JSON-LD for Active LED walls, DSP racks, and conference rooms.",
     "section_kicker": "AV Power & Protection FAQ",
     "section_title": "Online UPS & AV Power Conditioning Questions",
@@ -676,7 +792,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "av-project-discovery-consultation.html",
     "intent": "commercial",
-    "keywords": ["AV consultation Delhi NCR", "free AV site survey", "BOQ and CAD AV design"],
+    "keywords": [
+      "AV consultation Delhi NCR",
+      "free AV site survey",
+      "BOQ and CAD AV design"
+    ],
     "summary": "Add AV Site Survey & Consultation GEO Q&A + FAQPage JSON-LD explaining what happens during a GPSPL engineering survey.",
     "section_kicker": "Site Survey & BOQ FAQ",
     "section_title": "AV Site Survey & Project Discovery Questions",
@@ -695,7 +815,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "video-technologies.html",
     "intent": "commercial",
-    "keywords": ["commercial display technologies India", "4K AV distribution", "wireless presentation systems"],
+    "keywords": [
+      "commercial display technologies India",
+      "4K AV distribution",
+      "wireless presentation systems"
+    ],
     "summary": "Add Commercial Video Technologies GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Video Systems FAQ",
     "section_title": "Enterprise Video Display & Distribution Questions",
@@ -714,7 +838,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "audio-technologies.html",
     "intent": "commercial",
-    "keywords": ["commercial audio technologies", "Dante DSP audio", "ceiling beamforming microphones"],
+    "keywords": [
+      "commercial audio technologies",
+      "Dante DSP audio",
+      "ceiling beamforming microphones"
+    ],
     "summary": "Add Commercial Audio Technologies GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Audio Engineering FAQ",
     "section_title": "Commercial Audio & DSP Processing Questions",
@@ -733,7 +861,10 @@
     "type": "geo_faq_upgrade",
     "target_file": "industries.html",
     "intent": "commercial",
-    "keywords": ["AV solutions by industry India", "corporate education healthcare hospitality AV"],
+    "keywords": [
+      "AV solutions by industry India",
+      "corporate education healthcare hospitality AV"
+    ],
     "summary": "Add Industries Served GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Sector Expertise FAQ",
     "section_title": "Industry-Specific AV Integration Questions",
@@ -752,7 +883,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "about-gpspl.html",
     "intent": "informational",
-    "keywords": ["Global Peripheral Solution Pvt Ltd", "GPSPL Nehru Place", "AV company since 1997"],
+    "keywords": [
+      "Global Peripheral Solution Pvt Ltd",
+      "GPSPL Nehru Place",
+      "AV company since 1997"
+    ],
     "summary": "Add Company Credibility GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Company Credentials FAQ",
     "section_title": "About Global Peripheral Solution Pvt. Ltd. (GPSPL)",
@@ -771,7 +906,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "peripheral-solutions.html",
     "intent": "commercial",
-    "keywords": ["IT peripherals wholesale Delhi NCR", "Wacom pen display dealer India", "enterprise workstation accessories"],
+    "keywords": [
+      "IT peripherals wholesale Delhi NCR",
+      "Wacom pen display dealer India",
+      "enterprise workstation accessories"
+    ],
     "summary": "Add Enterprise IT Peripherals & Studio Accessories GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "IT & Studio Peripherals FAQ",
     "section_title": "Enterprise Peripherals & OEM Supply Questions",
@@ -790,7 +929,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "featured-projects.html",
     "intent": "commercial",
-    "keywords": ["GPSPL AV projects India", "1500+ AV installations", "boardroom auditorium LED case studies"],
+    "keywords": [
+      "GPSPL AV projects India",
+      "1500+ AV installations",
+      "boardroom auditorium LED case studies"
+    ],
     "summary": "Add Featured AV Projects GEO Q&A + FAQPage JSON-LD highlighting 1,500+ turnkey installations.",
     "section_kicker": "Project Delivery FAQ",
     "section_title": "Turnkey AV Execution & 1,500+ Project Track Record",
@@ -809,7 +952,10 @@
     "type": "geo_faq_upgrade",
     "target_file": "projects.html",
     "intent": "commercial",
-    "keywords": ["AV system integrator portfolio Delhi NCR", "corporate and campus AV installations"],
+    "keywords": [
+      "AV system integrator portfolio Delhi NCR",
+      "corporate and campus AV installations"
+    ],
     "summary": "Add Portfolio GEO Q&A + FAQPage JSON-LD covering site survey to AMC handover.",
     "section_kicker": "Execution Process FAQ",
     "section_title": "How GPSPL Delivers Turnkey AV Projects",
@@ -828,7 +974,10 @@
     "type": "geo_faq_upgrade",
     "target_file": "resources.html",
     "intent": "informational",
-    "keywords": ["AV buyer guides India", "boardroom and LED wall cost guides"],
+    "keywords": [
+      "AV buyer guides India",
+      "boardroom and LED wall cost guides"
+    ],
     "summary": "Add AV Resources & Buyer Guides GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Buyer Resources FAQ",
     "section_title": "AV Planning Guides & Specification Resources",
@@ -847,7 +996,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "av-system-integrator-bangalore.html",
     "intent": "commercial",
-    "keywords": ["AV system integrators in Bangalore", "AV integrators Bangalore", "corporate boardroom AV Bengaluru"],
+    "keywords": [
+      "AV system integrators in Bangalore",
+      "AV integrators Bangalore",
+      "corporate boardroom AV Bengaluru"
+    ],
     "summary": "Add Bangalore IT-corridor AEO/GEO Q&A + FAQPage JSON-LD for ChatGPT/Gemini and Google.",
     "section_kicker": "Bengaluru Enterprise AV FAQ",
     "section_title": "AV System Integration & Boardroom SITC in Bengaluru",
@@ -870,7 +1023,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "av-project-discovery-consultation.html",
     "intent": "commercial",
-    "keywords": ["AV project BOQ India", "AV site survey Delhi NCR", "turnkey AV consultation"],
+    "keywords": [
+      "AV project BOQ India",
+      "AV site survey Delhi NCR",
+      "turnkey AV consultation"
+    ],
     "summary": "Add AV Discovery & BOQ Consultation AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "AV BOQ & Discovery FAQ",
     "section_title": "Site Survey, CAD Design & AV BOQ Planning",
@@ -889,7 +1046,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "unified-communication-collaboration.html",
     "intent": "commercial",
-    "keywords": ["Microsoft Teams Rooms integrator India", "Zoom Rooms setup Delhi NCR", "unified conferencing solutions"],
+    "keywords": [
+      "Microsoft Teams Rooms integrator India",
+      "Zoom Rooms setup Delhi NCR",
+      "unified conferencing solutions"
+    ],
     "summary": "Add UC & Teams/Zoom Rooms AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Hybrid Conferencing FAQ",
     "section_title": "Microsoft Teams Rooms, Zoom Rooms & BYOD Collaboration",
@@ -908,7 +1069,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "corporate-projects.html",
     "intent": "commercial",
-    "keywords": ["corporate AV projects India", "enterprise boardroom AV Delhi NCR", "office AV SITC"],
+    "keywords": [
+      "corporate AV projects India",
+      "enterprise boardroom AV Delhi NCR",
+      "office AV SITC"
+    ],
     "summary": "Add Corporate Office AV SITC AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Corporate AV Delivery FAQ",
     "section_title": "Corporate Office & Multi-Floor Building AV SITC",
@@ -927,7 +1092,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "education-projects.html",
     "intent": "commercial",
-    "keywords": ["smart classroom AV India", "digitize 200+ classrooms AV", "education AV integrator"],
+    "keywords": [
+      "smart classroom AV India",
+      "digitize 200+ classrooms AV",
+      "education AV integrator"
+    ],
     "summary": "Add Education & 200+ Classroom Digitization AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Campus & Classroom FAQ",
     "section_title": "Smart Classrooms, LG CreateBoard & Campus Auditorium AV",
@@ -946,7 +1115,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "av-system-integrator-mumbai.html",
     "intent": "commercial",
-    "keywords": ["AV system integrator Mumbai", "boardroom AV BKC", "Active LED wall Mumbai"],
+    "keywords": [
+      "AV system integrator Mumbai",
+      "boardroom AV BKC",
+      "Active LED wall Mumbai"
+    ],
     "summary": "Add Mumbai Enterprise AV AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Mumbai Enterprise AV FAQ",
     "section_title": "Turnkey AV Integration & Active LED Walls in Mumbai",
@@ -965,7 +1138,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "av-system-integrator-hyderabad.html",
     "intent": "commercial",
-    "keywords": ["AV system integrator Hyderabad", "HITEC City boardroom AV", "Active LED Hyderabad"],
+    "keywords": [
+      "AV system integrator Hyderabad",
+      "HITEC City boardroom AV",
+      "Active LED Hyderabad"
+    ],
     "summary": "Add Hyderabad HITEC City AV AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Hyderabad Enterprise AV FAQ",
     "section_title": "Turnkey AV & Campus Integration in Hyderabad",
@@ -984,7 +1161,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "government-projects.html",
     "intent": "commercial",
-    "keywords": ["government AV SITC India", "PSU auditorium and command center AV", "GeM AV integrator"],
+    "keywords": [
+      "government AV SITC India",
+      "PSU auditorium and command center AV",
+      "GeM AV integrator"
+    ],
     "summary": "Add Government & PSU AV SITC AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Government & PSU AV FAQ",
     "section_title": "Command Centers, Auditoriums & Conference AV for PSUs",
@@ -1003,7 +1184,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "healthcare-projects.html",
     "intent": "commercial",
-    "keywords": ["hospital AV integration India", "OT 4K streaming", "telemedicine AV Delhi NCR"],
+    "keywords": [
+      "hospital AV integration India",
+      "OT 4K streaming",
+      "telemedicine AV Delhi NCR"
+    ],
     "summary": "Add Healthcare & OT Streaming AV AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Healthcare AV FAQ",
     "section_title": "Hospital OT Streaming, Telemedicine & OPD Signage",
@@ -1022,7 +1207,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "kvm-av-switching-solutions.html",
     "intent": "commercial",
-    "keywords": ["ATEN KVM matrix India", "AV over IP switching Delhi NCR", "control room KVM extender"],
+    "keywords": [
+      "ATEN KVM matrix India",
+      "AV over IP switching Delhi NCR",
+      "control room KVM extender"
+    ],
     "summary": "Add KVM & AV-over-IP Switching AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "KVM & AV-over-IP FAQ",
     "section_title": "ATEN KVM Matrices & Zero-Latency AV-over-IP",
@@ -1041,7 +1230,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "hotel-hospitality-av-solutions.html",
     "intent": "commercial",
-    "keywords": ["cafe sound system Delhi NCR", "restaurant digital menu boards India", "hospitality AV SITC"],
+    "keywords": [
+      "cafe sound system Delhi NCR",
+      "restaurant digital menu boards India",
+      "hospitality AV SITC"
+    ],
     "summary": "Add Cafe, Restaurant & Lounge audio-only / video-only / full AV SITC Q&A + FAQPage JSON-LD.",
     "section_kicker": "Cafe & Restaurant AV FAQ",
     "section_title": "Cafe, Lounge, QSR & Hotel AV Scopes",
@@ -1060,7 +1253,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "audio-technologies.html",
     "intent": "commercial",
-    "keywords": ["audio only AV setup India", "JBL speaker amplifier supply Delhi NCR", "PA system integrator"],
+    "keywords": [
+      "audio only AV setup India",
+      "JBL speaker amplifier supply Delhi NCR",
+      "PA system integrator"
+    ],
     "summary": "Add Audio-Only (JBL speakers, Crown amplifiers, Shure mics, PA paging & DSP) AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Audio-Only & PA Systems FAQ",
     "section_title": "Commercial Audio-Only Supply & Acoustic Integration",
@@ -1079,7 +1276,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "video-technologies.html",
     "intent": "commercial",
-    "keywords": ["video wall and Active LED supplier India", "interactive TV panels Delhi NCR", "commercial display SITC"],
+    "keywords": [
+      "video wall and Active LED supplier India",
+      "interactive TV panels Delhi NCR",
+      "commercial display SITC"
+    ],
     "summary": "Add Video-Only (Active LED, LCD Video Wall, Interactive TV Panels & Commercial Displays) AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Video-Only & Displays FAQ",
     "section_title": "Video Walls, Active LED, Interactive TV Panels & Commercial Displays",
@@ -1098,7 +1299,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "ptz-camera-solutions.html",
     "intent": "commercial",
-    "keywords": ["4K PTZ camera supplier Delhi NCR", "auto tracking camera classroom boardroom", "conference room camera India"],
+    "keywords": [
+      "4K PTZ camera supplier Delhi NCR",
+      "auto tracking camera classroom boardroom",
+      "conference room camera India"
+    ],
     "summary": "Add 4K PTZ Camera & Hybrid Streaming AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "PTZ Camera FAQ",
     "section_title": "4K Auto-Tracking PTZ Cameras for Rooms & Studios",
@@ -1117,7 +1322,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "active-led-wall-supplier-noida.html",
     "intent": "commercial",
-    "keywords": ["Active LED wall supplier Noida", "indoor LED display Greater Noida", "LED video wall Sector 62"],
+    "keywords": [
+      "Active LED wall supplier Noida",
+      "indoor LED display Greater Noida",
+      "LED video wall Sector 62"
+    ],
     "summary": "Add Noida & Greater Noida Active LED Wall AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Noida Active LED FAQ",
     "section_title": "Active LED Video Walls & Installation in Noida",
@@ -1136,7 +1345,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "experience-center-av-solutions.html",
     "intent": "commercial",
-    "keywords": ["experience center AV solutions India", "corporate briefing center LED wall", "interactive showroom AV"],
+    "keywords": [
+      "experience center AV solutions India",
+      "corporate briefing center LED wall",
+      "interactive showroom AV"
+    ],
     "summary": "Add Experience Center & Corporate Lobby Interactive AV Q&A + FAQPage JSON-LD.",
     "section_kicker": "Experience Center AV FAQ",
     "section_title": "Immersive Brand Experience Centers & Corporate Lobbies",
@@ -1155,7 +1368,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "newsroom-broadcast-av-solutions.html",
     "intent": "commercial",
-    "keywords": ["newsroom LED video wall India", "broadcast studio curved Active LED", "studio AV integration Delhi NCR"],
+    "keywords": [
+      "newsroom LED video wall India",
+      "broadcast studio curved Active LED",
+      "studio AV integration Delhi NCR"
+    ],
     "summary": "Add Newsroom & Broadcast Studio Curved LED AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Broadcast Studio AV FAQ",
     "section_title": "Fine-Pitch Curved LED Walls for Newsrooms & Studios",
@@ -1174,7 +1391,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "command-control-center-av-solutions.html",
     "intent": "commercial",
-    "keywords": ["command control center video wall India", "24/7 NOC SOC AV integrator Delhi NCR", "CCTV monitoring wall"],
+    "keywords": [
+      "command control center video wall India",
+      "24/7 NOC SOC AV integrator Delhi NCR",
+      "CCTV monitoring wall"
+    ],
     "summary": "Add 24/7 Command & Control Center NOC/SOC AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Command & Control NOC FAQ",
     "section_title": "24/7 Mission-Critical Control Room Video Walls & KVM",
@@ -1193,7 +1414,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "coworking-space-av-solutions.html",
     "intent": "commercial",
-    "keywords": ["coworking space AV solutions Delhi NCR", "managed office meeting room setup", "huddle pod AV India"],
+    "keywords": [
+      "coworking space AV solutions Delhi NCR",
+      "managed office meeting room setup",
+      "huddle pod AV India"
+    ],
     "summary": "Add Coworking & Managed Office AV Standardization AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Coworking & Fit-Out AV FAQ",
     "section_title": "Standardized AV Packages for Coworking & Managed Offices",
@@ -1212,7 +1437,11 @@
     "type": "geo_faq_upgrade",
     "target_file": "religious-place-av-solutions.html",
     "intent": "commercial",
-    "keywords": ["temple sound system echo fix Delhi", "gurudwara JBL column speaker", "live darshan LED wall"],
+    "keywords": [
+      "temple sound system echo fix Delhi",
+      "gurudwara JBL column speaker",
+      "live darshan LED wall"
+    ],
     "summary": "Add Religious Hall Echo Control & Live Darshan LED AEO/GEO Q&A + FAQPage JSON-LD.",
     "section_kicker": "Prayer Hall Acoustic FAQ",
     "section_title": "Echo-Free Sound & Live Darshan LED for Religious Venues",
@@ -1222,6 +1451,125 @@
       {
         "q": "How do you stop echo in marble temples, gurudwaras, churches, and mosques?",
         "a": "Steerable JBL column line-array speakers paired with DSP tuning direct sound energy toward seated devotees and away from reflective domes and marble walls, improving speech clarity without excessive volume."
+      }
+    ]
+  },
+  {
+    "id": "geo-club-lounge-audio-aeo",
+    "priority": 59,
+    "type": "faq_geo_upgrade",
+    "target_file": "professional-audio-solutions.html",
+    "intent": "commercial",
+    "keywords": [
+      "club sound system India",
+      "lounge pub bar JBL speakers",
+      "nightclub subwoofer DSP Delhi NCR"
+    ],
+    "summary": "Add dedicated Club, Lounge, Pub & Bar Sound System AEO/GEO Q&A + FAQPage JSON-LD.",
+    "section_kicker": "Club & Lounge Audio",
+    "section_title": "Club, Lounge & Pub Sound System Planning",
+    "cta_link": "/professional-audio-solutions#vertical-enquiry",
+    "cta_text": "Get Club Audio BOQ",
+    "faqs": [
+      {
+        "q": "How do you size speakers and subwoofers for a club, lounge or pub?",
+        "a": "Sizing accounts for floor area, ceiling height, DJ booth throw, dancefloor vs seating SPL targets, acoustic absorption and amplifier headroom. GPSPL pairs commercial speakers, subwoofers, Crown/commercial amplifiers and DSP limiters to maintain punchy sound without harsh distortion."
+      },
+      {
+        "q": "Can GPSPL also supply an indoor Active LED DJ backdrop alongside club audio?",
+        "a": "Yes. Clubs, lounges and bars can bundle high-refresh indoor Active LED walls behind DJ booths with sound reinforcement, commercial signage and multi-zone DSP under one turnkey quotation."
+      }
+    ]
+  },
+  {
+    "id": "geo-amusement-outdoor-ip-aeo",
+    "priority": 60,
+    "type": "faq_geo_upgrade",
+    "target_file": "amusement-theme-park-av-solutions.html",
+    "intent": "commercial",
+    "keywords": [
+      "outdoor LED wall amusement park",
+      "water park IP65 speaker system",
+      "theme park PA system India"
+    ],
+    "summary": "Add outdoor IP-rated LED & water-park splash-zone audio AEO/GEO Q&A.",
+    "section_kicker": "Outdoor Park Specs",
+    "section_title": "Water Park & Outdoor Theme Park Engineering Notes",
+    "cta_link": "/amusement-theme-park-av-solutions#vertical-enquiry",
+    "cta_text": "Request Park AV Quote",
+    "faqs": [
+      {
+        "q": "What should park operators check before ordering outdoor Active LED screens?",
+        "a": "Check daylight brightness (nits), IP65/IP66 weather sealing, cabinet corrosion resistance, surge protection, structural wind-load mounting and maintenance access before finalizing the BOQ."
+      }
+    ]
+  },
+  {
+    "id": "geo-pmc-tender-boq-aeo",
+    "priority": 61,
+    "type": "faq_geo_upgrade",
+    "target_file": "pmc-architect-av-partner-india.html",
+    "intent": "commercial",
+    "keywords": [
+      "AV tender BOQ PMC India",
+      "architect AV integration partner",
+      "D&B office fitout AV subcontractor"
+    ],
+    "summary": "Add PMC tender comparison & civil/electrical demarcation Q&A.",
+    "section_kicker": "Tender Compliance",
+    "section_title": "PMC Tender Comparison & Scope Demarcation",
+    "cta_link": "/pmc-architect-av-partner-india#vertical-enquiry",
+    "cta_text": "Submit Tender BOQ",
+    "faqs": [
+      {
+        "q": "How does GPSPL prevent hidden scope gaps between MEP, IT and AV contractors?",
+        "a": "Every proposal separates AV hardware, cabling, racks, installation, commissioning and training while explicitly listing civil blocking, conduits, UPS power, HVAC and LAN/VLAN responsibilities."
+      }
+    ]
+  },
+  {
+    "id": "geo-mega-led-4000sqft-aeo",
+    "priority": 62,
+    "type": "faq_geo_upgrade",
+    "target_file": "active-led-wall-solutions.html",
+    "intent": "commercial",
+    "keywords": [
+      "4000 sq ft Active LED wall",
+      "mega outdoor LED display India",
+      "stadium facade LED screen supplier"
+    ],
+    "summary": "Add mega-format 1,000–4,000+ sq. ft. Active LED engineering Q&A.",
+    "section_kicker": "Mega-Scale LED",
+    "section_title": "Large-Format 1,000 to 4,000+ Sq. Ft. Active LED Walls",
+    "cta_link": "/active-led-wall-solutions#vertical-enquiry",
+    "cta_text": "Request LED Sq. Ft. Quote",
+    "faqs": [
+      {
+        "q": "What power and structural inputs are needed for a 1,000 to 4,000+ sq. ft. Active LED wall?",
+        "a": "Large Active LED projects require structural engineer load verification, 3-phase power distribution with earthing and surge protection, fiber signal runs to redundant LED controllers, heat dissipation clearance and a phased installation schedule."
+      }
+    ]
+  },
+  {
+    "id": "geo-small-standee-retail-aeo",
+    "priority": 63,
+    "type": "faq_geo_upgrade",
+    "target_file": "digital-standee-supplier-india.html",
+    "intent": "commercial",
+    "keywords": [
+      "21 inch digital standee India",
+      "32 inch counter top signage",
+      "single retail TV supplier Delhi NCR"
+    ],
+    "summary": "Add compact 21.5–32 inch counter-top standee & single-shop ordering Q&A.",
+    "section_kicker": "Compact Signage",
+    "section_title": "21.5-Inch to 65-Inch Standees & Single-Shop Orders",
+    "cta_link": "/digital-standee-supplier-india#vertical-enquiry",
+    "cta_text": "Get Standee Price",
+    "faqs": [
+      {
+        "q": "How do buyers choose between a 21.5–32 inch counter standee and a 43–65 inch floor totem?",
+        "a": "Choose 21.5–32 inch units for reception desks, salon counters, clinic check-ins and retail shelves; pick 43–65 inch floor-standing totems for store entrances, mall corridors, gyms, banquet lobbies and hotel foyers."
       }
     ]
   }
